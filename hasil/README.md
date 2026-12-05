@@ -7,6 +7,8 @@ yang dibuat notebook.
 hasil/
 ├── rekap_skor.csv               tabel skor lima model (dibuat 5_evaluasi/bandingkan_model.py)
 ├── bootstrap_berpasangan.csv    uji signifikansi antarmodel pada data tes
+├── rouge_skor.csv               ROUGE-1/2/L sebelum/sesudah (dibuat 5_evaluasi/hitung_rouge.py)
+├── rouge_bootstrap.csv          bootstrap berpasangan ROUGE-L pada data tes
 └── <model>/
     ├── info_run.json            konfigurasi, waktu per tahap, skor val & tes sebelum/sesudah
     ├── log_training.csv         loss latih dan eval per langkah

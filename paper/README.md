@@ -7,6 +7,10 @@ dosen.
 ```
 paper/
 ├── RANCANGAN.md              rencana awal: alur, isi tiap bagian, daftar visual, keputusan
+├── FEEDBACK_DOSEN_Progress3.md   feedback dosen atas Progress 3 (apa adanya)
+├── revisi_progress3/
+│   ├── BAHAN_REVISI.md       draf siap tempel per feedback + checklist
+│   └── referensi_baru.md     16 referensi baru yang sudah diverifikasi (APA 7)
 ├── template/
 │   └── Format UAS FP Paper.docx   template dari dosen (Letter, satu kolom)
 ├── output/
@@ -18,8 +22,9 @@ paper/
     ├── build_refs.py         ambil metadata dari Crossref/DataCite dan cocokkan judulnya
     ├── refs_raw/             bib ACL Anthology dan XML arXiv mentah + skrip unduhnya
     ├── cite.py               pengurai {sitasi} dan [[G1]]/[[T1]]
-    ├── figures.py            G1–G10 dari data di hasil/ dan data/
+    ├── figures.py            G1–G10 dari data di hasil/ dan data/ (+ G5b: loss latih dan validasi per langkah)
     ├── g1_hitamputih.py      G1 (alur penelitian) versi hitam putih, termasuk langkah validasi ahli
+    ├── g1_revisi.py          G1 revisi: Mulai/Selesai, diawali pengumpulan data, evaluasi + ROUGE
     ├── figures/              PNG 300 dpi
     ├── check_content.py      cek sitasi, rujukan silang, jumlah kata, dan angka terhadap hasil/rekap_skor.csv
     └── build.py              rakit DOCX (dan PDF lewat Word dengan --pdf)

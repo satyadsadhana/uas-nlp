@@ -49,6 +49,7 @@ yang berlangganan Scopus.
 | Skrip | Fungsi | Keluaran |
 |---|---|---|
 | `bandingkan_model.py` | Baca `hasil/<model>/info_run.json` dan `prediksi_test.csv`, susun tabel skor, lalu hitung bootstrap berpasangan (2.000 resampel, seed 42) | `hasil/rekap_skor.csv`, `hasil/bootstrap_berpasangan.csv` |
+| `hitung_rouge.py` | ROUGE-1/2/L (F1 rata-rata per abstrak, tanpa stemmer) sebelum/sesudah tuning pada val dan tes, plus bootstrap ROUGE-L | `hasil/rouge_skor.csv`, `hasil/rouge_bootstrap.csv` |
 
 ## Verifikasi setelah perapian folder (2026-12-05)
 

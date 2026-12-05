@@ -1,0 +1,6 @@
+model,val_R1_sebelum,val_R2_sebelum,val_RL_sebelum,val_R1_sesudah,val_R2_sesudah,val_RL_sesudah,tes_R1_sebelum,tes_R2_sebelum,tes_RL_sebelum,tes_R1_sesudah,tes_R2_sesudah,tes_RL_sesudah,tes_RL_abstrak_membaik
+Gemma 4 E4B,82.98,65.94,80.84,88.83,76.47,87.11,79.02,57.5,74.64,79.45,58.33,75.22,59
+Sahabat-AI 8B,75.69,53.9,72.65,87.49,73.84,85.58,75.46,52.47,71.0,79.27,58.14,75.0,88
+Qwen3.5-4B,78.34,58.01,75.37,88.05,74.85,86.28,74.91,51.25,69.82,79.22,57.92,74.97,88
+Cendol-7B,17.41,8.05,14.51,84.49,68.24,82.15,12.02,5.41,9.94,76.99,54.43,72.47,100
+mT5-XL,1.95,0.38,1.66,79.29,59.62,76.55,2.91,0.42,2.22,74.1,50.88,69.52,100

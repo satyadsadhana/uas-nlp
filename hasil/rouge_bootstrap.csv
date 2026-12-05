@@ -1,0 +1,11 @@
+model_A,model_B,selisih_RL,RL_CI_bawah,RL_CI_atas,RL_signifikan,A_menang_abstrak
+Gemma 4 E4B,Sahabat-AI 8B,0.22,-0.28,0.7,tidak,58
+Gemma 4 E4B,Qwen3.5-4B,0.26,-0.25,0.75,tidak,56
+Gemma 4 E4B,Cendol-7B,2.74,2.11,3.33,ya,82
+Gemma 4 E4B,mT5-XL,5.7,4.69,6.73,ya,88
+Sahabat-AI 8B,Qwen3.5-4B,0.04,-0.39,0.49,tidak,49
+Sahabat-AI 8B,Cendol-7B,2.52,1.96,3.07,ya,87
+Sahabat-AI 8B,mT5-XL,5.48,4.49,6.54,ya,89
+Qwen3.5-4B,Cendol-7B,2.48,1.92,3.02,ya,81
+Qwen3.5-4B,mT5-XL,5.44,4.42,6.52,ya,89
+Cendol-7B,mT5-XL,2.96,1.91,4.09,ya,74

@@ -3,6 +3,7 @@ pandas>=2.0
 numpy>=1.26
 sacrebleu>=2.4          # BLEU dan chrF (tokenisasi bawaan 13a, sama dengan notebook)
 matplotlib>=3.8
+rouge-score==0.1.2     # ROUGE-1/2/L (scripts/5_evaluasi/hitung_rouge.py)
 Pillow>=10.0
 requests>=2.31          # panen Scopus dan OAI-PMH SINTA
 python-docx>=1.1        # paper/script/build.py

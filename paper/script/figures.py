@@ -245,6 +245,47 @@ def g5():
     return simpan(fig, "G5_kurva_eval_loss")
 
 
+# ================= G5b loss latih dan validasi per langkah (revisi feedback dosen) =================
+LANGKAH_PER_EPOCH = 1800 / 16  # 1.800 data latih / batch efektif 16 = 112,5 langkah
+
+
+def g5b():
+    fig, axs = plt.subplots(2, 3, figsize=(W, 4.3))
+    axs = axs.ravel()
+    for ax, m in zip(axs, MODELS):
+        d = pd.read_csv(LOGS[m])
+        tr = d.dropna(subset=["loss"]).copy()
+        ev = d.dropna(subset=["eval_loss"]).drop_duplicates("step", keep="first")
+        ev = ev[ev.step <= 224]
+        catatan = ""
+        if m == "mT5-XL":  # loss latih tercatat 16x (= gradient accumulation), lihat catatan di bahan revisi
+            tr["loss"] = tr.loss / 16; catatan = " (loss latih ÷16)"
+        ax.plot(tr.step, tr.loss, "-", lw=1.2, color=COL[m], alpha=0.55, label="Loss latih")
+        ax.plot(ev.step, ev.eval_loss, "o-", ms=3.5, lw=1.5, color=COL[m], label="Loss validasi")
+        ax.axvline(LANGKAH_PER_EPOCH, color="#888888", ls="--", lw=0.8)
+        ax.set_title(m + catatan, fontsize=8.5)
+        ax.set_xlim(0, 230); ax.set_xticks([0, 56, 112, 168, 224])
+        ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(nbins=4, steps=[1, 2, 5, 10]))
+        ax.yaxis.set_major_formatter(fmt_koma(2))
+        lo = min(tr.loss[tr.step >= 30].min(), ev.eval_loss.min())
+        hi = max(tr.loss[tr.step >= 30].max(), ev.eval_loss.max())
+        ax.set_ylim(lo - (hi - lo) * 0.15, hi + (hi - lo) * 0.25)
+        ax.text(LANGKAH_PER_EPOCH / 2, 0.97, "epoch 1", transform=ax.get_xaxis_transform(), ha="center", va="top", fontsize=7, color="#666666")
+        ax.text(LANGKAH_PER_EPOCH * 1.5, 0.97, "epoch 2", transform=ax.get_xaxis_transform(), ha="center", va="top", fontsize=7, color="#666666")
+    for ax in axs[3:5]:
+        ax.set_xlabel("Langkah pelatihan (step)")
+    for ax in (axs[0], axs[3]):
+        ax.set_ylabel("Loss")
+    axs[5].axis("off")
+    from matplotlib.lines import Line2D
+    axs[5].legend([Line2D([], [], color=DARK, lw=1.2, alpha=0.55), Line2D([], [], color=DARK, marker="o", ms=3.5, lw=1.5),
+                   Line2D([], [], color="#888888", ls="--", lw=0.8)],
+                  ["Loss latih (tiap 10 langkah)", "Loss validasi (tiap 56 langkah)", "Batas epoch 1 / epoch 2\n(112,5 langkah per epoch)"],
+                  loc="center", frameon=False, fontsize=7.5)
+    fig.tight_layout(h_pad=1.2, w_pad=0.8)
+    return simpan(fig, "G5b_loss_latih_validasi")
+
+
 # ================= G6 tes sebelum vs sesudah =================
 def g6():
     fig, axs = plt.subplots(1, 2, figsize=(W, 2.9))
@@ -372,7 +413,7 @@ def g10():
 
 if __name__ == "__main__":
     pilih = set(sys.argv[1:])
-    semua = {"G1": g1, "G2": g2, "G3": g3, "G4": g4, "G5": g5, "G6": g6, "G7": g7, "G8": g8, "G9": g9, "G10": g10}
+    semua = {"G1": g1, "G2": g2, "G3": g3, "G4": g4, "G5": g5, "G5b": g5b, "G6": g6, "G7": g7, "G8": g8, "G9": g9, "G10": g10}
     total = {}
     for k, f in semua.items():
         if pilih and k not in pilih:
