@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-qlora-mt5-xl",
+  "title": "Uas Nlp Qlora Mt5 Xl",
+  "code_file": "qlora_mt5_xl.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-abstrak-en-id-final"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

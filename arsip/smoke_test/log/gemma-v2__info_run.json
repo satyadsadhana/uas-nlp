@@ -1,0 +1,30 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "epochs": 2,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "batch_efektif": 16,
+  "max_len": 1536,
+  "fp32": false,
+  "n_latih": 16,
+  "n_val": 4,
+  "checkpoint_terbaik": "/kaggle/working/ckpt_gemma4_e4b/checkpoint-5",
+  "menit_baseline": 1.0,
+  "menit_training": 2.6,
+  "menit_evaluasi": 1.5,
+  "menit_total": 7.6,
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "skor_sebelum": {
+    "BLEU": 51.02,
+    "chrF": 81.84
+  },
+  "skor_sesudah": {
+    "BLEU": 59.66,
+    "chrF": 82.52
+  },
+  "smoke_test": true
+}

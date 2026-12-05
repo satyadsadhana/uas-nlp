@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-qlora-cendol-7b-smoke",
+  "title": "Uas Nlp Qlora Cendol 7B Smoke",
+  "code_file": "qlora_cendol_7b_smoke.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-abstrak-en-id-final"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

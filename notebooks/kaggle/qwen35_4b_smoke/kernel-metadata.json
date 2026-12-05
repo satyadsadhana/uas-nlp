@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-qlora-qwen35-4b-smoke",
+  "title": "Uas Nlp Qlora Qwen35 4B Smoke",
+  "code_file": "qlora_qwen35_4b_smoke.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-abstrak-en-id-final"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

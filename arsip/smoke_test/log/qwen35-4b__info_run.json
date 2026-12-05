@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "epochs": 2,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "batch_efektif": 16,
+  "max_len": 1536,
+  "fp32": false,
+  "n_latih": 16,
+  "n_val": 4,
+  "checkpoint_terbaik": "/kaggle/working/ckpt_qwen35_4b/checkpoint-2",
+  "menit_baseline": 0.7,
+  "menit_training": 3.7,
+  "menit_evaluasi": 0.9,
+  "menit_total": 6.4,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "skor_sebelum": {
+    "BLEU": 55.97,
+    "chrF": 79.45
+  },
+  "skor_sesudah": {
+    "BLEU": 56.05,
+    "chrF": 79.56
+  },
+  "smoke_test": true
+}

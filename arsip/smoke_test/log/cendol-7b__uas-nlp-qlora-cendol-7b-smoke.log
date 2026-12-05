@@ -1,0 +1,104 @@
+[{"stream_name":"stderr","time":6.693234323,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.69327811,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.589175743,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.589206097,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.589214239,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.589216783,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.194746877,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.194773917,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.194778876,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.194782437,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":46.1168035,"data":"transformers 5.24.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":46.124707727,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":47.887864649,"data":"Latih 16 | validasi 4\n"}
+,{"stream_name":"stdout","time":47.887896225,"data":"{2022: 4, 2023: 4, 2024: 4, 2025: 4} {2022: 4}\n"}
+,{"stream_name":"stderr","time":48.476532683,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":48.476562798,"data":"\n"}
+,{"stream_name":"stderr","time":48.476566923,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":51.239602499,"data":"Penanda akhir: '\u003c/s\u003e'\n"}
+,{"stream_name":"stdout","time":51.239627127,"data":"\u003cs\u003e### Instruksi:\n"}
+,{"stream_name":"stdout","time":51.239633331,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":51.23963944,"data":"\n"}
+,{"stream_name":"stdout","time":51.239644364,"data":"### Masukan:\n"}
+,{"stream_name":"stdout","time":51.239650806,"data":"In order to solve the problem of high false positive rate and false negative rate of mobile robot motion signal anomaly detection, a new method based on deep learning is designed. The abnormal state of mobile robot is analyzed, and the feature of mobile robot running data is extracted by using correlation dimension. The PNN training is completed by adopting the multi-neural network structure of deep learning to deal with the abnormal state sample data of the robot. Based on the motion control method and double evolutionary probability neural network, the abnor\n"}
+,{"stream_name":"stdout","time":51.284443406,"data":"Token prompt+terjemahan: rata-rata 911, maks 1448 | MAX_LEN=2048 | terpotong: 0\n"}
+,{"stream_name":"stdout","time":142.790178286,"data":"LlamaForCausalLM\n"}
+,{"stream_name":"stdout","time":142.79024784,"data":"Memori GPU 0: 3.87 GB\n"}
+,{"stream_name":"stderr","time":143.036308254,"data":"[transformers] Both `max_new_tokens` (=771) and `max_length`(=4096) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":143.036350595,"data":"\n"}
+,{"stream_name":"stderr","time":143.036356094,"data":"[transformers] Both `max_new_tokens` (=771) and `max_length`(=4096) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":169.536692967,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":169.561138031,"data":"Selesai 0.4 menit | Baseline: {'BLEU': 0.88, 'chrF': 16.43}\n"}
+,{"stream_name":"stdout","time":169.561160563,"data":"\n"}
+,{"stream_name":"stdout","time":169.561165685,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":169.561200029,"data":" Kami menunjukkan bahwa dalam jaringan N-agen kerja sama, seseorang dapat merancang kebijakan lokal yang dapat dijalankan secara lokal, sehingga hasil penghitungan penghargaan rata-rata (nilai) dari rumus yang kami tunjukkan, dapat disepelekan menjadi O(e) dengan e ≜ 1/√N | [√|X| +√|U| ] dan dalam kasus tertentu di mana penghargaan dan fungsi transisi bagi negara itu merupakan faktor independen, maka kesalahan yang ditimbulkan akan lebih kecil dari O(e) dengan e ≪ 1/√N □ |X |. Terakhir, kami juga mengusulkan sebuah algoritme untuk membuat kebijakan lokal.\n"}
+,{"stream_name":"stderr","time":169.847212023,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":169.847241379,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":169.847246424,"data":"\n"}
+,{"stream_name":"stderr","time":169.8472619,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":169.847266536,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":170.761049323,"data":"trainable params: 39,976,960 || all params: 6,778,400,768 || trainable%: 0.5898\n"}
+,{"stream_name":"stdout","time":479.005267748,"data":"Training selesai 5.1 menit | checkpoint terbaik: /kaggle/working/ckpt_cendol_7b/checkpoint-5\n"}
+,{"stream_name":"stderr","time":479.396278994,"data":"[transformers] Both `max_new_tokens` (=771) and `max_length`(=4096) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stderr","time":479.396309682,"data":"\n"}
+,{"stream_name":"stderr","time":479.396316067,"data":"[transformers] Both `max_new_tokens` (=771) and `max_length`(=4096) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":550.226999178,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":550.237952231,"data":"Selesai 1.2 menit | Sesudah tuning: {'BLEU': 6.0, 'chrF': 25.57}\n"}
+,{"stream_name":"stdout","time":550.299887533,"data":"Abstrak yang membaik: 2 dari 4\n"}
+,{"stream_name":"stdout","time":550.299917686,"data":"Rata-rata kata abstrak_id: 180\n"}
+,{"stream_name":"stdout","time":550.299923156,"data":"Rata-rata kata pred_baseline: 38\n"}
+,{"stream_name":"stdout","time":550.299926985,"data":"Rata-rata kata pred_tuning: 63\n"}
+,{"stream_name":"stdout","time":550.299930591,"data":"\n"}
+,{"stream_name":"stdout","time":550.299934128,"data":"=== SUMBER ===\n"}
+,{"stream_name":"stdout","time":550.2999492,"data":" We show that in a cooperative N-agent network, one can design locally executable policies for the agents such that the resulting discounted sum of average rewards (value) well approximates the optimal value computed over all (including non-local) policies. Specifically, we prove that, if |X |, |U| denote the size of state, and action spaces of individual agents, then for sufficiently small discount factor, the approximation error is given by O(e) where e ≜ 1/√N | [√|X| +√|U| ]. Moreover, in a special case where the reward and state transition functions are independent√ of the action distribution of the population, the error improves to O(e) where e ≜ 1/√N √|X |. Finally, we also devise an al\n"}
+,{"stream_name":"stdout","time":550.299957646,"data":"\n"}
+,{"stream_name":"stdout","time":550.299961104,"data":"=== ACUAN (guru) ===\n"}
+,{"stream_name":"stdout","time":550.299965304,"data":" Kami menunjukkan bahwa pada jaringan N-agen kooperatif, orang dapat merancang kebijakan yang dapat dieksekusi secara lokal untuk para agen sedemikian rupa sehingga jumlah terdiskonto dari reward rata-rata (nilai) yang dihasilkan mengaproksimasi dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk non-lokal). Secara spesifik, kami membuktikan bahwa, jika |X |, |U| menyatakan ukuran ruang keadaan dan aksi agen individual, maka untuk faktor diskon yang cukup kecil, galat aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, pada kasus khusus di mana fungsi reward dan transisi keadaan independen√ terhadap distribusi aksi populasi, galat membaik menjadi O\n"}
+,{"stream_name":"stdout","time":550.299971862,"data":"\n"}
+,{"stream_name":"stdout","time":550.299975431,"data":"=== SEBELUM ===\n"}
+,{"stream_name":"stdout","time":550.299980432,"data":" Kami menunjukkan bahwa dalam jaringan N-agen kerja sama, seseorang dapat merancang kebijakan lokal yang dapat dijalankan secara lokal, sehingga hasil penghitungan penghargaan rata-rata (nilai) dari rumus yang kami tunjukkan, dapat disepelekan menjadi O(e) dengan e ≜ 1/√N | [√|X| +√|U| ] dan dalam kasus tertentu di mana penghargaan dan fungsi transisi bagi negara itu merupakan faktor independen, maka kesalahan yang ditimbulkan akan lebih kecil dari O(e) dengan e ≪ 1/√N □ |X |. Terakhir, kami juga mengusulkan sebuah algoritme untuk membuat kebijakan lokal.\n"}
+,{"stream_name":"stdout","time":550.299986701,"data":"\n"}
+,{"stream_name":"stdout","time":550.299990182,"data":"=== SESUDAH ===\n"}
+,{"stream_name":"stdout","time":550.299993803,"data":" Kami tunjukkan bahwa dalam jaringan N-agen kerja sama, seseorang dapat merancang kebijakan lokal yang dapat dieksekusi secara lokal untuk para agen sehingga hasil penghitungan diskon (nilai) rata-rata dari hasil perhitungan diskon yang dihasilkan dari semua (termasuk yang non-lokal) kebijakan yang optimal. Secara khusus, kami membuktikan bahwa, jika |X |, |U| ⇪ dengan ukuran pemerintahan, dan ruang aksi dari setiap agen, maka untuk faktor diskon yang cukup kecil, kesalahan penghitungannya diperkirakan O(e) di mana e ≜ 1/√N ⇪. Selain itu, dalam kasus tertentu di mana imbalan dan fungsi transisi negara terpisah, maka kesalahan penghitungannya diperkirakan O(e) di mana e ≪ 1/√N ⇪. Akhirnya, kam\n"}
+,{"stream_name":"stdout","time":559.30382816,"data":"{\n"}
+,{"stream_name":"stdout","time":559.303867446,"data":"  \"model\": \"indonlp/cendol-llama2-7b-inst\",\n"}
+,{"stream_name":"stdout","time":559.303900906,"data":"  \"epochs\": 2,\n"}
+,{"stream_name":"stdout","time":559.303905712,"data":"  \"lr\": 0.0002,\n"}
+,{"stream_name":"stdout","time":559.303909812,"data":"  \"lora_r\": 16,\n"}
+,{"stream_name":"stdout","time":559.303913423,"data":"  \"batch_efektif\": 16,\n"}
+,{"stream_name":"stdout","time":559.303917169,"data":"  \"max_len\": 2048,\n"}
+,{"stream_name":"stdout","time":559.30392109,"data":"  \"fp32\": false,\n"}
+,{"stream_name":"stdout","time":559.303924405,"data":"  \"n_latih\": 16,\n"}
+,{"stream_name":"stdout","time":559.30392766,"data":"  \"n_val\": 4,\n"}
+,{"stream_name":"stdout","time":559.303930912,"data":"  \"checkpoint_terbaik\": \"/kaggle/working/ckpt_cendol_7b/checkpoint-5\",\n"}
+,{"stream_name":"stdout","time":559.303934402,"data":"  \"menit_baseline\": 0.4,\n"}
+,{"stream_name":"stdout","time":559.303937758,"data":"  \"menit_training\": 5.1,\n"}
+,{"stream_name":"stdout","time":559.303940998,"data":"  \"menit_evaluasi\": 1.2,\n"}
+,{"stream_name":"stdout","time":559.303946066,"data":"  \"menit_total\": 8.4,\n"}
+,{"stream_name":"stdout","time":559.303965989,"data":"  \"gpu\": [\n"}
+,{"stream_name":"stdout","time":559.303970457,"data":"    \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":559.303973989,"data":"  ],\n"}
+,{"stream_name":"stdout","time":559.30397747,"data":"  \"transformers\": \"5.24.0\",\n"}
+,{"stream_name":"stdout","time":559.303981359,"data":"  \"skor_sebelum\": {\n"}
+,{"stream_name":"stdout","time":559.303984565,"data":"    \"BLEU\": 0.88,\n"}
+,{"stream_name":"stdout","time":559.303987748,"data":"    \"chrF\": 16.43\n"}
+,{"stream_name":"stdout","time":559.303990954,"data":"  },\n"}
+,{"stream_name":"stdout","time":559.30399395,"data":"  \"skor_sesudah\": {\n"}
+,{"stream_name":"stdout","time":559.303997048,"data":"    \"BLEU\": 6.0,\n"}
+,{"stream_name":"stdout","time":559.304000017,"data":"    \"chrF\": 25.57\n"}
+,{"stream_name":"stdout","time":559.304003102,"data":"  },\n"}
+,{"stream_name":"stdout","time":559.304006514,"data":"  \"smoke_test\": true\n"}
+,{"stream_name":"stdout","time":559.304010159,"data":"}\n"}
+,{"stream_name":"stdout","time":559.304013468,"data":"\n"}
+,{"stream_name":"stdout","time":559.30401699,"data":"SELESAI. Unduh /kaggle/working/hasil_cendol_7b.zip dari tab Output.\n"}
+,{"stream_name":"stderr","time":565.233147921,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":565.233183351,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":565.377921679,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":565.377945137,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":566.110907173,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":566.211786365,"data":"[NbConvertApp] Writing 216313 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":568.660443882,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":569.239342819,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":569.239367744,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":569.239533252,"data":"[NbConvertApp] Writing 479222 bytes to __results__.html\n"}
+]

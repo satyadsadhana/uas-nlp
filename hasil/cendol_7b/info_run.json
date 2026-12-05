@@ -1,0 +1,39 @@
+{
+  "model": "indonlp/cendol-llama2-7b-inst",
+  "epochs": 2,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "batch_efektif": 16,
+  "max_len": 2048,
+  "fp32": false,
+  "n_latih": 1800,
+  "n_val": 200,
+  "checkpoint_terbaik": "/kaggle/working/ckpt_cendol_7b/checkpoint-226",
+  "menit_baseline": 19.4,
+  "menit_training": 251.4,
+  "menit_evaluasi": 70.0,
+  "menit_total": 395.2,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "skor_sebelum": {
+    "BLEU": 1.29,
+    "chrF": 16.66
+  },
+  "skor_sesudah": {
+    "BLEU": 64.96,
+    "chrF": 83.86
+  },
+  "smoke_test": false,
+  "n_test": 100,
+  "menit_test": 52.6,
+  "skor_test_sebelum": {
+    "BLEU": 0.16,
+    "chrF": 11.21
+  },
+  "skor_test_sesudah": {
+    "BLEU": 47.33,
+    "chrF": 74.67
+  }
+}

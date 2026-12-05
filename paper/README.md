@@ -1,0 +1,57 @@
+# paper/
+
+Paper UAS: *Machine Translation Abstrak Ilmiah Informatika Inggris–Indonesia dengan Distilasi LLM dan QLoRA:
+Perbandingan Lima Model Open-Weight*. Isinya ditulis sebagai kode Python, lalu dirakit menjadi DOCX di atas template
+dosen.
+
+```
+paper/
+├── RANCANGAN.md              rencana awal: alur, isi tiap bagian, daftar visual, keputusan
+├── template/
+│   └── Format UAS FP Paper.docx   template dari dosen (Letter, satu kolom)
+├── output/
+│   ├── paper.docx, paper.pdf      hasil build.py (draf 1, 24 Nov)
+│   └── Kelompok I_Progress 3_Machine Translation (revisi validasi ahli).docx   ← versi TERBARU (25 Nov), diedit manual
+└── script/
+    ├── content.py            isi paper: abstrak, bab, gambar, tabel (dengan penanda sitasi)
+    ├── references.py         daftar pustaka terverifikasi, APA 7 (dihasilkan build_refs.py)
+    ├── build_refs.py         ambil metadata dari Crossref/DataCite dan cocokkan judulnya
+    ├── refs_raw/             bib ACL Anthology dan XML arXiv mentah + skrip unduhnya
+    ├── cite.py               pengurai {sitasi} dan [[G1]]/[[T1]]
+    ├── figures.py            G1–G10 dari data di hasil/ dan data/
+    ├── g1_hitamputih.py      G1 (alur penelitian) versi hitam putih, termasuk langkah validasi ahli
+    ├── figures/              PNG 300 dpi
+    ├── check_content.py      cek sitasi, rujukan silang, jumlah kata, dan angka terhadap hasil/rekap_skor.csv
+    └── build.py              rakit DOCX (dan PDF lewat Word dengan --pdf)
+```
+
+## ⚠️ Versi terbaru belum masuk ke generator
+
+File `output/Kelompok I_Progress 3_Machine Translation (revisi validasi ahli).docx` adalah versi terbaru. Isinya
+validasi ahli bahasa Inggris, kalimat yang dirapikan, dan G1 hitam putih. Revisi ini dibuat langsung di dokumen dan
+**belum dipindahkan ke `content.py`**. Kalau `build.py` dijalankan sekarang, `paper.docx` akan kembali ke draf 1.
+Pindahkan dulu revisinya ke `content.py` sebelum membangun ulang, atau lanjutkan revisi langsung di docx tersebut.
+
+## Penanda di content.py
+
+| Penanda | Hasil |
+|---|---|
+| `{zhu2024}` / `{a; b}` | sitasi dalam kurung: (Zhu et al., 2024) |
+| `{n:zhu2024}` | sitasi naratif: Zhu et al. (2024) |
+| `[[G3]]`, `[[T2]]` | "Gambar 3", "Tabel 2"; nomor dihitung otomatis menurut urutan muncul |
+| `*teks*` | huruf miring (istilah asing pada kemunculan pertama) |
+
+Kunci sitasi harus ada di `references.py`. Kalau tidak ada, `check_content.py` melaporkannya.
+
+## Membangun ulang
+
+```bash
+cd paper/script
+python figures.py          # gambar G2–G10 (G1 berwarna ikut dibuat)
+python g1_hitamputih.py    # G1 hitam putih
+python check_content.py    # cek sebelum build
+python build.py            # output/paper.docx
+python build.py --pdf      # + output/paper.pdf (butuh Microsoft Word dan docx2pdf)
+```
+
+`build.py` memakai template dosen di `template/`.

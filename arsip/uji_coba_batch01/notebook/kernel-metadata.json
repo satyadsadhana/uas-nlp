@@ -1,0 +1,13 @@
+{
+  "id": "iwayansatya/uas-nlp-uji-coba-qlora-batch01",
+  "title": "UAS NLP Uji Coba QLoRA Batch01",
+  "code_file": "uji_coba_qlora_batch01.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["iwayansatya/uas-nlp-abstrak-en-id-batch01"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

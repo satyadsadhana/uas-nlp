@@ -1,0 +1,101 @@
+[{"stream_name":"stderr","time":6.944775194,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.944832088,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.891759288,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.891815505,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.89182017,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.891823059,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.500640073,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.500668957,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.500680952,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.500683742,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":47.706981476,"data":"transformers 5.24.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":47.716057834,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":48.787895642,"data":"Latih 16 | validasi 4\n"}
+,{"stream_name":"stdout","time":48.787930435,"data":"{2022: 4, 2023: 4, 2024: 4, 2025: 4} {2022: 4}\n"}
+,{"stream_name":"stderr","time":49.014738674,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":49.014769511,"data":"\n"}
+,{"stream_name":"stderr","time":49.014775416,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":51.335924892,"data":"Penanda akhir: '\u003c|eot_id|\u003e'\n"}
+,{"stream_name":"stdout","time":51.335962568,"data":"\u003c|begin_of_text|\u003e\u003c|start_header_id|\u003euser\u003c|end_header_id|\u003e\n"}
+,{"stream_name":"stdout","time":51.335969222,"data":"\n"}
+,{"stream_name":"stdout","time":51.335999891,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":51.336010092,"data":"\n"}
+,{"stream_name":"stdout","time":51.33601511,"data":"In order to solve the problem of high false positive rate and false negative rate of mobile robot motion signal anomaly detection, a new method based on deep learning is designed. The abnormal state of mobile robot is analyzed, and the feature of mobile robot running data is extracted by using correlation dimension. The PNN training is completed by adopting the multi-neural network structure of deep learning to deal with the abnormal state sample data of the robot. Based on the motion control method and double evolutionary probabili\n"}
+,{"stream_name":"stdout","time":51.382156832,"data":"Token prompt+terjemahan: rata-rata 718, maks 1121 | MAX_LEN=1664 | terpotong: 0\n"}
+,{"stream_name":"stdout","time":197.632971424,"data":"LlamaForCausalLM\n"}
+,{"stream_name":"stdout","time":197.633014238,"data":"Memori GPU 0: 5.70 GB\n"}
+,{"stream_name":"stderr","time":1299.831397361,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stderr","time":1299.831456139,"data":"\n"}
+,{"stream_name":"stderr","time":1299.831464628,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stdout","time":1299.832664888,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":1299.878520276,"data":"Selesai 18.4 menit | Baseline: {'BLEU': 53.44, 'chrF': 76.21}\n"}
+,{"stream_name":"stdout","time":1299.878546408,"data":"\n"}
+,{"stream_name":"stdout","time":1299.878553833,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":1299.878563421,"data":" Kami menunjukkan bahwa dalam jaringan kooperatif N-agennya, satu dapat merancang kebijakan lokal yang dapat dieksekusi oleh agen sehingga hasil penjumlahan diskon dari rata-rata penghargaan (nilai) yang dihasilkan dengan baik mendekati nilai optimal yang dihitung atas semua (termasuk non-lokal) kebijakan. Secara spesifik, kami membuktikan bahwa jika |X| dan |U| mewakili ukuran ruang keadaan dan ruang tindakan individu agen, maka untuk diskon faktor yang cukup kecil, kesalahan pendekatan diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, dalam kasus khusus di mana fungsi penghargaan dan transisi keadaan independen dari distribusi tindakan populasi, kesalahan membaik menjadi O(e) di mana e ≜ 1/√N √|X|. Akhirnya, kami juga mengembangkan algoritma untuk secara eksplisit membangu\n"}
+,{"stream_name":"stderr","time":1300.025057352,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":1300.025085402,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1300.025114877,"data":"\n"}
+,{"stream_name":"stderr","time":1300.025120665,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":1300.025125846,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":1301.225724157,"data":"trainable params: 41,943,040 || all params: 8,072,204,288 || trainable%: 0.5196\n"}
+,{"stream_name":"stdout","time":1586.537034288,"data":"Training selesai 4.8 menit | checkpoint terbaik: /kaggle/working/ckpt_sahabatai_8b/checkpoint-5\n"}
+,{"stream_name":"stdout","time":3108.938164992,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":3108.942013671,"data":"Selesai 25.4 menit | Sesudah tuning: {'BLEU': 57.12, 'chrF': 79.5}\n"}
+,{"stream_name":"stdout","time":3109.021256931,"data":"Abstrak yang membaik: 4 dari 4\n"}
+,{"stream_name":"stdout","time":3109.021304207,"data":"Rata-rata kata abstrak_id: 180\n"}
+,{"stream_name":"stdout","time":3109.021312537,"data":"Rata-rata kata pred_baseline: 183\n"}
+,{"stream_name":"stdout","time":3109.021328978,"data":"Rata-rata kata pred_tuning: 179\n"}
+,{"stream_name":"stdout","time":3109.021333328,"data":"\n"}
+,{"stream_name":"stdout","time":3109.021337223,"data":"=== SUMBER ===\n"}
+,{"stream_name":"stdout","time":3109.021344836,"data":" We show that in a cooperative N-agent network, one can design locally executable policies for the agents such that the resulting discounted sum of average rewards (value) well approximates the optimal value computed over all (including non-local) policies. Specifically, we prove that, if |X |, |U| denote the size of state, and action spaces of individual agents, then for sufficiently small discount factor, the approximation error is given by O(e) where e ≜ 1/√N | [√|X| +√|U| ]. Moreover, in a special case where the reward and state transition functions are independent√ of the action distribution of the population, the error improves to O(e) where e ≜ 1/√N √|X |. Finally, we also devise an al\n"}
+,{"stream_name":"stdout","time":3109.021355256,"data":"\n"}
+,{"stream_name":"stdout","time":3109.021359009,"data":"=== ACUAN (guru) ===\n"}
+,{"stream_name":"stdout","time":3109.021363935,"data":" Kami menunjukkan bahwa pada jaringan N-agen kooperatif, orang dapat merancang kebijakan yang dapat dieksekusi secara lokal untuk para agen sedemikian rupa sehingga jumlah terdiskonto dari reward rata-rata (nilai) yang dihasilkan mengaproksimasi dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk non-lokal). Secara spesifik, kami membuktikan bahwa, jika |X |, |U| menyatakan ukuran ruang keadaan dan aksi agen individual, maka untuk faktor diskon yang cukup kecil, galat aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, pada kasus khusus di mana fungsi reward dan transisi keadaan independen√ terhadap distribusi aksi populasi, galat membaik menjadi O\n"}
+,{"stream_name":"stdout","time":3109.021370283,"data":"\n"}
+,{"stream_name":"stdout","time":3109.021373846,"data":"=== SEBELUM ===\n"}
+,{"stream_name":"stdout","time":3109.021379216,"data":" Kami menunjukkan bahwa dalam jaringan kooperatif N-agennya, satu dapat merancang kebijakan lokal yang dapat dieksekusi oleh agen sehingga hasil penjumlahan diskon dari rata-rata penghargaan (nilai) yang dihasilkan dengan baik mendekati nilai optimal yang dihitung atas semua (termasuk non-lokal) kebijakan. Secara spesifik, kami membuktikan bahwa jika |X| dan |U| mewakili ukuran ruang keadaan dan ruang tindakan individu agen, maka untuk diskon faktor yang cukup kecil, kesalahan pendekatan diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, dalam kasus khusus di mana fungsi penghargaan dan transisi keadaan independen dari distribusi tindakan populasi, kesalahan membaik menjadi O(e\n"}
+,{"stream_name":"stdout","time":3109.021384897,"data":"\n"}
+,{"stream_name":"stdout","time":3109.021387883,"data":"=== SESUDAH ===\n"}
+,{"stream_name":"stdout","time":3109.021391567,"data":" Kami menunjukkan bahwa pada jaringan kooperatif N-agennya, satu dapat merancang kebijakan lokal yang dapat dieksekusi oleh agen-agen sehingga hasil penjumlahan diskon rata-rata hadiah (nilai) yang dihasilkan dengan baik mendekati nilai optimal yang dihitung atas semua (termasuk non-lokal) kebijakan. Secara spesifik, kami membuktikan bahwa jika |X| dan |U| mewakili ukuran ruang keadaan dan ruang aksi individu agen, maka untuk diskon faktor yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selanjutnya, dalam kasus khusus di mana fungsi hadiah dan transisi keadaan independen dari distribusi aksi populasi, kesalahan membaik menjadi O(e) di mana e ≜ 1/√\n"}
+,{"stream_name":"stdout","time":3118.624882949,"data":"{\n"}
+,{"stream_name":"stdout","time":3118.624918258,"data":"  \"model\": \"GoToCompany/llama3-8b-cpt-sahabatai-v1-instruct\",\n"}
+,{"stream_name":"stdout","time":3118.624952122,"data":"  \"epochs\": 2,\n"}
+,{"stream_name":"stdout","time":3118.624955795,"data":"  \"lr\": 0.0002,\n"}
+,{"stream_name":"stdout","time":3118.624959126,"data":"  \"lora_r\": 16,\n"}
+,{"stream_name":"stdout","time":3118.624962456,"data":"  \"batch_efektif\": 16,\n"}
+,{"stream_name":"stdout","time":3118.624965669,"data":"  \"max_len\": 1664,\n"}
+,{"stream_name":"stdout","time":3118.624970642,"data":"  \"fp32\": false,\n"}
+,{"stream_name":"stdout","time":3118.624978876,"data":"  \"n_latih\": 16,\n"}
+,{"stream_name":"stdout","time":3118.624981503,"data":"  \"n_val\": 4,\n"}
+,{"stream_name":"stdout","time":3118.62500151,"data":"  \"checkpoint_terbaik\": \"/kaggle/working/ckpt_sahabatai_8b/checkpoint-5\",\n"}
+,{"stream_name":"stdout","time":3118.625005835,"data":"  \"menit_baseline\": 18.4,\n"}
+,{"stream_name":"stdout","time":3118.625009577,"data":"  \"menit_training\": 4.8,\n"}
+,{"stream_name":"stdout","time":3118.625012857,"data":"  \"menit_evaluasi\": 25.4,\n"}
+,{"stream_name":"stdout","time":3118.625016802,"data":"  \"menit_total\": 51.0,\n"}
+,{"stream_name":"stdout","time":3118.625020259,"data":"  \"gpu\": [\n"}
+,{"stream_name":"stdout","time":3118.625024138,"data":"    \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":3118.625027422,"data":"  ],\n"}
+,{"stream_name":"stdout","time":3118.625030517,"data":"  \"transformers\": \"5.24.0\",\n"}
+,{"stream_name":"stdout","time":3118.625033725,"data":"  \"skor_sebelum\": {\n"}
+,{"stream_name":"stdout","time":3118.625036662,"data":"    \"BLEU\": 53.44,\n"}
+,{"stream_name":"stdout","time":3118.625040056,"data":"    \"chrF\": 76.21\n"}
+,{"stream_name":"stdout","time":3118.625043198,"data":"  },\n"}
+,{"stream_name":"stdout","time":3118.625046852,"data":"  \"skor_sesudah\": {\n"}
+,{"stream_name":"stdout","time":3118.625050421,"data":"    \"BLEU\": 57.12,\n"}
+,{"stream_name":"stdout","time":3118.625053404,"data":"    \"chrF\": 79.5\n"}
+,{"stream_name":"stdout","time":3118.625056338,"data":"  },\n"}
+,{"stream_name":"stdout","time":3118.62505952,"data":"  \"smoke_test\": true\n"}
+,{"stream_name":"stdout","time":3118.625062771,"data":"}\n"}
+,{"stream_name":"stdout","time":3118.625065888,"data":"\n"}
+,{"stream_name":"stdout","time":3118.625069227,"data":"SELESAI. Unduh /kaggle/working/hasil_sahabatai_8b.zip dari tab Output.\n"}
+,{"stream_name":"stderr","time":3124.758668497,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3124.758708435,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3124.934915859,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3124.934952082,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3125.757079887,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3125.864503463,"data":"[NbConvertApp] Writing 210869 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3128.41120238,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3129.03917114,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3129.039197252,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3129.039590449,"data":"[NbConvertApp] Writing 470223 bytes to __results__.html\n"}
+]

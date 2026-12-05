@@ -1,0 +1,3 @@
+model,kondisi,BLEU,chrF,selisih_BLEU,selisih_chrF
+cendol-llama2-7b-inst,sebelum tuning,0.88,16.43,0.0,0.0
+cendol-llama2-7b-inst,sesudah QLoRA (16 abstrak),6.0,25.57,5.12,9.14

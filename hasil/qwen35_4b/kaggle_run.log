@@ -1,0 +1,225 @@
+[{"stream_name":"stderr","time":8.075469922,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.07554086,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.075547031,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.075550828,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.694171395,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.694251802,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.694261635,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.69426574,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":49.652554441,"data":"transformers 5.24.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":49.661911547,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":50.836895206,"data":"Latih 1800 | validasi 200\n"}
+,{"stream_name":"stdout","time":50.836930668,"data":"{2022: 450, 2023: 450, 2024: 450, 2025: 450} {2022: 50, 2023: 50, 2024: 50, 2025: 50}\n"}
+,{"stream_name":"stderr","time":51.237941811,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":51.237994106,"data":"\n"}
+,{"stream_name":"stderr","time":51.238022754,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":54.00169361,"data":"Penanda akhir: '\u003c|im_end|\u003e'\n"}
+,{"stream_name":"stdout","time":54.00173458,"data":"\u003c|im_start|\u003euser\n"}
+,{"stream_name":"stdout","time":54.001745354,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":54.00175225,"data":"\n"}
+,{"stream_name":"stdout","time":54.001764882,"data":"In order to solve the problem of high false positive rate and false negative rate of mobile robot motion signal anomaly detection, a new method based on deep learning is designed. The abnormal state of mobile robot is analyzed, and the feature of mobile robot running data is extracted by using correlation dimension. The PNN training is completed by adopting the multi-neural network structure of deep learning to deal with the abnormal state sample data of the robot. Based on the motion control method and double evolutionary probability neural network, the abnormal motion sig\n"}
+,{"stream_name":"stdout","time":57.078958184,"data":"Token prompt+terjemahan: rata-rata 606, maks 1329 | MAX_LEN=1536 | terpotong: 0\n"}
+,{"stream_name":"stdout","time":123.745148039,"data":"Qwen3_5ForCausalLM\n"}
+,{"stream_name":"stdout","time":123.745185288,"data":"Memori GPU 0: 4.39 GB\n"}
+,{"stream_name":"stderr","time":124.401819745,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":124.401885762,"data":"\n"}
+,{"stream_name":"stderr","time":124.401893671,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":125.534062067,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":125.534101911,"data":"\n"}
+,{"stream_name":"stderr","time":125.534106877,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":136.203246129,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":136.203307472,"data":"\n"}
+,{"stream_name":"stderr","time":136.203318304,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":136.203325196,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":136.203331881,"data":"\n"}
+,{"stream_name":"stderr","time":136.203336156,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":305.675673691,"data":"  8/200\n"}
+,{"stream_name":"stdout","time":458.502549311,"data":"  16/200\n"}
+,{"stream_name":"stdout","time":589.237697537,"data":"  24/200\n"}
+,{"stream_name":"stdout","time":721.32035592,"data":"  32/200\n"}
+,{"stream_name":"stdout","time":839.636169878,"data":"  40/200\n"}
+,{"stream_name":"stdout","time":967.690849938,"data":"  48/200\n"}
+,{"stream_name":"stdout","time":1077.283587425,"data":"  56/200\n"}
+,{"stream_name":"stdout","time":1218.761695967,"data":"  64/200\n"}
+,{"stream_name":"stdout","time":1319.596994182,"data":"  72/200\n"}
+,{"stream_name":"stdout","time":1423.52952046,"data":"  80/200\n"}
+,{"stream_name":"stdout","time":1525.195368858,"data":"  88/200\n"}
+,{"stream_name":"stdout","time":1617.440054135,"data":"  96/200\n"}
+,{"stream_name":"stdout","time":1709.509860838,"data":"  104/200\n"}
+,{"stream_name":"stdout","time":1804.96518608,"data":"  112/200\n"}
+,{"stream_name":"stdout","time":1907.189217605,"data":"  120/200\n"}
+,{"stream_name":"stdout","time":2010.792227899,"data":"  128/200\n"}
+,{"stream_name":"stdout","time":2100.767564818,"data":"  136/200\n"}
+,{"stream_name":"stdout","time":2189.982213537,"data":"  144/200\n"}
+,{"stream_name":"stdout","time":2267.474940874,"data":"  152/200\n"}
+,{"stream_name":"stdout","time":2345.228392096,"data":"  160/200\n"}
+,{"stream_name":"stdout","time":2424.392346912,"data":"  168/200\n"}
+,{"stream_name":"stdout","time":2506.605424061,"data":"  176/200\n"}
+,{"stream_name":"stdout","time":2570.607166349,"data":"  184/200\n"}
+,{"stream_name":"stdout","time":2642.727689664,"data":"  192/200\n"}
+,{"stream_name":"stdout","time":2695.175434695,"data":"  200/200\n"}
+,{"stream_name":"stdout","time":2696.157673388,"data":"Selesai 42.9 menit | Baseline: {'BLEU': 52.57, 'chrF': 78.93}\n"}
+,{"stream_name":"stdout","time":2696.1577014,"data":"\n"}
+,{"stream_name":"stdout","time":2696.157707074,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":2696.157716535,"data":" Kami menunjukkan bahwa dalam jaringan kolaboratif beranggotakan agen-N, kebijakan yang dapat dieksekusi secara lokal dapat dirancang sedemikian rupa sehingga jumlah diskonto dari imbalan rata-rata (nilai) yang dihasilkan mendekati dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa jika |X| dan |U| masing-masing menyatakan ukuran ruang keadaan dan ruang aksi bagi agen individu, maka untuk faktor diskonto yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N ⋅ (√|X| + √|U|). Lebih lanjut, dalam kasus khusus di mana fungsi imbalan dan transisi keadaan independen terhadap distribusi aksi populasi, kesalahan tersebut meningkat menjadi O(e) di mana e ≜ 1/√N ⋅ √|X|. Terakhir, kami juga merancang\n"}
+,{"stream_name":"stderr","time":2701.703998203,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":2701.704044547,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2701.704051212,"data":"\n"}
+,{"stream_name":"stderr","time":2701.704056849,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":2701.704062637,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2702.51280276,"data":"trainable params: 30,474,240 || all params: 4,236,225,536 || trainable%: 0.7194\n"}
+,{"stream_name":"stdout","time":32275.665884302,"data":"Training selesai 492.9 menit | checkpoint terbaik: /kaggle/working/ckpt_qwen35_4b/checkpoint-226\n"}
+,{"stream_name":"stdout","time":32275.665933195,"data":"grad_norm: [0.464, 0.38, 0.374, 0.377, 0.366, 0.336, 0.331, 0.338, 0.312, 0.36, 0.309, 0.322, 0.333, 0.492, 0.347, 0.342, 0.341, 0.472, 0.412, 0.357]\n"}
+,{"stream_name":"stdout","time":32460.118863133,"data":"  8/200\n"}
+,{"stream_name":"stdout","time":32603.155523108,"data":"  16/200\n"}
+,{"stream_name":"stdout","time":32735.252929775,"data":"  24/200\n"}
+,{"stream_name":"stdout","time":32852.93880064,"data":"  32/200\n"}
+,{"stream_name":"stdout","time":32966.629601426,"data":"  40/200\n"}
+,{"stream_name":"stdout","time":33085.17392923,"data":"  48/200\n"}
+,{"stream_name":"stdout","time":33191.260523751,"data":"  56/200\n"}
+,{"stream_name":"stdout","time":33327.848981388,"data":"  64/200\n"}
+,{"stream_name":"stdout","time":33431.57513308,"data":"  72/200\n"}
+,{"stream_name":"stdout","time":33536.261081282,"data":"  80/200\n"}
+,{"stream_name":"stdout","time":33633.172535966,"data":"  88/200\n"}
+,{"stream_name":"stdout","time":33721.982293352,"data":"  96/200\n"}
+,{"stream_name":"stdout","time":33811.374457047,"data":"  104/200\n"}
+,{"stream_name":"stdout","time":33904.810150467,"data":"  112/200\n"}
+,{"stream_name":"stdout","time":33994.164968231,"data":"  120/200\n"}
+,{"stream_name":"stdout","time":34094.375010271,"data":"  128/200\n"}
+,{"stream_name":"stdout","time":34181.154183243,"data":"  136/200\n"}
+,{"stream_name":"stdout","time":34268.633173202,"data":"  144/200\n"}
+,{"stream_name":"stdout","time":34345.188837282,"data":"  152/200\n"}
+,{"stream_name":"stdout","time":34421.428868309,"data":"  160/200\n"}
+,{"stream_name":"stdout","time":34497.719618327,"data":"  168/200\n"}
+,{"stream_name":"stdout","time":34579.203834358,"data":"  176/200\n"}
+,{"stream_name":"stdout","time":34644.734774336,"data":"  184/200\n"}
+,{"stream_name":"stdout","time":34714.006090374,"data":"  192/200\n"}
+,{"stream_name":"stdout","time":34765.777045798,"data":"  200/200\n"}
+,{"stream_name":"stdout","time":34766.70826291,"data":"Selesai 41.5 menit | Sesudah tuning: {'BLEU': 71.81, 'chrF': 87.31}\n"}
+,{"stream_name":"stdout","time":34768.172287249,"data":"Abstrak yang membaik: 196 dari 200\n"}
+,{"stream_name":"stdout","time":34768.172319157,"data":"Rata-rata kata abstrak_id: 177\n"}
+,{"stream_name":"stdout","time":34768.17232515,"data":"Rata-rata kata pred_baseline: 181\n"}
+,{"stream_name":"stdout","time":34768.172330307,"data":"Rata-rata kata pred_tuning: 177\n"}
+,{"stream_name":"stdout","time":34768.172334759,"data":"\n"}
+,{"stream_name":"stdout","time":34768.172339339,"data":"=== SUMBER ===\n"}
+,{"stream_name":"stdout","time":34768.172347164,"data":" We show that in a cooperative N-agent network, one can design locally executable policies for the agents such that the resulting discounted sum of average rewards (value) well approximates the optimal value computed over all (including non-local) policies. Specifically, we prove that, if |X |, |U| denote the size of state, and action spaces of individual agents, then for sufficiently small discount factor, the approximation error is given by O(e) where e ≜ 1/√N | [√|X| +√|U| ]. Moreover, in a special case where the reward and state transition functions are independent√ of the action distribution of the population, the error improves to O(e) where e ≜ 1/√N √|X |. Finally, we also devise an al\n"}
+,{"stream_name":"stdout","time":34768.172356705,"data":"\n"}
+,{"stream_name":"stdout","time":34768.172360625,"data":"=== ACUAN (guru) ===\n"}
+,{"stream_name":"stdout","time":34768.172366721,"data":" Kami menunjukkan bahwa pada jaringan N-agen kooperatif, orang dapat merancang kebijakan yang dapat dieksekusi secara lokal untuk para agen sedemikian rupa sehingga jumlah terdiskonto dari reward rata-rata (nilai) yang dihasilkan mengaproksimasi dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk non-lokal). Secara spesifik, kami membuktikan bahwa, jika |X |, |U| menyatakan ukuran ruang keadaan dan aksi agen individual, maka untuk faktor diskon yang cukup kecil, galat aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, pada kasus khusus di mana fungsi reward dan transisi keadaan independen√ terhadap distribusi aksi populasi, galat membaik menjadi O\n"}
+,{"stream_name":"stdout","time":34768.172376353,"data":"\n"}
+,{"stream_name":"stdout","time":34768.172379192,"data":"=== SEBELUM ===\n"}
+,{"stream_name":"stdout","time":34768.172396776,"data":" Kami menunjukkan bahwa dalam jaringan kolaboratif beranggotakan agen-N, kebijakan yang dapat dieksekusi secara lokal dapat dirancang sedemikian rupa sehingga jumlah diskonto dari imbalan rata-rata (nilai) yang dihasilkan mendekati dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa jika |X| dan |U| masing-masing menyatakan ukuran ruang keadaan dan ruang aksi bagi agen individu, maka untuk faktor diskonto yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N ⋅ (√|X| + √|U|). Lebih lanjut, dalam kasus khusus di mana fungsi imbalan dan transisi keadaan independen terhadap distribusi aksi popula\n"}
+,{"stream_name":"stdout","time":34768.172411019,"data":"\n"}
+,{"stream_name":"stdout","time":34768.172414979,"data":"=== SESUDAH ===\n"}
+,{"stream_name":"stdout","time":34768.17243335,"data":" Kami menunjukkan bahwa pada jaringan N-agen kooperatif, kebijakan yang dapat dieksekusi secara lokal dapat dirancang untuk agen-agen tersebut sehingga jumlah terdiskonto dari rata-rata imbalan (nilai) yang dihasilkan mengaproksimasi dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa jika |X | dan |U| masing-masing menyatakan ukuran ruang keadaan dan ruang aksi agen individu, maka untuk faktor diskonto yang cukup kecil, galat aproksimasi diberikan oleh O(e) dengan e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, pada kasus khusus ketika fungsi imbalan dan transisi keadaan tidak bergantung pada distribusi aksi populasi, galat\n"}
+,{"stream_name":"stdout","time":34775.103082482,"data":"{\n"}
+,{"stream_name":"stdout","time":34775.103114205,"data":"  \"model\": \"Qwen/Qwen3.5-4B\",\n"}
+,{"stream_name":"stdout","time":34775.103119526,"data":"  \"epochs\": 2,\n"}
+,{"stream_name":"stdout","time":34775.103123234,"data":"  \"lr\": 0.0002,\n"}
+,{"stream_name":"stdout","time":34775.103126704,"data":"  \"lora_r\": 16,\n"}
+,{"stream_name":"stdout","time":34775.10313063,"data":"  \"batch_efektif\": 16,\n"}
+,{"stream_name":"stdout","time":34775.103133866,"data":"  \"max_len\": 1536,\n"}
+,{"stream_name":"stdout","time":34775.103137261,"data":"  \"fp32\": true,\n"}
+,{"stream_name":"stdout","time":34775.10314078,"data":"  \"n_latih\": 1800,\n"}
+,{"stream_name":"stdout","time":34775.103144547,"data":"  \"n_val\": 200,\n"}
+,{"stream_name":"stdout","time":34775.103148322,"data":"  \"checkpoint_terbaik\": \"/kaggle/working/ckpt_qwen35_4b/checkpoint-226\",\n"}
+,{"stream_name":"stdout","time":34775.103151986,"data":"  \"menit_baseline\": 42.9,\n"}
+,{"stream_name":"stdout","time":34775.103155284,"data":"  \"menit_training\": 492.9,\n"}
+,{"stream_name":"stdout","time":34775.103158766,"data":"  \"menit_evaluasi\": 41.5,\n"}
+,{"stream_name":"stdout","time":34775.103162241,"data":"  \"menit_total\": 578.7,\n"}
+,{"stream_name":"stdout","time":34775.103165776,"data":"  \"gpu\": [\n"}
+,{"stream_name":"stdout","time":34775.103169174,"data":"    \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":34775.103173201,"data":"  ],\n"}
+,{"stream_name":"stdout","time":34775.103176481,"data":"  \"transformers\": \"5.24.0\",\n"}
+,{"stream_name":"stdout","time":34775.103180049,"data":"  \"skor_sebelum\": {\n"}
+,{"stream_name":"stdout","time":34775.103183256,"data":"    \"BLEU\": 52.57,\n"}
+,{"stream_name":"stdout","time":34775.103186689,"data":"    \"chrF\": 78.93\n"}
+,{"stream_name":"stdout","time":34775.103190772,"data":"  },\n"}
+,{"stream_name":"stdout","time":34775.1031943,"data":"  \"skor_sesudah\": {\n"}
+,{"stream_name":"stdout","time":34775.103197944,"data":"    \"BLEU\": 71.81,\n"}
+,{"stream_name":"stdout","time":34775.103201132,"data":"    \"chrF\": 87.31\n"}
+,{"stream_name":"stdout","time":34775.103204151,"data":"  },\n"}
+,{"stream_name":"stdout","time":34775.103208643,"data":"  \"smoke_test\": false\n"}
+,{"stream_name":"stdout","time":34775.103216584,"data":"}\n"}
+,{"stream_name":"stdout","time":34775.103219557,"data":"\n"}
+,{"stream_name":"stdout","time":34775.103221872,"data":"Hasil training dan validasi tersimpan di /kaggle/working/hasil_qwen35_4b.zip. Lanjut ke uji data tes.\n"}
+,{"stream_name":"stdout","time":34775.627646623,"data":"Data tes: 100 abstrak\n"}
+,{"stream_name":"stdout","time":34931.267072338,"data":"  8/100\n"}
+,{"stream_name":"stdout","time":35062.24477638,"data":"  16/100\n"}
+,{"stream_name":"stdout","time":35194.339182693,"data":"  24/100\n"}
+,{"stream_name":"stdout","time":35321.222035162,"data":"  32/100\n"}
+,{"stream_name":"stdout","time":35440.998815034,"data":"  40/100\n"}
+,{"stream_name":"stdout","time":35554.196546289,"data":"  48/100\n"}
+,{"stream_name":"stdout","time":35658.67509047,"data":"  56/100\n"}
+,{"stream_name":"stdout","time":35777.01634887,"data":"  64/100\n"}
+,{"stream_name":"stdout","time":35875.413855111,"data":"  72/100\n"}
+,{"stream_name":"stdout","time":35963.312343501,"data":"  80/100\n"}
+,{"stream_name":"stdout","time":36066.200737358,"data":"  88/100\n"}
+,{"stream_name":"stdout","time":36153.057024271,"data":"  96/100\n"}
+,{"stream_name":"stdout","time":36191.303743461,"data":"  100/100\n"}
+,{"stream_name":"stdout","time":36343.342361908,"data":"  8/100\n"}
+,{"stream_name":"stdout","time":36474.301618369,"data":"  16/100\n"}
+,{"stream_name":"stdout","time":36603.837919499,"data":"  24/100\n"}
+,{"stream_name":"stdout","time":36734.311504714,"data":"  32/100\n"}
+,{"stream_name":"stdout","time":36855.023989729,"data":"  40/100\n"}
+,{"stream_name":"stdout","time":36964.908985658,"data":"  48/100\n"}
+,{"stream_name":"stdout","time":37069.505340681,"data":"  56/100\n"}
+,{"stream_name":"stdout","time":37192.217501183,"data":"  64/100\n"}
+,{"stream_name":"stdout","time":37291.152343872,"data":"  72/100\n"}
+,{"stream_name":"stdout","time":37377.324685306,"data":"  80/100\n"}
+,{"stream_name":"stdout","time":37483.721844005,"data":"  88/100\n"}
+,{"stream_name":"stdout","time":37574.604883183,"data":"  96/100\n"}
+,{"stream_name":"stdout","time":37612.289949487,"data":"  100/100\n"}
+,{"stream_name":"stdout","time":37614.305886342,"data":"Selesai 47.3 menit | abstrak yang membaik: 87 dari 100\n"}
+,{"stream_name":"stdout","time":37620.16321013,"data":"{\n"}
+,{"stream_name":"stdout","time":37620.163267583,"data":"  \"model\": \"Qwen/Qwen3.5-4B\",\n"}
+,{"stream_name":"stdout","time":37620.163277113,"data":"  \"epochs\": 2,\n"}
+,{"stream_name":"stdout","time":37620.163282013,"data":"  \"lr\": 0.0002,\n"}
+,{"stream_name":"stdout","time":37620.163286677,"data":"  \"lora_r\": 16,\n"}
+,{"stream_name":"stdout","time":37620.163291711,"data":"  \"batch_efektif\": 16,\n"}
+,{"stream_name":"stdout","time":37620.163296424,"data":"  \"max_len\": 1536,\n"}
+,{"stream_name":"stdout","time":37620.163301164,"data":"  \"fp32\": true,\n"}
+,{"stream_name":"stdout","time":37620.163305457,"data":"  \"n_latih\": 1800,\n"}
+,{"stream_name":"stdout","time":37620.163309936,"data":"  \"n_val\": 200,\n"}
+,{"stream_name":"stdout","time":37620.163314736,"data":"  \"checkpoint_terbaik\": \"/kaggle/working/ckpt_qwen35_4b/checkpoint-226\",\n"}
+,{"stream_name":"stdout","time":37620.163320609,"data":"  \"menit_baseline\": 42.9,\n"}
+,{"stream_name":"stdout","time":37620.163325416,"data":"  \"menit_training\": 492.9,\n"}
+,{"stream_name":"stdout","time":37620.163330271,"data":"  \"menit_evaluasi\": 41.5,\n"}
+,{"stream_name":"stdout","time":37620.163334559,"data":"  \"menit_total\": 626.1,\n"}
+,{"stream_name":"stdout","time":37620.163339235,"data":"  \"gpu\": [\n"}
+,{"stream_name":"stdout","time":37620.163343913,"data":"    \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":37620.163348574,"data":"  ],\n"}
+,{"stream_name":"stdout","time":37620.163353026,"data":"  \"transformers\": \"5.24.0\",\n"}
+,{"stream_name":"stdout","time":37620.163357784,"data":"  \"skor_sebelum\": {\n"}
+,{"stream_name":"stdout","time":37620.163362595,"data":"    \"BLEU\": 52.57,\n"}
+,{"stream_name":"stdout","time":37620.163367298,"data":"    \"chrF\": 78.93\n"}
+,{"stream_name":"stdout","time":37620.163371845,"data":"  },\n"}
+,{"stream_name":"stdout","time":37620.163377165,"data":"  \"skor_sesudah\": {\n"}
+,{"stream_name":"stdout","time":37620.163382336,"data":"    \"BLEU\": 71.81,\n"}
+,{"stream_name":"stdout","time":37620.16339887,"data":"    \"chrF\": 87.31\n"}
+,{"stream_name":"stdout","time":37620.163416183,"data":"  },\n"}
+,{"stream_name":"stdout","time":37620.16341957,"data":"  \"smoke_test\": false,\n"}
+,{"stream_name":"stdout","time":37620.16342314,"data":"  \"n_test\": 100,\n"}
+,{"stream_name":"stdout","time":37620.1634271,"data":"  \"menit_test\": 47.3,\n"}
+,{"stream_name":"stdout","time":37620.163431099,"data":"  \"skor_test_sebelum\": {\n"}
+,{"stream_name":"stdout","time":37620.163434721,"data":"    \"BLEU\": 43.55,\n"}
+,{"stream_name":"stdout","time":37620.163438183,"data":"    \"chrF\": 73.23\n"}
+,{"stream_name":"stdout","time":37620.163441518,"data":"  },\n"}
+,{"stream_name":"stdout","time":37620.163444565,"data":"  \"skor_test_sesudah\": {\n"}
+,{"stream_name":"stdout","time":37620.163448826,"data":"    \"BLEU\": 50.82,\n"}
+,{"stream_name":"stdout","time":37620.16345235,"data":"    \"chrF\": 76.7\n"}
+,{"stream_name":"stdout","time":37620.163456329,"data":"  }\n"}
+,{"stream_name":"stdout","time":37620.163460052,"data":"}\n"}
+,{"stream_name":"stdout","time":37620.163760519,"data":"\n"}
+,{"stream_name":"stdout","time":37620.163770698,"data":"SELESAI. Unduh /kaggle/working/hasil_qwen35_4b.zip dari tab Output.\n"}
+,{"stream_name":"stderr","time":37626.020798063,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":37626.020838258,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":37626.187676766,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":37626.187714167,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":37626.966385024,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":37627.072391324,"data":"[NbConvertApp] Writing 202409 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":37629.554056952,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":37630.165589635,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":37630.165627328,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":37630.165832954,"data":"[NbConvertApp] Writing 481179 bytes to __results__.html\n"}
+]

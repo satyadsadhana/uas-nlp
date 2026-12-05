@@ -1,0 +1,108 @@
+[{"stream_name":"stderr","time":8.379187869999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.379239827,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.379244354,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.379247473,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.034452105,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.03448283,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.034487397,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.034491042,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":55.796762368,"data":"transformers 5.24.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":55.806881688,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":56.211749267,"data":"Latih 16 | validasi 4\n"}
+,{"stream_name":"stdout","time":56.211781012,"data":"{2022: 4, 2023: 4, 2024: 4, 2025: 4} {2022: 4}\n"}
+,{"stream_name":"stderr","time":56.735569132,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":56.735605422,"data":"\n"}
+,{"stream_name":"stderr","time":56.735610054,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":59.09841924,"data":"Penanda akhir: '\u003c|im_end|\u003e'\n"}
+,{"stream_name":"stdout","time":59.098469033,"data":"\u003c|im_start|\u003euser\n"}
+,{"stream_name":"stdout","time":59.098479107,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":59.098490154,"data":"\n"}
+,{"stream_name":"stdout","time":59.098497105,"data":"In order to solve the problem of high false positive rate and false negative rate of mobile robot motion signal anomaly detection, a new method based on deep learning is designed. The abnormal state of mobile robot is analyzed, and the feature of mobile robot running data is extracted by using correlation dimension. The PNN training is completed by adopting the multi-neural network structure of deep learning to deal with the abnormal state sample data of the robot. Based on the motion control method and double evolutionary probability neural network, the abnormal motion sig\n"}
+,{"stream_name":"stdout","time":59.154091355,"data":"Token prompt+terjemahan: rata-rata 592, maks 927 | MAX_LEN=1536 | terpotong: 0\n"}
+,{"stream_name":"stdout","time":125.87247248,"data":"Qwen3_5ForCausalLM\n"}
+,{"stream_name":"stdout","time":125.872520757,"data":"Memori GPU 0: 4.39 GB\n"}
+,{"stream_name":"stderr","time":126.617605274,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":126.617665522,"data":"\n"}
+,{"stream_name":"stderr","time":126.617673312,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":127.764204501,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":127.764240446,"data":"\n"}
+,{"stream_name":"stderr","time":127.764245219,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":131.950632701,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":131.95067227,"data":"\n"}
+,{"stream_name":"stderr","time":131.950677411,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":131.952112864,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":131.952132717,"data":"\n"}
+,{"stream_name":"stderr","time":131.952136724,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":192.26963465,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":192.300759703,"data":"Selesai 1.1 menit | Baseline: {'BLEU': 56.03, 'chrF': 79.52}\n"}
+,{"stream_name":"stdout","time":192.300781289,"data":"\n"}
+,{"stream_name":"stdout","time":192.300786999,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":192.300794439,"data":" Kami menunjukkan bahwa dalam jaringan kolaboratif beranggotakan agen-N, kebijakan yang dapat dieksekusi secara lokal dapat dirancang sedemikian rupa sehingga jumlah diskonto dari imbalan rata-rata (nilai) yang dihasilkan mendekati dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa jika |X| dan |U| masing-masing menyatakan ukuran ruang keadaan dan ruang aksi bagi agen individu, maka untuk faktor diskonto yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N ⋅ (√|X| + √|U|). Lebih lanjut, dalam kasus khusus di mana fungsi imbalan dan transisi keadaan independen terhadap distribusi aksi populasi, kesalahan tersebut meningkat menjadi O(e) di mana e ≜ 1/√N ⋅ √|X|. Terakhir, kami juga merancang\n"}
+,{"stream_name":"stderr","time":192.600852828,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":192.600896649,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":192.60090375,"data":"\n"}
+,{"stream_name":"stderr","time":192.600908627,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/other.py:215: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v1.2. Use `activation_checkpointing_kwargs` instead.\n"}
+,{"stream_name":"stderr","time":192.60092937,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":193.404785529,"data":"trainable params: 30,474,240 || all params: 4,236,225,536 || trainable%: 0.7194\n"}
+,{"stream_name":"stdout","time":756.605226709,"data":"Training selesai 9.4 menit | checkpoint terbaik: /kaggle/working/ckpt_qwen35_4b/checkpoint-5\n"}
+,{"stream_name":"stdout","time":756.605293711,"data":"grad_norm: [0.738, 0.738, 0.625, 0.403, 0.302]\n"}
+,{"stream_name":"stdout","time":825.296676547,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":825.316990202,"data":"Selesai 1.1 menit | Sesudah tuning: {'BLEU': 67.35, 'chrF': 84.86}\n"}
+,{"stream_name":"stdout","time":825.397045608,"data":"Abstrak yang membaik: 3 dari 4\n"}
+,{"stream_name":"stdout","time":825.397073658,"data":"Rata-rata kata abstrak_id: 180\n"}
+,{"stream_name":"stdout","time":825.397079598,"data":"Rata-rata kata pred_baseline: 188\n"}
+,{"stream_name":"stdout","time":825.39708477,"data":"Rata-rata kata pred_tuning: 188\n"}
+,{"stream_name":"stdout","time":825.39708985,"data":"\n"}
+,{"stream_name":"stdout","time":825.397094065,"data":"=== SUMBER ===\n"}
+,{"stream_name":"stdout","time":825.397100339,"data":" We show that in a cooperative N-agent network, one can design locally executable policies for the agents such that the resulting discounted sum of average rewards (value) well approximates the optimal value computed over all (including non-local) policies. Specifically, we prove that, if |X |, |U| denote the size of state, and action spaces of individual agents, then for sufficiently small discount factor, the approximation error is given by O(e) where e ≜ 1/√N | [√|X| +√|U| ]. Moreover, in a special case where the reward and state transition functions are independent√ of the action distribution of the population, the error improves to O(e) where e ≜ 1/√N √|X |. Finally, we also devise an al\n"}
+,{"stream_name":"stdout","time":825.397109982,"data":"\n"}
+,{"stream_name":"stdout","time":825.397114847,"data":"=== ACUAN (guru) ===\n"}
+,{"stream_name":"stdout","time":825.397119284,"data":" Kami menunjukkan bahwa pada jaringan N-agen kooperatif, orang dapat merancang kebijakan yang dapat dieksekusi secara lokal untuk para agen sedemikian rupa sehingga jumlah terdiskonto dari reward rata-rata (nilai) yang dihasilkan mengaproksimasi dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk non-lokal). Secara spesifik, kami membuktikan bahwa, jika |X |, |U| menyatakan ukuran ruang keadaan dan aksi agen individual, maka untuk faktor diskon yang cukup kecil, galat aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U| ]. Selain itu, pada kasus khusus di mana fungsi reward dan transisi keadaan independen√ terhadap distribusi aksi populasi, galat membaik menjadi O\n"}
+,{"stream_name":"stdout","time":825.397126267,"data":"\n"}
+,{"stream_name":"stdout","time":825.397130845,"data":"=== SEBELUM ===\n"}
+,{"stream_name":"stdout","time":825.397137115,"data":" Kami menunjukkan bahwa dalam jaringan kolaboratif beranggotakan agen-N, kebijakan yang dapat dieksekusi secara lokal dapat dirancang sedemikian rupa sehingga jumlah diskonto dari imbalan rata-rata (nilai) yang dihasilkan mendekati dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa jika |X| dan |U| masing-masing menyatakan ukuran ruang keadaan dan ruang aksi bagi agen individu, maka untuk faktor diskonto yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N ⋅ (√|X| + √|U|). Lebih lanjut, dalam kasus khusus di mana fungsi imbalan dan transisi keadaan independen terhadap distribusi aksi popula\n"}
+,{"stream_name":"stdout","time":825.397144018,"data":"\n"}
+,{"stream_name":"stdout","time":825.397159985,"data":"=== SESUDAH ===\n"}
+,{"stream_name":"stdout","time":825.397164149,"data":" Kami menunjukkan bahwa pada jaringan N agen kooperatif, kita dapat merancang kebijakan yang dapat dieksekusi secara lokal oleh agen-agen sehingga jumlah diskonto dari reward rata-rata (nilai) yang dihasilkan mendekati dengan baik nilai optimal yang dihitung atas semua kebijakan (termasuk kebijakan non-lokal). Secara khusus, kami membuktikan bahwa, jika |X| dan |U| menyatakan ukuran ruang keadaan dan ruang aksi masing-masing agen, maka untuk faktor diskonto yang cukup kecil, kesalahan aproksimasi diberikan oleh O(e) di mana e ≜ 1/√N | [√|X| +√|U|]. Selain itu, pada kasus khusus di mana fungsi reward dan transisi keadaan independen dari distribusi aksi populasi, kesalahannya meningkat menjadi \n"}
+,{"stream_name":"stdout","time":833.078897837,"data":"{\n"}
+,{"stream_name":"stdout","time":833.078930235,"data":"  \"model\": \"Qwen/Qwen3.5-4B\",\n"}
+,{"stream_name":"stdout","time":833.078936004,"data":"  \"epochs\": 2,\n"}
+,{"stream_name":"stdout","time":833.078940067,"data":"  \"lr\": 0.0002,\n"}
+,{"stream_name":"stdout","time":833.078944417,"data":"  \"lora_r\": 16,\n"}
+,{"stream_name":"stdout","time":833.078950437,"data":"  \"batch_efektif\": 16,\n"}
+,{"stream_name":"stdout","time":833.078958969,"data":"  \"max_len\": 1536,\n"}
+,{"stream_name":"stdout","time":833.07896166,"data":"  \"fp32\": true,\n"}
+,{"stream_name":"stdout","time":833.078964167,"data":"  \"n_latih\": 16,\n"}
+,{"stream_name":"stdout","time":833.078966755,"data":"  \"n_val\": 4,\n"}
+,{"stream_name":"stdout","time":833.078969344,"data":"  \"checkpoint_terbaik\": \"/kaggle/working/ckpt_qwen35_4b/checkpoint-5\",\n"}
+,{"stream_name":"stdout","time":833.078972186,"data":"  \"menit_baseline\": 1.1,\n"}
+,{"stream_name":"stdout","time":833.078974805,"data":"  \"menit_training\": 9.4,\n"}
+,{"stream_name":"stdout","time":833.078977459,"data":"  \"menit_evaluasi\": 1.1,\n"}
+,{"stream_name":"stdout","time":833.078979966,"data":"  \"menit_total\": 12.8,\n"}
+,{"stream_name":"stdout","time":833.07898254,"data":"  \"gpu\": [\n"}
+,{"stream_name":"stdout","time":833.078985062,"data":"    \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":833.078987626,"data":"  ],\n"}
+,{"stream_name":"stdout","time":833.078993429,"data":"  \"transformers\": \"5.24.0\",\n"}
+,{"stream_name":"stdout","time":833.07899626,"data":"  \"skor_sebelum\": {\n"}
+,{"stream_name":"stdout","time":833.07899877,"data":"    \"BLEU\": 56.03,\n"}
+,{"stream_name":"stdout","time":833.07900132,"data":"    \"chrF\": 79.52\n"}
+,{"stream_name":"stdout","time":833.079003778,"data":"  },\n"}
+,{"stream_name":"stdout","time":833.079006242,"data":"  \"skor_sesudah\": {\n"}
+,{"stream_name":"stdout","time":833.079008719,"data":"    \"BLEU\": 67.35,\n"}
+,{"stream_name":"stdout","time":833.079011272,"data":"    \"chrF\": 84.86\n"}
+,{"stream_name":"stdout","time":833.079013738,"data":"  },\n"}
+,{"stream_name":"stdout","time":833.079016205,"data":"  \"smoke_test\": true\n"}
+,{"stream_name":"stdout","time":833.079018809,"data":"}\n"}
+,{"stream_name":"stdout","time":833.079021237,"data":"\n"}
+,{"stream_name":"stdout","time":833.079023679,"data":"SELESAI. Unduh /kaggle/working/hasil_qwen35_4b.zip dari tab Output.\n"}
+,{"stream_name":"stderr","time":839.238148823,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":839.238186904,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":839.405362598,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":839.405409108,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":840.222363024,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":840.326408899,"data":"[NbConvertApp] Writing 194960 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":843.004121196,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":843.624552866,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":843.624596492,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":843.624944374,"data":"[NbConvertApp] Writing 462690 bytes to __results__.html\n"}
+]

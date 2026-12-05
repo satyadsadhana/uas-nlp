@@ -1,0 +1,39 @@
+{
+  "model": "google/mt5-xl",
+  "epochs": 2,
+  "lr": 0.0005,
+  "lora_r": 32,
+  "batch_efektif": 16,
+  "max_len": 832,
+  "fp32": true,
+  "n_latih": 1800,
+  "n_val": 200,
+  "checkpoint_terbaik": "/kaggle/working/ckpt_mt5_xl/checkpoint-226",
+  "menit_baseline": 9.7,
+  "menit_training": 224.6,
+  "menit_evaluasi": 21.7,
+  "menit_total": 279.4,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "skor_sebelum": {
+    "BLEU": 0.3,
+    "chrF": 5.65
+  },
+  "skor_sesudah": {
+    "BLEU": 55.8,
+    "chrF": 79.19
+  },
+  "smoke_test": false,
+  "n_test": 100,
+  "menit_test": 20.0,
+  "skor_test_sebelum": {
+    "BLEU": 0.41,
+    "chrF": 7.66
+  },
+  "skor_test_sesudah": {
+    "BLEU": 44.57,
+    "chrF": 72.57
+  }
+}

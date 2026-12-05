@@ -1,0 +1,71 @@
+[{"stream_name":"stderr","time":5.680864141,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.680901797,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.457224278,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.457251248,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.457261109,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.457263842,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.00354078,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.003567973,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.003572733,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.003576463,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":43.546251124,"data":"transformers 5.20.2 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":43.546281719,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":44.290494788,"data":"Total 100 | latih 80 | uji 20\n"}
+,{"stream_name":"stderr","time":44.690100305,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":44.690129751,"data":"\n"}
+,{"stream_name":"stderr","time":44.690134402,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":46.164073554,"data":"\u003c|im_start|\u003esystem\n"}
+,{"stream_name":"stdout","time":46.164109471,"data":"Kamu adalah penerjemah akademik dari bahasa Inggris ke bahasa Indonesia.\u003c|im_end|\u003e\n"}
+,{"stream_name":"stdout","time":46.164115486,"data":"\u003c|im_start|\u003euser\n"}
+,{"stream_name":"stdout","time":46.16411999,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":46.164125222,"data":"\n"}
+,{"stream_name":"stdout","time":46.164129427,"data":"With the recent advances in deep neural networks, anomaly detection in multimedia has received much attention in the computer vision community. While reconstruction-based methods have recently shown great promise for anomaly detection, the information equivalence among input an\n"}
+,{"stream_name":"stdout","time":46.164134549,"data":"Panjang token prompt+terjemahan: rata-rata 776, maks 1510 (MAX_LEN=1536)\n"}
+,{"stream_name":"stdout","time":69.28069249,"data":"Memori GPU terpakai: 1.15 GB\n"}
+,{"stream_name":"stdout","time":102.475667807,"data":"  4/20\n"}
+,{"stream_name":"stdout","time":138.349671281,"data":"  8/20\n"}
+,{"stream_name":"stdout","time":170.189080813,"data":"  12/20\n"}
+,{"stream_name":"stdout","time":192.619393053,"data":"  16/20\n"}
+,{"stream_name":"stdout","time":218.570569202,"data":"  20/20\n"}
+,{"stream_name":"stdout","time":218.570607608,"data":"Selesai 149 detik | Baseline: {'BLEU': 26.16, 'chrF': 59.05}\n"}
+,{"stream_name":"stdout","time":218.57061485,"data":"\n"}
+,{"stream_name":"stdout","time":218.570619644,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":218.57062731,"data":" Dalam Malaysia, pertanian kedelai sangat penting untuk kestabilan makanan nasional namun menghadapi tantangan yang signifikan akibat pola iklim yang tidak terduga dan perubahan iklim. Metode prediksi tradisional sering kali kesulitan memperkirakan interaksi kompleks antara faktor iklim dan pertanian yang menyebabkan keterbatasan dalam prediksi hasil kedelai. Artikel ini melihat kegunaan aplikasi Mobile Rice Yield Prediction Application (MRYPA) melalui analisis komparatif dua model regresi: model regresi linier berbasis banyak (baseline multiple linear regression model) dan versi yang disesuaikan dengan termasuk eksponensial dan interaksi. Data 10 tahun dari Departemen Meteorologi Malaysia (MetMalaysia) dan Departemen Statistik Malaysia (DOA) telah diterapkan dan diuji pada split data yang \n"}
+,{"stream_name":"stdout","time":218.785255,"data":"Contoh latih: 80\n"}
+,{"stream_name":"stdout","time":219.653234841,"data":"trainable params: 18,464,768 || all params: 1,562,179,072 || trainable%: 1.1820\n"}
+,{"stream_name":"stderr","time":220.010653699,"data":"/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.\n"}
+,{"stream_name":"stderr","time":220.010695484,"data":"  return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":220.010701983,"data":"\n"}
+,{"stream_name":"stderr","time":220.01070682,"data":"/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py:1263: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.\n"}
+,{"stream_name":"stderr","time":220.010713022,"data":"  return fn(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":506.529318049,"data":"Training selesai 287 detik\n"}
+,{"stream_name":"stdout","time":549.953252505,"data":"  4/20\n"}
+,{"stream_name":"stdout","time":606.633164299,"data":"  8/20\n"}
+,{"stream_name":"stdout","time":654.020861193,"data":"  12/20\n"}
+,{"stream_name":"stdout","time":696.223312918,"data":"  16/20\n"}
+,{"stream_name":"stdout","time":735.737261365,"data":"  20/20\n"}
+,{"stream_name":"stdout","time":735.737299885,"data":"Selesai 229 detik | Sesudah tuning: {'BLEU': 41.67, 'chrF': 70.9}\n"}
+,{"stream_name":"stdout","time":735.899105585,"data":"Abstrak yang membaik: 20 dari 20\n"}
+,{"stream_name":"stdout","time":735.914293985,"data":"=== SUMBER (EN) ===\n"}
+,{"stream_name":"stdout","time":735.914318331,"data":" In Malaysia, rice production is crucial for national food security but faces significant challenges due to unpredictable climate patterns and climate change. Traditional prediction methods often struggle to capture the complex interaction between climatic and agricultural factors that cause a critical gap in accurately forecasting rice yields. This paper examines the Mobile Rice Yield Prediction Application (MRYPA) through a comparative analysis of two regression models: A baseline multiple linear regression model and an enhanced version incorporating polynomial and interaction terms. A 10-year dataset from the Malaysian Meteorological Department (MetMalaysia) and the Department of Statistics Malaysia (DOA) were trained and tested on varying data splits and then evaluated using performance metrics such as R-squared, Mean Absolute Error, Mean Square Error, and Root Mean Square Error. The \n"}
+,{"stream_name":"stdout","time":735.914338724,"data":"\n"}
+,{"stream_name":"stdout","time":735.914342929,"data":"=== GURU (acuan) ===\n"}
+,{"stream_name":"stdout","time":735.914346913,"data":" Di Malaysia, produksi padi sangat penting bagi ketahanan pangan nasional, tetapi menghadapi tantangan yang signifikan akibat pola iklim yang tidak dapat diprediksi dan perubahan iklim. Metode prediksi tradisional sering kesulitan menangkap interaksi kompleks antara faktor iklim dan faktor pertanian, sehingga menimbulkan kesenjangan kritis dalam meramalkan hasil panen padi secara akurat. Makalah ini mengkaji Mobile Rice Yield Prediction Application (MRYPA) melalui analisis perbandingan dua model regresi, yaitu model regresi linier berganda sebagai baseline dan versi yang ditingkatkan dengan suku polinomial dan suku interaksi. Dataset 10 tahun dari Malaysian Meteorological Department (MetMalaysia) dan Department of Statistics Malaysia (DOA) dilatih dan diuji dengan berbagai pembagian data, kemudian dievaluasi menggunakan metrik kinerja seperti R-squared, Mean Absolute Error, Mean Square Er\n"}
+,{"stream_name":"stdout","time":735.914352612,"data":"\n"}
+,{"stream_name":"stdout","time":735.914355733,"data":"=== SEBELUM TUNING ===\n"}
+,{"stream_name":"stdout","time":735.914359867,"data":" Dalam Malaysia, pertanian kedelai sangat penting untuk kestabilan makanan nasional namun menghadapi tantangan yang signifikan akibat pola iklim yang tidak terduga dan perubahan iklim. Metode prediksi tradisional sering kali kesulitan memperkirakan interaksi kompleks antara faktor iklim dan pertanian yang menyebabkan keterbatasan dalam prediksi hasil kedelai. Artikel ini melihat kegunaan aplikasi Mobile Rice Yield Prediction Application (MRYPA) melalui analisis komparatif dua model regresi: model regresi linier berbasis banyak (baseline multiple linear regression model) dan versi yang disesuaikan dengan termasuk eksponensial dan interaksi. Data 10 tahun dari Departemen Meteorologi Malaysia (MetMalaysia) dan Departemen Statistik Malaysia (DOA) telah diterapkan dan diuji pada split data yang berbeda dan kemudian diuji menggunakan metrik keberhasilan seperti R-squared, Eratometri Absolut Mea\n"}
+,{"stream_name":"stdout","time":735.914365748,"data":"\n"}
+,{"stream_name":"stdout","time":735.914368728,"data":"=== SESUDAH TUNING ===\n"}
+,{"stream_name":"stdout","time":735.914372021,"data":" Di Malaysia, pertanian kedelai sangat penting untuk keamanan makanan nasional tetapi menghadapi tantangan yang signifikan karena pola iklim yang tidak terduga dan perubahan iklim. Metode prediksi tradisional sering kali kesulitan memanfaatkan interaksi kompleks antara faktor iklim dan pertanian yang menyebabkan keterbatasan dalam menghitung hasil kedelai secara akurat. Makalah ini membahas Mobile Rice Yield Prediction Application (MRYPA) melalui analisis komparatif dua model regresi: model multiple linear regression baseline dan versi ditingkatkan yang mencakup termasuk polinomial dan terinteraksi. Dataset 10 tahun dari Badan Meteorologi Malaysia (MetMalaysia) dan Departemen Statistik Malaysia (DOA) dideteksi dan dievaluasi menggunakan metrik kinerja seperti R-squared, Mean Absolute Error, Mean Square Error, dan Root Mean Square Error. Hasilnya menunjukkan bahwa meskipun model ditingkatk\n"}
+,{"stream_name":"stdout","time":736.441856732,"data":"Tersimpan di /kaggle/working\n"}
+,{"stream_name":"stderr","time":741.976783148,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":741.976817356,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":742.124071438,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":742.124102821,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":742.851435503,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":742.949087695,"data":"[NbConvertApp] Writing 178795 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":745.377644396,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":745.927588691,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":745.927639724,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":745.92780304,"data":"[NbConvertApp] Writing 429585 bytes to __results__.html\n"}
+]

@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-qlora-gemma4-e4b-smoke",
+  "title": "Uas Nlp Qlora Gemma4 E4B Smoke",
+  "code_file": "qlora_gemma4_e4b_smoke.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-abstrak-en-id-final"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

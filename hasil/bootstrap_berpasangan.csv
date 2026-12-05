@@ -1,0 +1,11 @@
+model_A,model_B,selisih_BLEU,BLEU_CI_bawah,BLEU_CI_atas,BLEU_signifikan,selisih_chrF,chrF_CI_bawah,chrF_CI_atas,chrF_signifikan,A_menang_abstrak
+Gemma 4 E4B,Sahabat-AI 8B,0.37,-0.32,1.06,tidak,0.25,-0.19,0.68,tidak,59
+Gemma 4 E4B,Qwen3.5-4B,0.61,-0.12,1.38,tidak,0.39,-0.01,0.8,tidak,59
+Gemma 4 E4B,Cendol-7B,4.09,3.17,5.05,ya,2.35,1.81,2.87,ya,83
+Gemma 4 E4B,mT5-XL,6.93,5.78,8.07,ya,4.47,3.71,5.21,ya,88
+Sahabat-AI 8B,Qwen3.5-4B,0.24,-0.4,0.89,tidak,0.14,-0.26,0.55,tidak,52
+Sahabat-AI 8B,Cendol-7B,3.72,2.92,4.6,ya,2.1,1.57,2.6,ya,86
+Sahabat-AI 8B,mT5-XL,6.56,5.36,7.74,ya,4.22,3.43,4.98,ya,88
+Qwen3.5-4B,Cendol-7B,3.48,2.57,4.36,ya,1.96,1.47,2.43,ya,82
+Qwen3.5-4B,mT5-XL,6.32,5.06,7.58,ya,4.08,3.24,4.87,ya,87
+Cendol-7B,mT5-XL,2.84,1.77,4.09,ya,2.12,1.32,2.91,ya,70

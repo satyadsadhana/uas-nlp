@@ -1,0 +1,3 @@
+model,kondisi,BLEU,chrF,selisih_BLEU,selisih_chrF
+Qwen3.5-4B,sebelum tuning,55.97,79.45,0.0,0.0
+Qwen3.5-4B,sesudah QLoRA (16 abstrak),56.05,79.56,0.0799999999999983,0.10999999999999943

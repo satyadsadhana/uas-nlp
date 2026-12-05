@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# Teks abstrak Scopus (hak cipta Elsevier) – JANGAN di-commit.
+# Dataset lengkap ada di Kaggle privat: iwayansatya/uas-nlp-abstrak-en-id-final
+# ---------------------------------------------------------------
+data/scopus/
+data/terjemahan/batch*/
+data/terjemahan/pengganti/
+data/terjemahan/paket_teman/*
+!data/terjemahan/paket_teman/PROMPT.md
+data/terjemahan/dataset_final_paralel.csv
+data/terjemahan/contoh_label_jurnal.md
+data/dataset_final/train.csv
+data/dataset_final/val.csv
+hasil/*/prediksi_val.csv
+arsip/uji_coba_batch01/dataset/
+arsip/uji_coba_batch01/output/hasil_uji_batch01.csv
+
+# ---------------------------------------------------------------
+# Berkas besar: bobot adapter LoRA (120–290 MB per model) dan zip
+# ---------------------------------------------------------------
+**/adapter/
+**/adapter_*/
+*.safetensors
+*.zip
+*.kaggle-partial
+
+# ---------------------------------------------------------------
+# Privasi: rekaman dan transkrip konsultasi dosen
+# ---------------------------------------------------------------
+docs/konsultasi_dosen/
+*.mp4
+
+# ---------------------------------------------------------------
+# Lain-lain
+# ---------------------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+.DS_Store
+Thumbs.db
+.env
+kaggle.json

@@ -1,0 +1,3 @@
+Sistem,BLEU,chrF,Selisih BLEU,Selisih chrF
+Qwen2.5-1.5B-Instruct sebelum tuning,26.16,59.05,0.0,0.0
+Qwen2.5-1.5B-Instruct sesudah QLoRA (80 abstrak),41.67,70.9,15.510000000000002,11.850000000000009

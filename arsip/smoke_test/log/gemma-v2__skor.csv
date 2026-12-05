@@ -1,0 +1,3 @@
+model,kondisi,BLEU,chrF,selisih_BLEU,selisih_chrF
+gemma-4-E4B-it,sebelum tuning,51.02,81.84,0.0,0.0
+gemma-4-E4B-it,sesudah QLoRA (16 abstrak),59.66,82.52,8.639999999999993,0.6799999999999926

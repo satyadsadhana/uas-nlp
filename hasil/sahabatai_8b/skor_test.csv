@@ -1,0 +1,3 @@
+model,kondisi,BLEU,chrF,selisih_BLEU,selisih_chrF
+llama3-8b-cpt-sahabatai-v1-instruct,sebelum tuning,46.41,73.78,0.0,0.0
+llama3-8b-cpt-sahabatai-v1-instruct,sesudah QLoRA (1800 abstrak),51.06,76.81,4.650000000000006,3.030000000000001

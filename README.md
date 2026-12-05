@@ -1,0 +1,90 @@
+# Machine Translation Abstrak Ilmiah Informatika Inggris–Indonesia dengan Distilasi LLM dan QLoRA
+
+Proyek UAS mata kuliah Natural Language Processing, **Kelompok 9**:
+Zahwa Mayriska Alifia, Andi Marcella Caya, I Wayan Satya Dharma Sadhana, Hasna Salsabila, Marcellius Billy Navyantama.
+
+## Ringkasan
+
+Abstrak ilmiah informatika hampir semuanya berbahasa Inggris. Proyek ini menguji apakah terjemahan dari LLM guru
+(Claude) bisa "didistilasi" ke model *open-weight* kecil lewat QLoRA, sehingga diperoleh penerjemah abstrak
+Inggris → Indonesia yang ringan dan bisa dijalankan sendiri.
+
+1. **Korpus latih**: 2.000 abstrak Scopus bidang Computer Science 2022–2025 (500 per tahun), diterjemahkan oleh guru
+   lalu divalidasi ahli bahasa Inggris. Dibagi 1.800 latih / 200 validasi (seed 42).
+2. **Data tes netral**: 100 abstrak jurnal SINTA 2 dwibahasa (JTIIK, JNTETI, RESTI) dengan acuan bahasa Indonesia
+   tulisan penulisnya sendiri, diverifikasi kesetaraannya satu per satu.
+3. **Lima model** di-fine-tune dengan notebook yang sama (QLoRA 4-bit NF4, 2 epoch, GPU T4 Kaggle):
+   Gemma 4 E4B, Sahabat-AI 8B, Qwen3.5-4B, Cendol-LLaMA2-7B, mT5-XL.
+4. **Evaluasi**: BLEU dan chrF (sacreBLEU) sebelum dan sesudah tuning, plus bootstrap berpasangan antarmodel.
+
+## Hasil utama (data tes SINTA, 100 abstrak)
+
+| Model | BLEU sebelum → sesudah | chrF sebelum → sesudah | Waktu total Kaggle |
+|---|---|---|---|
+| Gemma 4 E4B | 45,19 → **51,43** | 76,14 → **77,15** | 3,4 jam |
+| Sahabat-AI 8B | 46,41 → 51,06 | 73,78 → 76,81 | 6,4 jam |
+| Qwen3.5-4B | 43,55 → 50,82 | 73,23 → 76,70 | 10,4 jam |
+| Cendol-7B | 0,16 → 47,33 | 11,21 → 74,67 | 6,6 jam |
+| mT5-XL | 0,41 → 44,57 | 7,66 → 72,57 | 4,7 jam |
+
+Tiga model teratas **tidak berbeda signifikan** (bootstrap 2.000 resampel). Cendol signifikan di bawahnya, dan mT5
+paling bawah. Kenaikan di data validasi (acuan guru) besar, +19 sampai +20 BLEU, sedangkan di data tes hanya
++4,7 sampai +7,3 BLEU. Artinya tuning terutama menyesuaikan gaya terjemahan ke guru. Gemma 4 E4B paling efisien.
+Rincian: [`hasil/README.md`](hasil/README.md) dan paper di [`paper/output/`](paper/output/).
+
+## Struktur repositori
+
+```
+.
+├── data/                  data mentah sampai dataset final        → data/README.md
+│   ├── scopus/            panen Scopus (tidak di-commit, lisensi Elsevier)
+│   ├── terjemahan/        20 batch terjemahan guru, QC, glosarium, paket untuk anggota
+│   ├── sinta/             panen OAI-PMH jurnal SINTA, verifikasi, test.csv
+│   └── dataset_final/     train / val / test yang dipakai notebook (= dataset Kaggle)
+├── scripts/               pipeline, dikelompokkan per tahap          → scripts/README.md
+│   ├── 1_scopus/  2_terjemahan/  3_data_tes/  4_training/  5_evaluasi/
+├── notebooks/             notebook QLoRA                              → notebooks/README.md
+│   ├── kaggle/<model>/    notebook final + kernel-metadata.json (hasil generator)
+│   └── hasil_run/         notebook yang sudah dijalankan anggota, lengkap dengan output
+├── hasil/                 keluaran training per model + rekap skor  → hasil/README.md
+├── paper/                 generator paper (DOCX/PDF), figur, referensi → paper/README.md
+├── docs/                  catatan proyek, presentasi, konsultasi dosen → docs/README.md
+└── arsip/                 uji coba awal dan smoke test, tidak dipakai di hasil akhir → arsip/README.md
+```
+
+## Alur kerja singkat
+
+| Tahap | Skrip | Keluaran |
+|---|---|---|
+| 1. Panen Scopus | `scripts/1_scopus/harvest_scopus.py` | `data/scopus/scopus_abstrak_en_bersih.csv` |
+| 2. Terjemahan guru | `scripts/2_terjemahan/bagi_batch.py` → (terjemahkan) → `gabung_terjemahan.py` → `gabung_final.py` → `buat_split_final.py` | `data/dataset_final/train.csv`, `val.csv` |
+| 3. Data tes SINTA | `scripts/3_data_tes/harvest_sinta.py` → `olah_sinta.py` → `catat_verifikasi.py` → `buat_test_sinta.py` | `data/sinta/test.csv` |
+| 4. Training | `scripts/4_training/buat_notebook_5model.py` → jalankan di Kaggle | `hasil/<model>/` |
+| 5. Evaluasi | `scripts/5_evaluasi/bandingkan_model.py` | `hasil/rekap_skor.csv`, `hasil/bootstrap_berpasangan.csv` |
+| 6. Paper | `paper/script/figures.py` → `build.py` | `paper/output/paper.docx`, `paper.pdf` |
+
+Semua skrip memakai path relatif terhadap root repositori, jadi bisa dijalankan dari folder mana pun.
+
+## Menjalankan
+
+```bash
+pip install -r requirements.txt
+export PYTHONIOENCODING=utf-8          # Windows: wajib untuk teks bahasa Indonesia di konsol
+python scripts/5_evaluasi/bandingkan_model.py
+cd paper/script && python figures.py && python build.py   # tambah --pdf untuk PDF (butuh Microsoft Word)
+```
+
+Training sendiri tidak dijalankan lokal. Notebook di `notebooks/kaggle/` di-push ke Kaggle (GPU T4) dengan
+`kaggle kernels push -p notebooks/kaggle/<model>`. Panduannya ada di [`notebooks/README.md`](notebooks/README.md).
+
+## Data yang tidak ada di repositori
+
+| Tidak di-commit | Alasan | Cara mendapatkan |
+|---|---|---|
+| Teks abstrak Scopus (`data/scopus/`, batch terjemahan, `train.csv`, `val.csv`, `prediksi_val.csv`) | Hak cipta Elsevier, tidak boleh disebarkan ulang | Dataset Kaggle privat `iwayansatya/uas-nlp-abstrak-en-id-final` (minta akses ke anggota) |
+| Bobot adapter LoRA (`hasil/*/adapter/`) | 120–290 MB per model | Output kernel Kaggle tiap anggota |
+| Rekaman konsultasi dosen (`docs/konsultasi_dosen/`) | Privasi | Arsip lokal kelompok |
+| Arsip `*.zip` | Duplikat folder yang sudah diekstrak | – |
+
+Kunci API tidak pernah disimpan di repositori. Skrip Scopus membaca `ELSEVIER_API_KEY` dari variabel lingkungan
+atau `~/.config/pybliometrics.cfg`, dan CLI Kaggle membaca `~/.kaggle/kaggle.json`.

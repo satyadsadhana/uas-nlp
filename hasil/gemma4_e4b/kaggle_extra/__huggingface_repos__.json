@@ -1,0 +1,1 @@
+{"repos": [{"repoId": "google/gemma-4-E4B-it", "repoType": "model", "commitHash": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c", "filePaths": ["model.safetensors", "config.json", "tokenizer_config.json", "generation_config.json", "tokenizer.json", "chat_template.jinja"]}]}

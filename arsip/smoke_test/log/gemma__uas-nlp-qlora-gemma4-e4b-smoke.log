@@ -1,0 +1,126 @@
+[{"stream_name":"stderr","time":7.593085233,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.59313849,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.546776955,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.546809926,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.546815535,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.546819598,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.196780007,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.196810759,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.196816122,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.196820248,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":49.176335073,"data":"transformers 5.24.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":49.18620082,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":49.186222078,"data":"GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":49.596521726,"data":"Latih 16 | validasi 4\n"}
+,{"stream_name":"stdout","time":49.596555067,"data":"{2022: 4, 2023: 4, 2024: 4, 2025: 4} {2022: 4}\n"}
+,{"stream_name":"stderr","time":49.93839103,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":49.93843377,"data":"\n"}
+,{"stream_name":"stderr","time":49.938440675,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":56.185245875,"data":"Penanda akhir: '\u003cturn|\u003e'\n"}
+,{"stream_name":"stdout","time":56.18528595,"data":"\u003cbos\u003e\u003c|turn\u003euser\n"}
+,{"stream_name":"stdout","time":56.185293707,"data":"Terjemahkan abstrak ilmiah bidang informatika berikut ke bahasa Indonesia baku dengan ragam ilmiah formal. Istilah teknis yang lazim dalam bahasa Inggris boleh dipertahankan. Pertahankan semua angka, singkatan, nama metode, dan nama dataset; desimal ditulis dengan koma. Keluarkan hanya terjemahannya.\n"}
+,{"stream_name":"stdout","time":56.185301085,"data":"\n"}
+,{"stream_name":"stdout","time":56.18531576,"data":"In order to solve the problem of high false positive rate and false negative rate of mobile robot motion signal anomaly detection, a new method based on deep learning is designed. The abnormal state of mobile robot is analyzed, and the feature of mobile robot running data is extracted by using correlation dimension. The PNN training is completed by adopting the multi-neural network structure of deep learning to deal with the abnormal state sample data of the robot. Based on the motion control method and double evolutionary probability neural network, the abnormal motion sig\n"}
+,{"stream_name":"stdout","time":56.233670179,"data":"Token prompt+terjemahan: rata-rata 594, maks 924 | MAX_LEN=1536 | terpotong: 0\n"}
+,{"stream_name":"stdout","time":205.729850121,"data":"Gemma4ForConditionalGeneration\n"}
+,{"stream_name":"stdout","time":205.729887486,"data":"Memori GPU 0: 9.30 GB\n"}
+,{"stream_name":"stdout","time":205.729894641,"data":"Memori GPU 1: 0.00 GB\n"}
+,{"stream_name":"stdout","time":261.175962897,"data":"  4/4\n"}
+,{"stream_name":"stdout","time":261.207922031,"data":"Selesai 0.9 menit | Baseline: {'BLEU': 51.02, 'chrF': 81.84}\n"}
+,{"stream_name":"stdout","time":261.207944769,"data":"\n"}
+,{"stream_name":"stdout","time":261.207950263,"data":"Contoh:\n"}
+,{"stream_name":"stdout","time":261.207957621,"data":" Kami menunjukkan bahwa dalam jaringan $N$-agen kooperatif, dimungkinkan untuk merancang kebijakan yang dapat dieksekusi secara lokal bagi para agen sedemikian rupa sehingga jumlah diskonto dari rata-rata imbalan (nilai) yang dihasilkan mendekati nilai optimal yang dihitung berdasarkan semua (termasuk non-lokal) kebijakan. Secara spesifik, kami membuktikan bahwa, jika $|X|$ dan $|U|$ menyatakan ukuran ruang keadaan dan ruang aksi masing-masing agen, maka untuk faktor diskonto yang cukup kecil, galat aproksimasi diberikan oleh $O(\\epsilon)$ di mana $\\epsilon \\triangleq 1/\\sqrt{N} |\\sqrt{|X|} + \\sqrt{|U|}|$. Selanjutnya, dalam kasus khusus di mana fungsi imbalan dan transisi keadaan independen terhadap distribusi aksi populasi, galat meningkat menjadi $O(\\epsilon)$ di mana $\\epsilon \\triangle\n"}
+,{"stream_name":"stderr","time":261.55353113,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.\n"}
+,{"stream_name":"stderr","time":261.553573974,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":261.55359345,"data":"\n"}
+,{"stream_name":"stderr","time":261.553599208,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.\n"}
+,{"stream_name":"stderr","time":261.553605272,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":262.649893207,"data":"trainable params: 34,881,536 || all params: 7,975,982,368 || trainable%: 0.4373\n"}
+,{"stream_name":"stderr","time":267.869336592,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":267.870048681,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":267.870064129,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":267.870072507,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":267.870078969,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":267.870084065,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":267.870089163,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":267.870094902,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":267.870117572,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":267.870207593,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":267.870229897,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":267.870234531,"data":"Exception encountered at \"In [10]\":\n"}
+,{"stream_name":"stderr","time":267.870240393,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":267.870248415,"data":"OutOfMemoryError                          Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":267.870251181,"data":"/tmp/ipykernel_23/124566262.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":267.870254134,"data":"     41 \n"}
+,{"stream_name":"stderr","time":267.870256649,"data":"     42 t0 = time.time()\n"}
+,{"stream_name":"stderr","time":267.870259192,"data":"---\u003e 43 trainer.train()\n"}
+,{"stream_name":"stderr","time":267.87026226,"data":"     44 waktu_train = time.time() - t0\n"}
+,{"stream_name":"stderr","time":267.870265015,"data":"     45 print(f\"Training selesai {waktu_train/60:.1f} menit | checkpoint terbaik: {trainer.state.best_model_checkpoint}\")\n"}
+,{"stream_name":"stderr","time":267.870267845,"data":"\n"}
+,{"stream_name":"stderr","time":267.870270354,"data":"/usr/local/lib/python3.13/dist-packages/transformers/trainer.py in train(self, resume_from_checkpoint, trial, ignore_keys_for_eval)\n"}
+,{"stream_name":"stderr","time":267.870273232,"data":"   1574         ctx = suppress_progress_bars() if args.push_to_hub else contextlib.nullcontext()\n"}
+,{"stream_name":"stderr","time":267.870275949,"data":"   1575         with ctx:\n"}
+,{"stream_name":"stderr","time":267.870278545,"data":"-\u003e 1576             return inner_training_loop(\n"}
+,{"stream_name":"stderr","time":267.870281188,"data":"   1577                 args=args,\n"}
+,{"stream_name":"stderr","time":267.870283767,"data":"   1578                 resume_from_checkpoint=resume_from_checkpoint,\n"}
+,{"stream_name":"stderr","time":267.870286364,"data":"\n"}
+,{"stream_name":"stderr","time":267.870288833,"data":"/usr/local/lib/python3.13/dist-packages/transformers/trainer.py in _inner_training_loop(self, batch_size, args, resume_from_checkpoint, trial, ignore_keys_for_eval)\n"}
+,{"stream_name":"stderr","time":267.870291683,"data":"   1658         for epoch in range(epochs_trained, num_train_epochs):\n"}
+,{"stream_name":"stderr","time":267.870294279,"data":"   1659             self.control = self.callback_handler.on_epoch_begin(self.args, self.state, self.control)\n"}
+,{"stream_name":"stderr","time":267.870296987,"data":"-\u003e 1660             self._run_epoch(\n"}
+,{"stream_name":"stderr","time":267.870299637,"data":"   1661                 model=model,\n"}
+,{"stream_name":"stderr","time":267.870302238,"data":"   1662                 epoch=epoch,\n"}
+,{"stream_name":"stderr","time":267.870304758,"data":"\n"}
+,{"stream_name":"stderr","time":267.870310007,"data":"/usr/local/lib/python3.13/dist-packages/transformers/trainer.py in _run_epoch(self, model, epoch, train_dataloader, steps_in_epoch, num_update_steps_per_epoch, trial, ignore_keys_for_eval, start_time, resume_from_checkpoint, epochs_trained, steps_trained_in_current_epoch)\n"}
+,{"stream_name":"stderr","time":267.870313289,"data":"   1915                     sync_context = functools.partial(self.accelerator.no_sync, model=model)\n"}
+,{"stream_name":"stderr","time":267.870315999,"data":"   1916                 with sync_context():\n"}
+,{"stream_name":"stderr","time":267.870318549,"data":"-\u003e 1917                     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)\n"}
+,{"stream_name":"stderr","time":267.870321299,"data":"   1918 \n"}
+,{"stream_name":"stderr","time":267.870327214,"data":"   1919                 if (\n"}
+,{"stream_name":"stderr","time":267.870329859,"data":"\n"}
+,{"stream_name":"stderr","time":267.870333,"data":"/usr/local/lib/python3.13/dist-packages/transformers/trainer.py in training_step(***failed resolving arguments***)\n"}
+,{"stream_name":"stderr","time":267.870335747,"data":"   2124                 kwargs[\"scale_wrt_gas\"] = False\n"}
+,{"stream_name":"stderr","time":267.870338567,"data":"   2125 \n"}
+,{"stream_name":"stderr","time":267.870341049,"data":"-\u003e 2126             self.accelerator.backward(loss, **kwargs)\n"}
+,{"stream_name":"stderr","time":267.870343692,"data":"   2127 \n"}
+,{"stream_name":"stderr","time":267.870346137,"data":"   2128             return loss.detach()\n"}
+,{"stream_name":"stderr","time":267.870348749,"data":"\n"}
+,{"stream_name":"stderr","time":267.870351189,"data":"/usr/local/lib/python3.13/dist-packages/accelerate/accelerator.py in backward(self, loss, **kwargs)\n"}
+,{"stream_name":"stderr","time":267.870353874,"data":"   2761             return\n"}
+,{"stream_name":"stderr","time":267.870356419,"data":"   2762         elif self.scaler is not None:\n"}
+,{"stream_name":"stderr","time":267.870359022,"data":"-\u003e 2763             self.scaler.scale(loss).backward(**kwargs)\n"}
+,{"stream_name":"stderr","time":267.870361685,"data":"   2764         elif learning_rate is not None and self.has_lomo_optimizer:\n"}
+,{"stream_name":"stderr","time":267.870364328,"data":"   2765             self.lomo_backward(loss, learning_rate)\n"}
+,{"stream_name":"stderr","time":267.870367008,"data":"\n"}
+,{"stream_name":"stderr","time":267.870369597,"data":"/usr/local/lib/python3.13/dist-packages/torch/_tensor.py in backward(self, gradient, retain_graph, create_graph, inputs)\n"}
+,{"stream_name":"stderr","time":267.870372612,"data":"    629                 inputs=inputs,\n"}
+,{"stream_name":"stderr","time":267.870375207,"data":"    630             )\n"}
+,{"stream_name":"stderr","time":267.870377826,"data":"--\u003e 631         torch.autograd.backward(\n"}
+,{"stream_name":"stderr","time":267.870380494,"data":"    632             self, gradient, retain_graph, create_graph, inputs=inputs\n"}
+,{"stream_name":"stderr","time":267.870383227,"data":"    633         )\n"}
+,{"stream_name":"stderr","time":267.870385762,"data":"\n"}
+,{"stream_name":"stderr","time":267.870388339,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py in backward(tensors, grad_tensors, retain_graph, create_graph, grad_variables, inputs)\n"}
+,{"stream_name":"stderr","time":267.870391175,"data":"    379     # some Python versions print out the first line of a multi-line function\n"}
+,{"stream_name":"stderr","time":267.870393921,"data":"    380     # calls in the traceback and some print out the last line\n"}
+,{"stream_name":"stderr","time":267.870396552,"data":"--\u003e 381     _engine_run_backward(\n"}
+,{"stream_name":"stderr","time":267.870399183,"data":"    382         tensors,\n"}
+,{"stream_name":"stderr","time":267.870401744,"data":"    383         grad_tensors_,\n"}
+,{"stream_name":"stderr","time":267.870432068,"data":"\n"}
+,{"stream_name":"stderr","time":267.870439421,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py in _engine_run_backward(t_outputs, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":267.870444013,"data":"    867         unregister_hooks = _register_logging_hooks_on_whole_graph(t_outputs)\n"}
+,{"stream_name":"stderr","time":267.870447923,"data":"    868     try:\n"}
+,{"stream_name":"stderr","time":267.870451584,"data":"--\u003e 869         return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":267.870459483,"data":"    870             t_outputs, *args, **kwargs\n"}
+,{"stream_name":"stderr","time":267.870463271,"data":"    871         )  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stderr","time":267.870469007,"data":"\n"}
+,{"stream_name":"stderr","time":267.870479564,"data":"OutOfMemoryError: CUDA out of memory. Tried to allocate 1.57 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.18 GiB is free. Including non-PyTorch memory, this process has 13.38 GiB memory in use. Of the allocated memory 13.18 GiB is allocated by PyTorch, and 76.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":267.870486645,"data":"\n"}
+,{"stream_name":"stderr","time":270.352995166,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":270.353025901,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":270.506101299,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":270.50613153,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":271.383851782,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":271.490467181,"data":"[NbConvertApp] Writing 148774 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":274.277663193,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":274.920518775,"data":"[NbConvertApp] Writing 456390 bytes to __results__.html\n"}
+]

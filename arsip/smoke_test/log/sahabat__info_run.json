@@ -1,0 +1,29 @@
+{
+  "model": "GoToCompany/llama3-8b-cpt-sahabatai-v1-instruct",
+  "epochs": 2,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "batch_efektif": 16,
+  "max_len": 1664,
+  "fp32": false,
+  "n_latih": 16,
+  "n_val": 4,
+  "checkpoint_terbaik": "/kaggle/working/ckpt_sahabatai_8b/checkpoint-5",
+  "menit_baseline": 18.4,
+  "menit_training": 4.8,
+  "menit_evaluasi": 25.4,
+  "menit_total": 51.0,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "skor_sebelum": {
+    "BLEU": 53.44,
+    "chrF": 76.21
+  },
+  "skor_sesudah": {
+    "BLEU": 57.12,
+    "chrF": 79.5
+  },
+  "smoke_test": true
+}
