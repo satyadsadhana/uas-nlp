@@ -63,7 +63,10 @@ Dibuat oleh `scripts/3_data_tes/`.
 | `ringkasan_pool.md` | Ringkasan pool per jurnal dan tahun |
 | `kandidat_tes_120.csv`, `kandidat_tambahan.csv` | Kandidat yang diperiksa manual (125 pasangan) |
 | `verifikasi_120.csv` | Hasil verifikasi: layak / layak (catatan) / tidak layak, beserta alasannya |
-| `test.csv` | **100 abstrak utama + 2 cadangan** (JTIIK 50, JNTETI 37, RESTI 13), tidak tumpang tindih dengan data latih |
+| `test.csv` | **200 abstrak utama + 23 cadangan**, kolom `putaran` membedakan putaran 1 (100 abstrak yang sudah dinilai: JTIIK 50, JNTETI 37, RESTI 13) dan putaran 2 (100 abstrak tambahan: JNTETI 50, JTIIK 44, RESTI 6). Total 2.189 kalimat Inggris. Tidak tumpang tindih dengan data latih |
+| `test_putaran2.csv` | 100 abstrak utama putaran 2 saja, masukan notebook uji tambahan |
+| `kandidat_tes_putaran2.csv`, `keputusan_putaran2.txt` | 125 kandidat putaran 2 dan keputusan verifikasinya (81 layak, 32 layak dengan catatan, 12 tidak layak) |
+| `keputusan_pengganti.txt` | 8 abstrak "layak" (jurnal dan tahun sama) pengganti 8 abstrak putaran 2 yang istilah atau isi EN dan ID-nya berbeda; yang diganti menjadi cadangan |
 
 ## dataset_final/
 

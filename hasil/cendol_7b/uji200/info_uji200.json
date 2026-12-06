@@ -1,0 +1,46 @@
+{
+  "model": "indonlp/cendol-llama2-7b-inst",
+  "adapter": "/kaggle/input/datasets/iwayansatya/uas-nlp-uji-tambahan/adapter_cendol_7b",
+  "n_test": 200,
+  "menit_uji": 95.7,
+  "menit_total": 97.4,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "skor_sebelum": {
+    "BLEU": 0.15,
+    "chrF": 10.7
+  },
+  "skor_sesudah": {
+    "BLEU": 46.81,
+    "chrF": 74.59
+  },
+  "kecocokan_run_lama": {
+    "pred_baseline": {
+      "persis_sama": 100,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 0.16,
+        "chrF": 11.21
+      },
+      "skor_sekarang": {
+        "BLEU": 0.16,
+        "chrF": 11.21
+      }
+    },
+    "pred_tuning": {
+      "persis_sama": 98,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 47.33,
+        "chrF": 74.67
+      },
+      "skor_sekarang": {
+        "BLEU": 47.37,
+        "chrF": 74.71
+      }
+    }
+  }
+}

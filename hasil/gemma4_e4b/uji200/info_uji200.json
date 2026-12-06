@@ -1,0 +1,47 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "adapter": "/kaggle/input/datasets/iwayansatya/uas-nlp-uji-tambahan/adapter_gemma4_e4b",
+  "n_test": 200,
+  "menit_uji": 61.7,
+  "menit_total": 64.5,
+  "gpu": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "skor_sebelum": {
+    "BLEU": 44.56,
+    "chrF": 75.67
+  },
+  "skor_sesudah": {
+    "BLEU": 50.96,
+    "chrF": 76.9
+  },
+  "kecocokan_run_lama": {
+    "pred_baseline": {
+      "persis_sama": 95,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 45.19,
+        "chrF": 76.14
+      },
+      "skor_sekarang": {
+        "BLEU": 45.17,
+        "chrF": 76.13
+      }
+    },
+    "pred_tuning": {
+      "persis_sama": 95,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 51.43,
+        "chrF": 77.15
+      },
+      "skor_sekarang": {
+        "BLEU": 51.47,
+        "chrF": 77.15
+      }
+    }
+  }
+}

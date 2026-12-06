@@ -1,0 +1,46 @@
+{
+  "model": "google/mt5-xl",
+  "adapter": "/kaggle/input/datasets/iwayansatya/uas-nlp-uji-tambahan/adapter_mt5_xl",
+  "n_test": 200,
+  "menit_uji": 40.2,
+  "menit_total": 43.3,
+  "gpu": [
+    "Tesla T4"
+  ],
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "skor_sebelum": {
+    "BLEU": 0.35,
+    "chrF": 7.44
+  },
+  "skor_sesudah": {
+    "BLEU": 43.87,
+    "chrF": 72.3
+  },
+  "kecocokan_run_lama": {
+    "pred_baseline": {
+      "persis_sama": 100,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 0.41,
+        "chrF": 7.66
+      },
+      "skor_sekarang": {
+        "BLEU": 0.41,
+        "chrF": 7.66
+      }
+    },
+    "pred_tuning": {
+      "persis_sama": 99,
+      "dari": 100,
+      "skor_run_lama": {
+        "BLEU": 44.57,
+        "chrF": 72.57
+      },
+      "skor_sekarang": {
+        "BLEU": 44.56,
+        "chrF": 72.61
+      }
+    }
+  }
+}

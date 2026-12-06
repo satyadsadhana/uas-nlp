@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-uji2-qwen35-4b",
+  "title": "Uas Nlp Uji2 Qwen35 4B",
+  "code_file": "uji2_qwen35_4b.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-uji-tambahan"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

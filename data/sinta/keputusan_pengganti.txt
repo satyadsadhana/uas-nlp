@@ -1,0 +1,8 @@
+SINTA_0035 | layak | Setara, angka cocok (14 V, 0,9).
+SINTA_0010 | layak | Setara, angka cocok (36 V, 100%, 8,82 s, 94,24%, 0,9984).
+SINTA_0114 | layak | Setara, angka cocok (95,8%, 99,7%, 92,3%, 93,7%).
+SINTA_0152 | layak | Setara, angka cocok (85%, 67,9%, 437,5 MW, 25 saluran).
+SINTA_0297 | layak | Setara.
+SINTA_0385 | layak | Setara, angka dan level kapabilitas cocok.
+SINTA_0493 | layak | Setara, angka cocok.
+SINTA_0500 | layak | Setara, angka cocok.

@@ -1,0 +1,125 @@
+SINTA_0001 | catatan | Setara; ID menambah keterangan "Akhir-akhir ini ... cukup signifikan" dan menggabungkan dua kalimat EN.
+SINTA_0002 | layak | Setara, angka cocok (100%, 4,199 km, 27,86 ms).
+SINTA_0003 | catatan | Setara; kalimat terakhir ID menambah rincian parameter yang dipengaruhi SNR dan batas interferensi.
+SINTA_0006 | tidak | ID menambah satu kalimat utuh ("Hasil yang tidak akurat dapat mengakibatkan kesalahan diagnosis ...").
+SINTA_0008 | catatan | Setara; "accuracy" tidak disebut di daftar parameter kinerja ID.
+SINTA_0011 | layak | Setara, angka cocok; ID menguraikan singkatan MQTT.
+SINTA_0012 | catatan | Setara per kalimat, tetapi "detected earlier" dan "Nevertheless, the observation takes time" tidak tercermin penuh di ID.
+SINTA_0015 | catatan | Isi setara, tetapi kalimat pembuka dan tujuan di ID disusun ulang cukup bebas.
+SINTA_0017 | layak | Setara, angka cocok (72,92).
+SINTA_0018 | layak | Setara; kalimat fokus penelitian yang berulang muncul di EN dan ID.
+SINTA_0020 | layak | Setara, angka cocok.
+SINTA_0022 | layak | Setara, angka cocok.
+SINTA_0031 | layak | Setara, semua angka cocok.
+SINTA_0032 | catatan | Setara; tujuan visualisasi di ID ("dosen dapat ... meningkatkan kinerja") berbeda dari EN ("improve the educational process' sustainability").
+SINTA_0037 | catatan | Setara, angka cocok; ID menambah anak kalimat "padahal motor DC banyak digunakan sebagai penggerak".
+SINTA_0042 | layak | Setara, angka cocok.
+SINTA_0043 | layak | Setara, angka cocok.
+SINTA_0044 | layak | Setara, angka cocok (14%-20%).
+SINTA_0047 | catatan | Setara, angka cocok; kalimat pendek EN "This number continues to rise." tidak ada di ID.
+SINTA_0050 | layak | Setara, angka cocok.
+SINTA_0053 | layak | Setara, angka cocok.
+SINTA_0054 | tidak | ID menambah satu kalimat utuh ("Metode ini dipilih karena fleksibilitasnya ...") dan merinci tujuh sistem yang tidak disebut di EN.
+SINTA_0058 | tidak | Teks EN rusak: kalimat terpotong di "for larger This research"; uraian attention mechanism di ID tidak sepadan.
+SINTA_0060 | catatan | Setara, angka cocok; RFID tidak disebut di ID.
+SINTA_0061 | layak | Setara, angka cocok.
+SINTA_0063 | tidak | Kalimat kedua ID menambah isi (kesulitan pemerintah dan pengelola) dan tidak sepadan dengan EN.
+SINTA_0065 | layak | Setara, angka cocok (3,11%).
+SINTA_0073 | catatan | Setara, angka cocok; "millions of people" menjadi "kehidupan" di ID.
+SINTA_0074 | layak | Setara, angka cocok.
+SINTA_0079 | layak | Setara, angka cocok.
+SINTA_0084 | layak | Setara.
+SINTA_0085 | layak | Setara, angka cocok.
+SINTA_0086 | catatan | Setara, angka cocok; "average data" di EN menjadi "data modus" di ID.
+SINTA_0089 | catatan | Setara, angka cocok; urutan gasifikasi dan pirolisis di kalimat terakhir EN tertukar, ID sesuai angka.
+SINTA_0092 | layak | Setara, angka cocok.
+SINTA_0095 | layak | Setara, angka cocok.
+SINTA_0096 | layak | Setara, angka cocok.
+SINTA_0100 | layak | Setara, angka cocok.
+SINTA_0101 | layak | Setara.
+SINTA_0104 | layak | Setara, angka cocok.
+SINTA_0106 | layak | Setara, angka cocok.
+SINTA_0107 | layak | Setara, angka cocok.
+SINTA_0108 | layak | Setara, angka cocok.
+SINTA_0116 | layak | Setara, angka cocok.
+SINTA_0120 | catatan | Setara, angka cocok; "outperformed the others significantly" menjadi "unggul sebanyak tiga kali" di ID.
+SINTA_0124 | catatan | Setara, angka cocok; ID menambah rincian ("selama 36 hari", "mulai dari waktu penanaman sampai panen", nama sensor DFRobot).
+SINTA_0125 | tidak | Angka berbeda: data latih n = 106 di EN, n = 160 di ID.
+SINTA_0126 | layak | Setara, angka cocok.
+SINTA_0127 | layak | Setara, angka cocok.
+SINTA_0128 | layak | Setara, angka cocok.
+SINTA_0129 | layak | Setara, angka cocok.
+SINTA_0133 | catatan | Setara, angka cocok; "met or surpassed ... for both technologies" menjadi "melampaui" saja di ID.
+SINTA_0134 | catatan | Setara, angka cocok; kalimat 2–3 EN digabung di ID dengan frasa yang berulang.
+SINTA_0138 | layak | Setara, angka cocok.
+SINTA_0139 | layak | Setara, angka cocok.
+SINTA_0142 | catatan | Setara, angka cocok; teks ID diawali tanda pisah "—" sisa format.
+SINTA_0144 | layak | Setara, angka cocok.
+SINTA_0146 | layak | Setara, angka cocok.
+SINTA_0157 | layak | Setara, angka cocok.
+SINTA_0158 | layak | Setara, angka cocok.
+SINTA_0174 | layak | Setara.
+SINTA_0184 | catatan | Setara, angka cocok; "codeigniter" di EN menjadi "code editor" di ID, dan "5 stages of floating" di EN salah terjemah dari ID.
+SINTA_0199 | layak | Setara, angka cocok.
+SINTA_0214 | tidak | ID diringkas: kalimat EN tentang uji respons pengguna dan cara perhitungan skor ideal tidak ada di ID.
+SINTA_0225 | layak | Setara.
+SINTA_0230 | layak | Setara.
+SINTA_0245 | layak | Setara, angka cocok.
+SINTA_0248 | layak | Setara, angka cocok.
+SINTA_0262 | catatan | Setara, angka cocok; salah ketik di EN ("suiTabel").
+SINTA_0301 | layak | Setara, angka cocok.
+SINTA_0307 | catatan | Setara, angka cocok; ID menambah "dengan menggunakan data yang lebih banyak" dan menyederhanakan "not only during a pandemic".
+SINTA_0316 | catatan | Setara, tetapi tujuan model formal di ID diuraikan lebih panjang daripada "to avoid ambiguity when it is developed".
+SINTA_0321 | layak | Setara, angka cocok.
+SINTA_0330 | layak | Setara.
+SINTA_0341 | tidak | Kalimat EN tentang metode PPDIOO tidak ada di ID; ID menambah hasil "traffic antar site dapat terbagi".
+SINTA_0347 | catatan | Setara, angka cocok; kalimat terakhir EN ("It takes a grouping test ...") tidak ada di ID.
+SINTA_0348 | layak | Setara, angka cocok.
+SINTA_0379 | tidak | Teks EN rusak ("several yahoos", "-Learning", kalimat terpotong "Support Vector Machine (SVM) with PSO.").
+SINTA_0383 | catatan | Setara, angka cocok; label kelas berbeda ("digestion-sound" di EN, "TERDETEKSI" di ID).
+SINTA_0388 | layak | Setara; dua kalimat pertama EN digabung di ID.
+SINTA_0390 | layak | Setara, angka cocok.
+SINTA_0416 | layak | Setara, angka cocok.
+SINTA_0419 | catatan | Setara, angka cocok; "intelligence management" di EN keliru (ID: pengelolaan Eling), ID menambah "secara online" dan "bagi tenaga pengajar".
+SINTA_0420 | layak | Setara, angka cocok.
+SINTA_0431 | layak | Setara.
+SINTA_0434 | layak | Setara, angka cocok.
+SINTA_0454 | layak | Setara, angka dan hash cocok.
+SINTA_0472 | layak | Setara, angka cocok.
+SINTA_0474 | layak | Setara.
+SINTA_0487 | catatan | Setara; "traceability" di EN tidak sepadan dengan "keteracakan" di ID.
+SINTA_0497 | tidak | Kalimat keempat tidak sepadan ("lowering math proficiency requirements" vs "melatih kemampuan perhitungan"), dan kalimat terakhir ID menambah isi.
+SINTA_0506 | tidak | Teks EN rusak: memuat kata Indonesia ("masukan", "keluaran") di tengah kalimat Inggris.
+SINTA_0512 | layak | Setara, angka cocok.
+SINTA_0526 | layak | Setara.
+SINTA_0529 | catatan | Setara, angka cocok; kalimat ketiga EN dipecah dan disusun ulang menjadi tiga kalimat di ID.
+SINTA_0534 | layak | Setara, angka cocok.
+SINTA_0554 | layak | Setara, angka cocok.
+SINTA_0556 | catatan | Setara, angka cocok; metode "agile" di EN menjadi "software development life cycle" di ID.
+SINTA_0570 | layak | Setara.
+SINTA_0578 | layak | Setara, angka cocok.
+SINTA_0590 | layak | Setara, angka cocok.
+SINTA_0592 | layak | Setara, angka cocok.
+SINTA_0599 | catatan | Setara; dua kalimat penutup EN hampir sama dan digabung di ID, singkatan EN memakai singkatan Indonesia (KS, KP).
+SINTA_0605 | layak | Setara, angka cocok.
+SINTA_0606 | layak | Setara, angka cocok.
+SINTA_0628 | layak | Setara, angka cocok.
+SINTA_0639 | layak | Setara, angka cocok.
+SINTA_0647 | catatan | Setara, angka cocok; beberapa salah ketik dan spasi hilang di ID ("perkebunan.apel", "membandingkandan").
+SINTA_0650 | layak | Setara, angka cocok.
+SINTA_0652 | layak | Setara, angka cocok.
+SINTA_0663 | catatan | Setara; ID menggabungkan beberapa kalimat EN menjadi kalimat panjang.
+SINTA_0684 | layak | Setara, angka cocok.
+SINTA_0699 | catatan | Setara, angka cocok; ID menambah "sistem yang dibangun bekerja dengan baik" dan "perbedaan kecil yang mungkin terlihat".
+SINTA_0712 | layak | Setara, angka cocok.
+SINTA_0713 | layak | Setara, angka cocok.
+SINTA_0722 | layak | Setara, angka cocok.
+SINTA_0740 | layak | Setara, angka cocok.
+SINTA_0745 | layak | Setara, angka cocok.
+SINTA_0746 | layak | Setara.
+SINTA_0749 | layak | Setara, angka cocok.
+SINTA_0756 | tidak | Kalimat EN tentang permutation feature importance dan frasa EDA tidak ada di ID.
+SINTA_0759 | layak | Setara.
+SINTA_0764 | layak | Setara, angka cocok.
+SINTA_0765 | tidak | Kalimat 3 dan 5 tidak sepadan (kelemahan model tradisional dan usulan metode diuraikan berbeda di EN dan ID).
+SINTA_0768 | catatan | Setara, angka cocok; satu kalimat EN tertulis dua kali, nama rumah sakit berbeda bentuk (HUSM Kubang Kerian di ID).

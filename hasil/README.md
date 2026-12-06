@@ -1,5 +1,8 @@
 # hasil/
 
+> **Hasil terbaru: uji 200 abstrak tes.** Lihat [`RINGKASAN_UJI200.md`](RINGKASAN_UJI200.md), `rekap_uji200.csv`,
+> `bootstrap_uji200.csv`, dan `<model>/uji200/`. Tabel di bawah adalah hasil run training pada 100 abstrak tes pertama.
+
 Keluaran run Kaggle untuk lima model. Struktur tiap folder sama, karena semuanya berasal dari `hasil_<model>.zip`
 yang dibuat notebook.
 

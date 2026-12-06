@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-uji2-mt5-xl",
+  "title": "Uas Nlp Uji2 Mt5 Xl",
+  "code_file": "uji2_mt5_xl.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-uji-tambahan"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
