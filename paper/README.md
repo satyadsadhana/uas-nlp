@@ -30,12 +30,13 @@ paper/
     └── build.py              rakit DOCX (dan PDF lewat Word dengan --pdf)
 ```
 
-## ⚠️ Versi terbaru belum masuk ke generator
+## Versi terbaru
 
-File `output/Kelompok I_Progress 3_Machine Translation (revisi validasi ahli).docx` adalah versi terbaru. Isinya
-validasi ahli bahasa Inggris, kalimat yang dirapikan, dan G1 hitam putih. Revisi ini dibuat langsung di dokumen dan
-**belum dipindahkan ke `content.py`**. Kalau `build.py` dijalankan sekarang, `paper.docx` akan kembali ke draf 1.
-Pindahkan dulu revisinya ke `content.py` sebelum membangun ulang, atau lanjutkan revisi langsung di docx tersebut.
+`script/content.py` memuat revisi Progress 3 (2026-12-06): teks tab "Salinan Rapi" di Google Docs, semua draf di
+`revisi_progress3/BAHAN_REVISI.md`, dan skor tes 200 abstrak (`hasil/rekap_uji200.csv`, `hasil/bootstrap_uji200.csv`).
+Tabel skor, ROUGE, dan bootstrap dibaca langsung dari CSV itu. `build.py` menghasilkan
+`output/Kelompok I_Progress 3_Machine Translation (revisi).docx` (+ `.pdf` dengan `--pdf`). Daftar pustaka hanya
+memuat referensi yang dikutip.
 
 ## Penanda di content.py
 
@@ -52,11 +53,11 @@ Kunci sitasi harus ada di `references.py`. Kalau tidak ada, `check_content.py` m
 
 ```bash
 cd paper/script
-python figures.py          # gambar G2–G10 (G1 berwarna ikut dibuat)
-python g1_hitamputih.py    # G1 hitam putih
+python figures.py          # gambar G2–G10 dan G5b (data tes dari hasil/*/uji200)
+python g1_revisi.py        # G1 revisi (Mulai/Selesai)
 python check_content.py    # cek sebelum build
-python build.py            # output/paper.docx
-python build.py --pdf      # + output/paper.pdf (butuh Microsoft Word dan docx2pdf)
+python build.py            # output/Kelompok I_Progress 3_Machine Translation (revisi).docx
+python build.py --pdf      # + PDF (butuh Microsoft Word dan docx2pdf)
 ```
 
 `build.py` memakai template dosen di `template/`.

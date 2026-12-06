@@ -3,6 +3,9 @@
 Disiapkan 2026-12-05 berdasarkan `paper/FEEDBACK_DOSEN_Progress3.md`. Revisi dikerjakan langsung di docx
 `paper/output/Kelompok I_Progress 3_Machine Translation (revisi validasi ahli).docx`.
 
+> **Catatan 2026-12-06:** angka tes di dokumen ini masih dari 100 abstrak. Semua draf sudah dimasukkan ke
+> `paper/script/content.py` dengan angka 200 abstrak (lihat `hasil/RINGKASAN_UJI200.md`).
+
 Isi dokumen ini:
 
 | Bagian | Isi | Feedback yang dijawab |
@@ -15,7 +18,7 @@ Isi dokumen ini:
 | 5 | Hasil dan Pembahasan | penjelasan tiap gambar, EDA, loss latih + validasi, ROUGE, Tabel 7 diperbaiki |
 | 6 | Diskusi | insight, keterbatasan, perbaikan |
 | 7 | Kesimpulan | jawaban pertanyaan penelitian + *future work* |
-| 8 | Referensi | lihat `referensi_baru.md` (total 58, 47 terbit 2022–2026) |
+| 8 | Referensi | lihat `referensi_baru.md` (total 62, 51 terbit 2022–2026) |
 
 Berkas pendukung:
 
@@ -121,7 +124,7 @@ yang tersisa → celah dan usulan → pertanyaan penelitian dan kontribusi.
 > (Robinson et al., 2023). Evaluasi pada banyak arah terjemahan menunjukkan kemampuan multibahasa LLM yang luas
 > (Zhu et al., 2024), sehingga sejumlah peneliti menilai bahwa masa depan terjemahan mesin terletak pada LLM
 > (Lyu et al., 2024). Meskipun demikian, laporan WMT24 menyimpulkan bahwa terjemahan mesin belum terselesaikan
-> (Kocmi et al., 2024), dan tantangan klasik seperti ketidaksesuaian domain masih muncul pada LLM (Pang et al., 2025).
+> (Kocmi, Avramidis, et al., 2024), dan tantangan klasik seperti ketidaksesuaian domain masih muncul pada LLM (Pang et al., 2025).
 >
 > **P3 (metode dan LLM yang dipakai penelitian lain).** Penelitian terdahulu memakai beberapa pendekatan. Pendekatan
 > pertama adalah *prompting* tanpa pelatihan ulang, baik *zero-shot* maupun *few-shot*, seperti pada PaLM
@@ -168,7 +171,7 @@ menjelaskan *apa* materialnya. Proses masuk ke Metodologi, dan hasil masuk ke ba
 
 > **3.1 Material**
 >
-> Penelitian ini memakai dua material teks dan lima model.
+> Penelitian ini memakai dua material teks berikut. Kelima model yang dilatih dijelaskan pada 3.2.7.
 >
 > **3.1.1 Abstrak artikel jurnal bidang Computer Science (Scopus, 2022–2025).** Material pertama adalah abstrak
 > berbahasa Inggris dari artikel jurnal bidang *Computer Science* yang terindeks Scopus dan terbit pada 2022–2025.
@@ -184,9 +187,6 @@ menjelaskan *apa* materialnya. Proses masuk ke Metodologi, dan hasil masuk ke ba
 > (Ikatan Ahli Informatika Indonesia), yang terbit pada 2022–2025. Material ini dipilih karena sisi bahasa Indonesianya
 > ditulis sendiri oleh penulis artikel, bukan oleh guru. Dengan demikian, acuan ini netral bagi semua model. Jurnal SINTA 1
 > bidang informatika yang diperiksa hanya memuat abstrak berbahasa Inggris sehingga tidak dapat digunakan.
->
-> **3.1.3 Lima open-source LLM.** *(pindahkan paragraf 3.2.2 lama ke sini bila ingin model dianggap material; kalau
-> tidak, biarkan di Metodologi seperti sekarang.)*
 
 Yang **dihapus dari Material**: rincian sampling, split, Tabel 2, terjemahan guru, QC, validasi ahli, OAI-PMH, dan
 Tabel 3. Semuanya dipindah sesuai tabel di §0.
@@ -261,7 +261,7 @@ Ada **dua prompt** dalam penelitian ini, dan keduanya perlu dijelaskan:
 > Vilar et al., 2023). Glosarium dijaga agar konsisten, misalnya *performance* → kinerja, *image* → citra,
 > *noise* → derau, dan *error* → galat.
 
-> **Prompt murid (tambahkan ke 3.2.8 Prompt penerjemahan).** Kelima model memakai instruksi *zero-shot* yang sama,
+> **Prompt murid (tambahkan ke 3.2.9 Prompt penerjemahan).** Kelima model memakai instruksi *zero-shot* yang sama,
 > baik sebelum maupun sesudah *fine-tuning*: "Terjemahkan abstrak ilmiah ... Keluarkan hanya terjemahannya."
 > Instruksi dibuat seragam karena pilihan templat prompt memengaruhi mutu terjemahan LLM (Zhang et al., 2023),
 > sehingga perbedaan skor antarmodel tidak boleh berasal dari perbedaan prompt. Contoh (*few-shot*) tidak disertakan
@@ -437,7 +437,7 @@ Bootstrap berpasangan ROUGE-L (tes, 2.000 sampel ulang, interval 95%):
 > besar kenaikannya.
 
 > **Gambar 6** *(validasi vs tes)* membandingkan skor sesudah *fine-tuning* pada kedua data. Pada semua model, skor
-> validasi lebih tinggi daripada skor tes, dan pada tiga model teratas selisihnya 20–22 BLEU (misalnya Gemma 73,47
+> validasi lebih tinggi daripada skor tes, dan pada tiga model teratas selisihnya 19,9–22,0 BLEU (misalnya Gemma 73,47
 > dibandingkan 51,43). Selisih ini terjadi
 > karena acuan validasi adalah terjemahan guru, sehingga model yang meniru guru otomatis mendapat skor tinggi,
 > sedangkan acuan tes ditulis manusia dengan gaya yang berbeda. Gambar ini menjadi dasar temuan utama pada Diskusi
@@ -561,17 +561,17 @@ menghubungkannya dengan literatur.
 
 **Tabel 8. Keterbatasan, dampak, dan perbaikan**
 
-| No | Keterbatasan | Dampak pada hasil | Perbaikan yang diusulkan |
-|---|---|---|---|
-| 1 | Data tes hanya 100 abstrak dari 3 jurnal, didominasi JTIIK, dan RESTI kosong pada 2025 | Interval bootstrap lebar; hasil belum tentu berlaku untuk gaya penulisan jurnal lain | Perbesar data tes (≥ 300 abstrak) dari lebih banyak jurnal dengan kuota seimbang per tahun |
-| 2 | Arah asli abstrak SINTA umumnya Indonesia → Inggris, berlawanan dengan arah yang diuji | Sisi Inggris bisa berupa *translationese* sehingga lebih mudah atau lebih sulit diterjemahkan balik | Tambahkan data tes dari abstrak Inggris asli yang diterjemahkan penerjemah profesional |
-| 3 | Kesetaraan pasangan tes diperiksa oleh Claude, bukan manusia | Pasangan yang tidak setara bisa lolos dan menurunkan skor semua model | Periksa ulang minimal 20 abstrak acak oleh validator manusia, lalu laporkan tingkat kesepakatannya |
-| 4 | Versi model Claude untuk batch 01–07 dan 13–20 tidak tercatat | Mutu dan gaya guru bisa tidak seragam antar-batch | Catat versi model dan tanggal untuk setiap batch, atau pakai satu versi untuk seluruh data |
-| 5 | Setiap model hanya dilatih satu kali (satu *seed*) | Variasi antarpelatihan tidak diketahui; selisih kecil bisa berasal dari keacakan | Ulangi pelatihan dengan 3 *seed* dan laporkan rata-rata serta simpangan baku |
-| 6 | Hanya metrik berbasis string (BLEU, chrF, ROUGE) dengan satu acuan | Terjemahan benar dengan gaya berbeda dihukum (SINTA_0522) | Tambahkan COMET-22/xCOMET dan penilaian manusia berbasis kategori kesalahan pada sampel kecil |
-| 7 | Model murid belajar dari acuan guru, termasuk kesalahannya | Mutu murid dibatasi mutu guru | Optimasi preferensi seperti CPO untuk melampaui mutu acuan (Xu, Sharaf, et al., 2024) |
-| 8 | Loss latih mT5 tercatat ×16 (artefak pencatatan akumulasi gradien) | Kurva latih mT5 tidak dapat dibaca langsung | Hitung ulang loss latih per langkah dengan *callback* sendiri pada pelatihan berikutnya |
-| 9 | Kecepatan inferensi per abstrak belum diukur | Pemilihan model prototipe baru didasarkan pada waktu pelatihan | Ukur waktu terjemahan per abstrak dan memori GPU saat inferensi |
+| No | Keterbatasan | Dampak pada hasil | Perbaikan yang diusulkan | Rujukan |
+|---|---|---|---|---|
+| 1 | Data tes hanya 100 abstrak dari 3 jurnal, didominasi JTIIK, dan RESTI kosong pada 2025 | Interval bootstrap lebar; hasil belum tentu berlaku untuk gaya penulisan jurnal lain | Perbesar data tes (≥ 300 abstrak) dari lebih banyak jurnal dengan kuota seimbang per tahun, dan laporkan besar selisih bersama interval | Kocmi et al. (2022); Kocmi, Zouhar, et al. (2024) |
+| 2 | Arah asli abstrak SINTA umumnya Indonesia → Inggris, berlawanan dengan arah yang diuji | Sisi Inggris bisa berupa *translationese* sehingga lebih mudah atau lebih sulit diterjemahkan balik | Tambahkan data tes dari abstrak Inggris asli yang diterjemahkan penerjemah profesional (*source-original*), dan catat arah asli tiap pasangan | Kocmi et al. (2022); Ni et al. (2022) |
+| 3 | Kesetaraan pasangan tes diperiksa oleh Claude, bukan manusia | Pasangan yang tidak setara bisa lolos dan menurunkan skor semua model | Periksa ulang minimal 20 abstrak acak oleh validator manusia, lalu laporkan tingkat kesepakatannya | Freitag et al. (2021) |
+| 4 | Versi model Claude untuk batch 01–07 dan 13–20 tidak tercatat | Mutu dan gaya guru bisa tidak seragam antar-batch | Catat versi model dan tanggal untuk setiap batch, atau pakai satu versi untuk seluruh data | – |
+| 5 | Setiap model hanya dilatih satu kali (satu *seed*) | Variasi antarpelatihan tidak diketahui; selisih kecil bisa berasal dari keacakan | Ulangi pelatihan dengan 3 *seed* dan laporkan rata-rata serta simpangan baku | Bui et al. (2025) |
+| 6 | Hanya metrik berbasis string (BLEU, chrF, ROUGE) dengan satu acuan | Terjemahan benar dengan gaya berbeda dihukum (SINTA_0522) | Tambahkan COMET-22/xCOMET dan penilaian manusia berbasis kategori kesalahan pada sampel kecil | Rei et al. (2022); Guerreiro et al. (2024); Freitag et al. (2021) |
+| 7 | Model murid belajar dari acuan guru, termasuk kesalahannya | Mutu murid dibatasi mutu guru | Optimasi preferensi seperti CPO untuk melampaui mutu acuan | Xu, Sharaf, et al. (2024) |
+| 8 | Loss latih mT5 tercatat ×16 (artefak pencatatan akumulasi gradien) | Kurva latih mT5 tidak dapat dibaca langsung | Hitung ulang loss latih per langkah dengan *callback* sendiri pada pelatihan berikutnya | – |
+| 9 | Kecepatan inferensi per abstrak belum diukur | Pemilihan model prototipe baru didasarkan pada waktu pelatihan | Ukur waktu terjemahan per abstrak dan memori GPU saat inferensi | – |
 
 ---
 
@@ -591,15 +591,82 @@ menghubungkannya dengan literatur.
 
 ## 8. Referensi
 
-Lihat `referensi_baru.md`. Ringkasnya: 16 referensi baru (semuanya sudah dicek ke Crossref, ACL Anthology, PMLR,
-atau arXiv), total menjadi 58, dengan 47 terbit 2022–2026. Referensi lama yang terkait metode tetap dipakai.
+Lihat `referensi_baru.md`. Ringkasnya: 20 referensi baru (semuanya sudah dicek ke Crossref, ACL Anthology, PMLR,
+atau arXiv), total menjadi 62, dengan 51 terbit 2022–2026. Referensi lama yang terkait metode tetap dipakai.
 
 Referensi yang **wajib** ditambahkan karena dipakai di draf ini: amano2023, steigerwald2022, jiao2023, robinson2023,
 lyu2024, pang2025, schulhoff2024, sahoo2024, vilar2023, zhang2023prompt, garcia2023, agrawal2023, ghazvininejad2023,
-moslem2023adaptive, moslem2023term, bogoychev2023, lin2004.
+moslem2023adaptive, moslem2023term, bogoychev2023, lin2004, kocmi2022wmt, kocmi2024maze, ni2022, bui2025.
 
 Dua karya Moslem tahun 2023 ditulis "Moslem, Haque, et al., 2023" dan "Moslem, Romani, et al., 2023", sesuai aturan
 APA 7 untuk penulis pertama dan tahun yang sama.
+
+---
+
+## 9. Hasil pengecekan ulang (2026-12-06)
+
+Draf dicek ulang terhadap feedback dosen, template `paper/template/Format UAS FP Paper.docx`, CSV di `hasil/`,
+`log_training.csv`, dan isi docx Progress 3. Semua angka skor, ROUGE, bootstrap, loss, dan waktu di draf cocok dengan
+data. Semua sitasi di draf ada di daftar referensi docx atau `referensi_baru.md`. Yang perlu diperhatikan saat
+mengedit docx:
+
+### 9.1 Kalimat pembuka Bab 3 (wajib menurut template)
+
+Template meminta "kalimat awalan sebelum ke subbab". Paragraf lama ("Subbab Material menjelaskan korpus latih hasil
+distilasi, validasi ahli ...") tidak cocok lagi dengan struktur baru. Ganti dengan:
+
+> Bagian ini terdiri atas dua subbab. Subbab Material menjelaskan dua sumber teks yang dipakai beserta alasan
+> pemilihannya, sedangkan subbab Metodologi menjelaskan tahapan penelitian dari pengumpulan data hingga evaluasi.
+
+### 9.2 Paragraf lama yang harus diganti, bukan ditambah
+
+| Paragraf lama | Alasan | Pengganti |
+|---|---|---|
+| "Seluruh 2.000 terjemahan ... dengan satu prompt yang sama ..." (3.1.2) | Bertentangan dengan fakta batch 13–20 memakai dua contoh (*few-shot*) | 3.2.3 di §4.3 |
+| "Loss validasi menurun ... Gemma 0,204 → 0,191 ..." (Hasil) | Memakai langkah 56 → 224, sedangkan tabel baru memakai akhir epoch 1 → 2 | Paragraf Gambar 4 di §5.3 |
+| Subbab "5.2 Baseline Cendol dan mT5 tidak bermakna" | Isinya sudah masuk paragraf Gambar 5 | Paragraf Gambar 5 di §5.4 |
+| Paragraf "Penelitian ini memiliki beberapa keterbatasan ..." | Keenam butirnya sudah masuk Tabel 8 | Tabel 8 di §6 |
+
+### 9.3 Penomoran tabel berubah
+
+Tabel 2 pindah dari Material ke Hasil, dan ada tabel baru, jadi nomornya perlu diurutkan ulang:
+
+| Isi | Nomor lama | Nomor baru |
+|---|---|---|
+| Penelitian terkait | 1 | 1 |
+| Penyaringan data tes SINTA | 3 | 2 |
+| Lima model dan konfigurasi QLoRA | 4 | 3 |
+| Statistik data (EDA) | 2 | 4 |
+| Perbandingan model BLEU/chrF | 5 | 5 |
+| ROUGE (baru) | – | 6 |
+| Bootstrap berpasangan | 6 | 7 |
+| Contoh terjemahan SINTA_0564 | 7 | 8 |
+| Contoh SINTA_0522 (opsional) | – | 9 |
+| Keterbatasan dan perbaikan | – | 10 (atau 9 bila Tabel 7b tidak dipakai) |
+
+Di draf ini tabel masih disebut dengan nomor kerjanya (Tabel 2, Tabel 7, Tabel 8). Sesuaikan semua rujukan "Tabel n"
+di teks saat menempel. Nomor gambar tidak berubah (Gambar 1 di Metodologi, Gambar 2–8 di Hasil).
+
+### 9.4 Istilah open-weight masih tersebar
+
+Docx lama memuat "open-weight" 8 kali, "tertutup" 3 kali, dan "terbuka" 5 kali, **termasuk di judul**
+("Perbandingan Lima Model Open-Weight"). Supaya sesuai permintaan dosen, ganti menjadi *open-source LLM* dan
+*closed-source LLM*, misalnya judul menjadi "... Perbandingan Lima Open-Source LLM".
+
+### 9.5 Diskusi: rujukan untuk perbaikan
+
+Template meminta kekurangan di Diskusi diberi "paper lain yang dapat mengatasi kekurangan tersebut". Di Tabel 8,
+baru butir 6 (Rei et al., 2022; Guerreiro et al., 2024) dan butir 7 (Xu, Sharaf, et al., 2024) yang punya rujukan.
+Kolom "Rujukan" sudah ditambahkan. Butir 1, 2, dan 5 kini memakai empat referensi baru yang sudah diverifikasi
+(bagian E di `referensi_baru.md`). Butir 4, 8, dan 9 bersifat teknis-administratif sehingga tidak memerlukan rujukan.
+
+### 9.6 Referensi lama melebihi saran template
+
+Template menyarankan referensi di luar 3–5 tahun terakhir "tidak lebih dari 5", kecuali metode utama. Saat ini ada
+11 referensi sebelum 2022. Tujuh di antaranya metode utama (Papineni 2002, Lin 2004, Koehn 2004, Kim & Rush 2016,
+Popović 2017, Post 2018, Xue 2021). Empat lainnya bisa dibuang beserta sitasinya bila ingin lebih dekat ke saran:
+Aghajanyan 2021 (1 sitasi), Freitag 2021 (1), Kocmi 2021 (2), dan Cahyawijaya 2021 (2). Ini saran, bukan syarat
+dosen; syarat dosen (≥ 30 referensi 2022–2026) sudah terpenuhi dengan 47.
 
 ---
 
@@ -623,4 +690,7 @@ APA 7 untuk penulis pertama dan tahun yang sama.
 | Tabel 7: terjemahan benar, kesalahan tebal/keterangan | §5.7 | tabel baru siap |
 | Hasil dan pembahasan digabung | §0, §5 | struktur |
 | Diskusi: insight, keterbatasan, perbaikan → *future work* | §6, §7 | draf siap |
-| Referensi ≥ 30 rentang 2022–2026 | §8 | 47 |
+| Referensi ≥ 30 rentang 2022–2026 | §8 | 51 |
+| Template: kalimat awalan Bab 3 | §9.1 | draf siap |
+| Template: Diskusi memberi paper yang mengatasi kekurangan | §6 Tabel 8, §9.5 | draf siap (kolom Rujukan) |
+| Konsistensi istilah *open-source LLM*, termasuk judul | §9.4 | instruksi |

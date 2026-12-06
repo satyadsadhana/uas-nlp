@@ -93,13 +93,19 @@ def simpan(fig, nama):
 
 
 # ---- data ----
+# skor validasi dan waktu dari run training; skor tes dari uji 200 abstrak (hasil/<model>/uji200)
 rekap = pd.read_csv(UAS / "hasil/rekap_skor.csv").set_index("model").loc[MODELS]
-boot = pd.read_csv(UAS / "hasil/bootstrap_berpasangan.csv")
+_u = pd.read_csv(UAS / "hasil/rekap_uji200.csv").set_index("model").loc[MODELS]
+for _m in ("BLEU", "chrF"):
+    rekap[f"tes_{_m}"], rekap[f"tes_{_m}_sebelum"] = _u[f"{_m}_sesudah"], _u[f"{_m}_sebelum"]
+boot = pd.read_csv(UAS / "hasil/bootstrap_uji200.csv")
 train = pd.read_csv(UAS / "data/dataset_final/train.csv")
 val = pd.read_csv(UAS / "data/dataset_final/val.csv")
 test = pd.read_csv(UAS / "data/sinta/test.csv")
-test = test[test.peran == "utama"].copy()
-assert len(test) == 100 and len(train) == 1800 and len(val) == 200
+# EDA hanya untuk abstrak tes yang sudah punya prediksi model, supaya gambar selalu sejalan dengan skor
+_dinilai = set(pd.read_csv(UAS / "hasil/gemma4_e4b/uji200/prediksi_test.csv").id)
+test = test[(test.peran == "utama") & test.id.isin(_dinilai)].copy()
+assert len(test) == len(_dinilai) and len(train) == 1800 and len(val) == 200
 LOGS = {
     "Gemma 4 E4B": UAS / "hasil/gemma4_e4b/log_training.csv",
     "Sahabat-AI 8B": UAS / "hasil/sahabatai_8b/log_training.csv",
@@ -158,8 +164,8 @@ def g1():
 # ================= G2 corong data tes =================
 def g2():
     tahap = ["Abstrak dwibahasa\nSINTA 2 (3 jurnal)", "Lolos QC otomatis", "Diperiksa satu per satu", "Dinilai layak", "Dipakai sebagai data tes"]
-    n = [780, 712, 125, 102, 100]
-    ket = ["", "", "23 dinilai tidak layak", "82 layak + 20 layak dengan catatan", "2 abstrak cadangan tidak dipakai"]
+    n = [780, 712, 258, 223, 200]
+    ket = ["", "", "35 dinilai tidak layak", "171 layak + 52 layak dengan catatan", "23 abstrak menjadi cadangan"]
     fig, ax = plt.subplots(figsize=(W, 2.9))
     y = np.arange(len(n))[::-1]
     cols = ["#9bc3de", "#6aa7cf", "#3a86bd", "#1f6ea5", "#0a4f7d"]
@@ -180,7 +186,7 @@ def g2():
 
 # ================= G3 distribusi panjang =================
 def g3():
-    sets = [("Latih (n = 1.800)", train), ("Validasi (n = 200)", val), ("Tes SINTA (n = 100)", test)]
+    sets = [("Latih (n = 1.800)", train), ("Validasi (n = 200)", val), ("Tes SINTA (n = 200)", test)]
     fig, axs = plt.subplots(1, 3, figsize=(W, 2.5), sharey=False)
     hi = int(max(nw(d.abstrak_en).max() for _, d in sets) // 50 * 50 + 50)
     bins = np.linspace(0, min(hi, 500), 26)
@@ -222,8 +228,8 @@ def g4():
         bot += tab2[j].values
     for i, v in enumerate(bot):
         b.text(i, v + 0.6, f"{int(v)}", ha="center", fontsize=8)
-    b.set_ylim(0, 36); b.set_xlabel("Tahun terbit"); b.set_ylabel("Jumlah abstrak")
-    b.set_title("Data tes SINTA 2 (100)", fontsize=9); b.legend(frameon=False, loc="upper left", ncol=3, fontsize=7.5, columnspacing=0.8, handlelength=1.2)
+    b.set_ylim(0, 66); b.set_xlabel("Tahun terbit"); b.set_ylabel("Jumlah abstrak")
+    b.set_title("Data tes SINTA 2 (200)", fontsize=9); b.legend(frameon=False, loc="upper left", ncol=3, fontsize=7.5, columnspacing=0.8, handlelength=1.2)
     panel(b, "b")
     fig.tight_layout(w_pad=1.5)
     return simpan(fig, "G4_per_tahun_jurnal")
@@ -301,7 +307,7 @@ def g6():
         ax.set_ylabel(lab); ax.set_ylim(0, 100); ax.yaxis.set_major_formatter(fmt_koma(0))
         panel(ax, h)
     from matplotlib.patches import Patch
-    fig.legend([Patch(fc=GRAY), Patch(fc="#555555")], ["Sebelum tuning", "Sesudah tuning (warna model)"], loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, -0.07))
+    fig.legend([Patch(fc=GRAY), Patch(fc="#555555")], ["Sebelum fine-tuning", "Sesudah fine-tuning (warna model)"], loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, -0.07))
     fig.tight_layout(w_pad=1.4)
     return simpan(fig, "G6_skor_tes_sebelum_sesudah")
 
@@ -318,7 +324,7 @@ def g7():
             ax.text(xi - w / 2, a_ + 1, koma(a_, d=1), ha="center", fontsize=6.5, rotation=90, va="bottom")
             ax.text(xi + w / 2, b_ + 1, koma(b_, d=1), ha="center", fontsize=6.5, rotation=90, va="bottom")
         ax.set_xticks(x); ax.set_xticklabels([LBL[m] for m in MODELS], fontsize=7.5)
-        ax.set_ylabel(f"{met} sesudah tuning"); ax.set_ylim(0, 105); ax.yaxis.set_major_formatter(fmt_koma(0))
+        ax.set_ylabel(f"{met} sesudah fine-tuning"); ax.set_ylim(0, 105); ax.yaxis.set_major_formatter(fmt_koma(0))
         panel(ax, h)
     h_, l_ = axs[0].get_legend_handles_labels()
     fig.legend(h_, l_, loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, -0.07))
@@ -369,7 +375,7 @@ def g9():
             ax.scatter(xv, yv, s=55, color=COL[m], zorder=3, edgecolor="white", lw=0.8)
             dx, dy = off[met][m]
             ax.annotate(m, (xv, yv), xytext=(dx, dy), textcoords="offset points", fontsize=7.5, ha="left" if dx > 3 else "center")
-        ax.set_xlabel("Waktu total di Kaggle (jam)"); ax.set_ylabel(f"{met} tes (sesudah tuning)")
+        ax.set_xlabel("Waktu total di Kaggle (jam)"); ax.set_ylabel(f"{met} tes (sesudah fine-tuning)")
         ax.set_xlim(2, 12); ax.xaxis.set_major_formatter(fmt_koma(0)); ax.yaxis.set_major_formatter(fmt_koma(0))
         lo = 43 if met == "BLEU" else 71.5
         ax.set_ylim(lo, rekap[f"tes_{met}"].max() + (2.2 if met == "BLEU" else 1.4))

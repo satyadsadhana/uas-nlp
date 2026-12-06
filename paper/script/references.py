@@ -1,4 +1,5 @@
-"""Daftar pustaka terverifikasi (dihasilkan build_refs.py). Format APA 7; *teks* = italik."""
+"""Daftar pustaka terverifikasi (dihasilkan build_refs.py, ditambah referensi revisi Progress 3 dari
+revisi_progress3/referensi_baru.md). Format APA 7; *teks* = italik; "cite" = label sitasi bila perlu dibedakan."""
 REFS = [
  {
   "key": "aghajanyan2021",
@@ -283,7 +284,8 @@ REFS = [
    "Avramidis"
   ],
   "apa": "Kocmi, T., Avramidis, E., Bawden, R., Bojar, O., Dvorkovich, A., Federmann, C., Fishel, M., Freitag, M., Gowda, T., Grundkiewicz, R., Haddow, B., Karpinska, M., Koehn, P., Marie, B., Monz, C., Murray, K., Nagata, M., Popel, M., Popović, M., . . . Zouhar, V. (2024). Findings of the WMT24 general machine translation shared task: The LLM era is here but MT is not solved yet. In *Proceedings of the Ninth Conference on Machine Translation* (pp. 1–46). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.wmt-1.1",
-  "link": "https://doi.org/10.18653/v1/2024.wmt-1.1"
+  "link": "https://doi.org/10.18653/v1/2024.wmt-1.1",
+  "cite": "Kocmi, Avramidis, et al."
  },
  {
   "key": "koehn2004",
@@ -435,7 +437,8 @@ REFS = [
    "Kim"
   ],
   "apa": "Xu, H., Kim, Y. J., Sharaf, A., & Awadalla, H. H. (2024). A paradigm shift in machine translation: Boosting translation performance of large language models. In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://doi.org/10.48550/arXiv.2309.11674",
-  "link": "https://doi.org/10.48550/arXiv.2309.11674"
+  "link": "https://doi.org/10.48550/arXiv.2309.11674",
+  "cite": "Xu, Kim, et al."
  },
  {
   "key": "xu2024cpo",
@@ -448,7 +451,8 @@ REFS = [
    "Sharaf"
   ],
   "apa": "Xu, H., Sharaf, A., Chen, Y., Tan, W., Shen, L., Van Durme, B., Murray, K., & Kim, Y. J. (2024). Contrastive preference optimization: Pushing the boundaries of LLM performance in machine translation. In *Proceedings of the 41st International Conference on Machine Learning (ICML 2024)*. https://doi.org/10.48550/arXiv.2401.08417",
-  "link": "https://doi.org/10.48550/arXiv.2401.08417"
+  "link": "https://doi.org/10.48550/arXiv.2401.08417",
+  "cite": "Xu, Sharaf, et al."
  },
  {
   "key": "xu2024kd",
@@ -461,7 +465,8 @@ REFS = [
    "Li"
   ],
   "apa": "Xu, X., Li, M., Tao, C., Shen, T., Cheng, R., Li, J., Xu, C., Tao, D., & Zhou, T. (2024). *A survey on knowledge distillation of large language models* (arXiv:2402.13116). arXiv. https://doi.org/10.48550/arXiv.2402.13116",
-  "link": "https://doi.org/10.48550/arXiv.2402.13116"
+  "link": "https://doi.org/10.48550/arXiv.2402.13116",
+  "cite": "X. Xu et al."
  },
  {
   "key": "xue2021mt5",
@@ -527,5 +532,293 @@ REFS = [
   ],
   "apa": "Zhu, W., Liu, H., Dong, Q., Xu, J., Huang, S., Kong, L., Chen, J., & Li, L. (2024). Multilingual machine translation with large language models: Empirical results and analysis. In *Findings of the Association for Computational Linguistics: NAACL 2024* (pp. 2765–2781). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-naacl.176",
   "link": "https://doi.org/10.18653/v1/2024.findings-naacl.176"
+ },
+ {
+  "key": "amano2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Amano",
+  "n_authors": 11,
+  "surnames": [
+   "Amano",
+   "Ramírez-Castañeda"
+  ],
+  "apa": "Amano, T., Ramírez-Castañeda, V., Berdejo-Espinola, V., Borokini, I., Chowdhury, S., Golivets, M., González-Trujillo, J. D., Montaño-Centellas, F., Paudel, K., White, R. L., & Veríssimo, D. (2023). The manifold costs of being a non-native English speaker in science. *PLOS Biology, 21*(7), e3002184. https://doi.org/10.1371/journal.pbio.3002184",
+  "link": "https://doi.org/10.1371/journal.pbio.3002184"
+ },
+ {
+  "key": "steigerwald2022",
+  "group": "R",
+  "year": 2022,
+  "first_author": "Steigerwald",
+  "n_authors": 7,
+  "surnames": [
+   "Steigerwald",
+   "Ramírez-Castañeda"
+  ],
+  "apa": "Steigerwald, E., Ramírez-Castañeda, V., Brandt, D. Y. C., Báldi, A., Shapiro, J. T., Bowker, L., & Tarvin, R. D. (2022). Overcoming language barriers in academia: Machine translation tools and a vision for a multilingual future. *BioScience, 72*(10), 988–998. https://doi.org/10.1093/biosci/biac062",
+  "link": "https://doi.org/10.1093/biosci/biac062"
+ },
+ {
+  "key": "jiao2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Jiao",
+  "n_authors": 6,
+  "surnames": [
+   "Jiao",
+   "Wang"
+  ],
+  "apa": "Jiao, W., Wang, W., Huang, J., Wang, X., Shi, S., & Tu, Z. (2023). *Is ChatGPT a good translator? Yes with GPT-4 as the engine* (arXiv:2301.08745). arXiv. https://doi.org/10.48550/arXiv.2301.08745",
+  "link": "https://doi.org/10.48550/arXiv.2301.08745"
+ },
+ {
+  "key": "robinson2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Robinson",
+  "n_authors": 4,
+  "surnames": [
+   "Robinson",
+   "Ogayo"
+  ],
+  "apa": "Robinson, N., Ogayo, P., Mortensen, D. R., & Neubig, G. (2023). ChatGPT MT: Competitive for high- (but not low-) resource languages. In *Proceedings of the Eighth Conference on Machine Translation* (pp. 392–418). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.wmt-1.40",
+  "link": "https://doi.org/10.18653/v1/2023.wmt-1.40"
+ },
+ {
+  "key": "lyu2024",
+  "group": "R",
+  "year": 2024,
+  "first_author": "Lyu",
+  "n_authors": 9,
+  "surnames": [
+   "Lyu",
+   "Du"
+  ],
+  "apa": "Lyu, C., Du, Z., Xu, J., Duan, Y., Wu, M., Lynn, T., Aji, A. F., Wong, D. F., & Wang, L. (2024). A paradigm shift: The future of machine translation lies with large language models. In *Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)* (pp. 1339–1352). ELRA and ICCL. https://aclanthology.org/2024.lrec-main.120/",
+  "link": "https://aclanthology.org/2024.lrec-main.120/"
+ },
+ {
+  "key": "pang2025",
+  "group": "R",
+  "year": 2025,
+  "first_author": "Pang",
+  "n_authors": 7,
+  "surnames": [
+   "Pang",
+   "Ye"
+  ],
+  "apa": "Pang, J., Ye, F., Wong, D. F., Yu, D., Shi, S., Tu, Z., & Wang, L. (2025). Salute the classic: Revisiting challenges of machine translation in the age of large language models. *Transactions of the Association for Computational Linguistics, 13*, 73–95. https://doi.org/10.1162/tacl_a_00730",
+  "link": "https://doi.org/10.1162/tacl_a_00730"
+ },
+ {
+  "key": "schulhoff2024",
+  "group": "R",
+  "year": 2024,
+  "first_author": "Schulhoff",
+  "n_authors": 29,
+  "surnames": [
+   "Schulhoff",
+   "Ilie"
+  ],
+  "apa": "Schulhoff, S., Ilie, M., Balepur, N., Kahadze, K., Liu, A., Si, C., Li, Y., Gupta, A., Han, H., Schulhoff, S., Dulepet, P. S., Vidyadhara, S., Ki, D., Agrawal, S., Pham, C., Kroiz, G., Li, F., Tao, H., Srivastava, A., . . . Resnik, P. (2024). *The prompt report: A systematic survey of prompt engineering techniques* (arXiv:2406.06608). arXiv. https://doi.org/10.48550/arXiv.2406.06608",
+  "link": "https://doi.org/10.48550/arXiv.2406.06608"
+ },
+ {
+  "key": "sahoo2024",
+  "group": "R",
+  "year": 2024,
+  "first_author": "Sahoo",
+  "n_authors": 6,
+  "surnames": [
+   "Sahoo",
+   "Singh"
+  ],
+  "apa": "Sahoo, P., Singh, A. K., Saha, S., Jain, V., Mondal, S., & Chadha, A. (2024). *A systematic survey of prompt engineering in large language models: Techniques and applications* (arXiv:2402.07927). arXiv. https://doi.org/10.48550/arXiv.2402.07927",
+  "link": "https://doi.org/10.48550/arXiv.2402.07927"
+ },
+ {
+  "key": "vilar2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Vilar",
+  "n_authors": 6,
+  "surnames": [
+   "Vilar",
+   "Freitag"
+  ],
+  "apa": "Vilar, D., Freitag, M., Cherry, C., Luo, J., Ratnakar, V., & Foster, G. (2023). Prompting PaLM for translation: Assessing strategies and performance. In *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 15406–15427). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.acl-long.859",
+  "link": "https://doi.org/10.18653/v1/2023.acl-long.859"
+ },
+ {
+  "key": "zhang2023prompt",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Zhang",
+  "n_authors": 3,
+  "surnames": [
+   "Zhang",
+   "Haddow"
+  ],
+  "apa": "Zhang, B., Haddow, B., & Birch, A. (2023). Prompting large language model for machine translation: A case study. In *Proceedings of the 40th International Conference on Machine Learning* (Vol. 202, pp. 41092–41110). PMLR. https://proceedings.mlr.press/v202/zhang23m.html",
+  "link": "https://proceedings.mlr.press/v202/zhang23m.html"
+ },
+ {
+  "key": "garcia2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Garcia",
+  "n_authors": 7,
+  "surnames": [
+   "Garcia",
+   "Bansal"
+  ],
+  "apa": "Garcia, X., Bansal, Y., Cherry, C., Foster, G., Krikun, M., Johnson, M., & Firat, O. (2023). The unreasonable effectiveness of few-shot learning for machine translation. In *Proceedings of the 40th International Conference on Machine Learning* (Vol. 202, pp. 10867–10878). PMLR. https://proceedings.mlr.press/v202/garcia23a.html",
+  "link": "https://proceedings.mlr.press/v202/garcia23a.html"
+ },
+ {
+  "key": "agrawal2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Agrawal",
+  "n_authors": 5,
+  "surnames": [
+   "Agrawal",
+   "Zhou"
+  ],
+  "apa": "Agrawal, S., Zhou, C., Lewis, M., Zettlemoyer, L., & Ghazvininejad, M. (2023). In-context examples selection for machine translation. In *Findings of the Association for Computational Linguistics: ACL 2023* (pp. 8857–8873). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.findings-acl.564",
+  "link": "https://doi.org/10.18653/v1/2023.findings-acl.564"
+ },
+ {
+  "key": "ghazvininejad2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Ghazvininejad",
+  "n_authors": 3,
+  "surnames": [
+   "Ghazvininejad",
+   "Gonen"
+  ],
+  "apa": "Ghazvininejad, M., Gonen, H., & Zettlemoyer, L. (2023). *Dictionary-based phrase-level prompting of large language models for machine translation* (arXiv:2302.07856). arXiv. https://doi.org/10.48550/arXiv.2302.07856",
+  "link": "https://doi.org/10.48550/arXiv.2302.07856"
+ },
+ {
+  "key": "moslem2023adaptive",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Moslem",
+  "n_authors": 4,
+  "surnames": [
+   "Moslem",
+   "Haque"
+  ],
+  "apa": "Moslem, Y., Haque, R., Kelleher, J. D., & Way, A. (2023). Adaptive machine translation with large language models. In *Proceedings of the 24th Annual Conference of the European Association for Machine Translation* (pp. 227–237). European Association for Machine Translation. https://aclanthology.org/2023.eamt-1.22/",
+  "link": "https://aclanthology.org/2023.eamt-1.22/",
+  "cite": "Moslem, Haque, et al."
+ },
+ {
+  "key": "moslem2023term",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Moslem",
+  "n_authors": 6,
+  "surnames": [
+   "Moslem",
+   "Romani"
+  ],
+  "apa": "Moslem, Y., Romani, G., Molaei, M., Kelleher, J. D., Haque, R., & Way, A. (2023). Domain terminology integration into machine translation: Leveraging large language models. In *Proceedings of the Eighth Conference on Machine Translation* (pp. 902–911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.wmt-1.82",
+  "link": "https://doi.org/10.18653/v1/2023.wmt-1.82",
+  "cite": "Moslem, Romani, et al."
+ },
+ {
+  "key": "bogoychev2023",
+  "group": "R",
+  "year": 2023,
+  "first_author": "Bogoychev",
+  "n_authors": 2,
+  "surnames": [
+   "Bogoychev",
+   "Chen"
+  ],
+  "apa": "Bogoychev, N., & Chen, P. (2023). Terminology-aware translation with constrained decoding and large language model prompting. In *Proceedings of the Eighth Conference on Machine Translation* (pp. 890–896). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.wmt-1.80",
+  "link": "https://doi.org/10.18653/v1/2023.wmt-1.80"
+ },
+ {
+  "key": "lin2004",
+  "group": "R",
+  "year": 2004,
+  "first_author": "Lin",
+  "n_authors": 1,
+  "surnames": [
+   "Lin"
+  ],
+  "apa": "Lin, C.-Y. (2004). ROUGE: A package for automatic evaluation of summaries. In *Text Summarization Branches Out* (pp. 74–81). Association for Computational Linguistics. https://aclanthology.org/W04-1013/",
+  "link": "https://aclanthology.org/W04-1013/"
+ },
+ {
+  "key": "kocmi2022wmt",
+  "group": "R",
+  "year": 2022,
+  "first_author": "Kocmi",
+  "n_authors": 19,
+  "surnames": [
+   "Kocmi",
+   "Bawden"
+  ],
+  "apa": "Kocmi, T., Bawden, R., Bojar, O., Dvorkovich, A., Federmann, C., Fishel, M., Gowda, T., Graham, Y., Grundkiewicz, R., Haddow, B., Knowles, R., Koehn, P., Monz, C., Morishita, M., Nagata, M., Nakazawa, T., Novák, M., Popel, M., & Popović, M. (2022). Findings of the 2022 Conference on Machine Translation (WMT22). In *Proceedings of the Seventh Conference on Machine Translation* (pp. 1–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.wmt-1.1",
+  "link": "https://doi.org/10.18653/v1/2022.wmt-1.1"
+ },
+ {
+  "key": "kocmi2024maze",
+  "group": "R",
+  "year": 2024,
+  "first_author": "Kocmi",
+  "n_authors": 4,
+  "surnames": [
+   "Kocmi",
+   "Zouhar"
+  ],
+  "apa": "Kocmi, T., Zouhar, V., Federmann, C., & Post, M. (2024). Navigating the metrics maze: Reconciling score magnitudes and accuracies. In *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 1999–2014). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.acl-long.110",
+  "link": "https://doi.org/10.18653/v1/2024.acl-long.110",
+  "cite": "Kocmi, Zouhar, et al."
+ },
+ {
+  "key": "ni2022",
+  "group": "R",
+  "year": 2022,
+  "first_author": "Ni",
+  "n_authors": 5,
+  "surnames": [
+   "Ni",
+   "Jin"
+  ],
+  "apa": "Ni, J., Jin, Z., Freitag, M., Sachan, M., & Schölkopf, B. (2022). Original or translated? A causal analysis of the impact of translationese on machine translation performance. In *Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 5303–5320). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.naacl-main.389",
+  "link": "https://doi.org/10.18653/v1/2022.naacl-main.389"
+ },
+ {
+  "key": "bui2025",
+  "group": "R",
+  "year": 2025,
+  "first_author": "Bui",
+  "n_authors": 3,
+  "surnames": [
+   "Bui",
+   "Savova"
+  ],
+  "apa": "Bui, N. T., Savova, G. K., & Wang, L. (2025). Assessing the macro and micro effects of random seeds on fine-tuning large language models. In *Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics* (pp. 41–46). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.ijcnlp-short.3",
+  "link": "https://doi.org/10.18653/v1/2025.ijcnlp-short.3"
+ },
+ {
+  "key": "freitag2021",
+  "group": "R",
+  "year": 2021,
+  "first_author": "Freitag",
+  "n_authors": 6,
+  "surnames": [
+   "Freitag",
+   "Foster"
+  ],
+  "apa": "Freitag, M., Foster, G., Grangier, D., Ratnakar, V., Tan, Q., & Macherey, W. (2021). Experts, errors, and context: A large-scale study of human evaluation for machine translation. *Transactions of the Association for Computational Linguistics, 9*, 1460–1474. https://doi.org/10.1162/tacl_a_00437",
+  "link": "https://doi.org/10.1162/tacl_a_00437"
  }
 ]

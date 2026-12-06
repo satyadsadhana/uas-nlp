@@ -85,7 +85,7 @@ for (a0, a1), (b0, b1) in zip(B, B[1:]):
 
 # baris 2: pelatihan
 yc, yd = 255, 340
-node(70, 440, yc, yd, "Lima model *open-weight*", ["Gemma 4 E4B, Sahabat-AI 8B, Qwen3.5-4B, Cendol-7B, mT5-XL"], "para")
+node(70, 440, yc, yd, "Lima *open-source LLM*", ["Gemma 4 E4B, Sahabat-AI 8B, Qwen3.5-4B, Cendol-7B, mT5-XL"], "para")
 node(520, 945, yc, yd, "*Fine-tuning* QLoRA",
      ["4-bit NF4, 2 *epoch*, *prompt* seragam, GPU T4 di Kaggle; *checkpoint* dipilih dari",
       "*loss* validasi terendah"])
@@ -95,7 +95,7 @@ arrow([(432, (yc + yd) / 2), (520, (yc + yd) / 2)])
 # baris 3: evaluasi
 ye, yf = 462, 545
 yg = (ye + yf) / 2
-node(20, 240, ye, yf, "Seleksi data tes", ["SINTA 2, acuan tulisan penulis;", "780 → 125 diperiksa → 100"], "para")
+node(20, 240, ye, yf, "Seleksi data tes", ["SINTA 2, acuan tulisan penulis;", "780 → 258 diperiksa → 200"], "para")
 node(290, 615, ye, yf, "Evaluasi BLEU, chrF, ROUGE",
      ["Skor sebelum dan sesudah *fine-tuning* pada", "data validasi dan data tes"])
 node(650, 845, ye, yf, "*Bootstrap* berpasangan", ["2.000 sampel ulang untuk uji", "signifikansi antarmodel"])

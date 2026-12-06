@@ -8,6 +8,8 @@ RE_REF = re.compile(r"\[\[([A-Z]+\d+)\]\]")
 
 
 def _lbl(r, narrative):
+    if r.get("cite"):  # label pembeda untuk penulis pertama dan tahun yang sama (APA 7)
+        return r["cite"]
     s = r["surnames"]
     n = r["n_authors"]
     if n == 1:

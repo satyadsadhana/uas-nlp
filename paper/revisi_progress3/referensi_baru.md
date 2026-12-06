@@ -9,8 +9,8 @@ Judul, penulis, tahun, halaman, dan DOI diambil dari sumber itu, bukan dari inga
 |---|---|
 | Referensi di paper sekarang | 42 |
 | Yang terbit 2022–2026 | 32 (2022: 4, 2023: 10, 2024: 14, 2025: 4) |
-| Referensi baru | 16 (15 di antaranya terbit 2022–2026) |
-| **Total setelah revisi** | **58, dengan 47 terbit 2022–2026** |
+| Referensi baru | 20 (19 di antaranya terbit 2022–2026) |
+| **Total setelah revisi** | **62, dengan 51 terbit 2022–2026** |
 
 Referensi lama (Papineni 2002, Koehn 2004, Kim & Rush 2016, Popović 2017, Post 2018, dan lima referensi 2021) tetap
 dipakai karena merupakan sumber asli metode (BLEU, bootstrap, distilasi tingkat urutan, chrF, sacreBLEU, mT5, dan lainnya).
@@ -54,6 +54,22 @@ Lin (2004) untuk ROUGE ditambahkan dengan alasan yang sama.
 | Kunci | APA 7 | Sumber | Dipakai untuk |
 |---|---|---|---|
 | lin2004 | Lin, C.-Y. (2004). ROUGE: A package for automatic evaluation of summaries. In *Text Summarization Branches Out* (pp. 74–81). Association for Computational Linguistics. https://aclanthology.org/W04-1013/ | ACL Anthology | Definisi ROUGE-1, ROUGE-2, ROUGE-L (sumber asli metode; terbit sebelum 2022) |
+
+### E. Rujukan perbaikan keterbatasan (Diskusi, Tabel 8)
+
+Ditambahkan 2026-12-06. Dicek di halaman ACL Anthology masing-masing.
+
+| Kunci | APA 7 | Sumber | Dipakai untuk |
+|---|---|---|---|
+| kocmi2022wmt | Kocmi, T., Bawden, R., Bojar, O., Dvorkovich, A., Federmann, C., Fishel, M., Gowda, T., Graham, Y., Grundkiewicz, R., Haddow, B., Knowles, R., Koehn, P., Monz, C., Morishita, M., Nagata, M., Nakazawa, T., Novák, M., Popel, M., & Popović, M. (2022). Findings of the 2022 Conference on Machine Translation (WMT22). In *Proceedings of the Seventh Conference on Machine Translation* (pp. 1–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.wmt-1.1 | ACL Anthology | Butir 1 dan 2: data tes WMT dibuat dari beberapa domain, sekitar 2.000 kalimat, dan berupa teks asli bahasa sumber (*source-original*) untuk menghindari efek *translationese* |
+| kocmi2024maze | Kocmi, T., Zouhar, V., Federmann, C., & Post, M. (2024). Navigating the metrics maze: Reconciling score magnitudes and accuracies. In *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 1999–2014). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.acl-long.110 | ACL Anthology | Butir 1: nilai p bergantung pada ukuran data tes, sehingga besar selisih skor juga perlu dilaporkan bersama interval |
+| ni2022 | Ni, J., Jin, Z., Freitag, M., Sachan, M., & Schölkopf, B. (2022). Original or translated? A causal analysis of the impact of translationese on machine translation performance. In *Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 5303–5320). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.naacl-main.389 | ACL Anthology | Butir 2: arah terjemahan manusia pada data memengaruhi kinerja terjemahan mesin, sehingga arah asli data tes perlu dicatat dan dipisahkan |
+| bui2025 | Bui, N. T., Savova, G. K., & Wang, L. (2025). Assessing the macro and micro effects of random seeds on fine-tuning large language models. In *Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics* (pp. 41–46). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.ijcnlp-short.3 | ACL Anthology | Butir 5: *random seed* menimbulkan variasi skor yang berarti pada *fine-tuning* LLM, termasuk dengan LoRA, sehingga pelatihan perlu diulang dengan beberapa *seed* |
+
+Catatan sitasi: sudah ada Kocmi, Avramidis, et al. (2024) untuk laporan WMT24. Karena ada dua karya Kocmi tahun 2024,
+tulis "Kocmi, Avramidis, et al., 2024" (WMT24) dan "Kocmi, Zouhar, et al., 2024" (*metrics maze*), termasuk di P2
+Pendahuluan yang sekarang menulis "Kocmi et al., 2024". Kocmi et al. (2022) dan Kocmi et al. (2021) cukup dibedakan
+dengan tahun.
 
 ## Catatan
 

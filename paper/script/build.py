@@ -34,12 +34,13 @@ for el in list(body):
 
 
 def runs(p, text, size=None, bold=None, italic=None, font=None):
-    for part in re.split(r"(\*[^*]+\*|`[^`]+`)", text):
+    for part in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)", text):
         if not part: continue
-        it, code = part.startswith("*"), part.startswith("`")
-        r = p.add_run(part.strip("*`") if (it or code) else part)
+        bd = part.startswith("**")
+        it, code = part.startswith("*") and not bd, part.startswith("`")
+        r = p.add_run(part.strip("*`") if (it or code or bd) else part)
         if size: r.font.size = Pt(size)
-        r.bold = bold
+        r.bold = True if bd else bold
         r.italic = (not italic) if it and italic else (True if it else italic)
         if code or font:
             r.font.name = "Consolas" if code else font
@@ -61,6 +62,12 @@ def shade(cell, hexcol):
     tcPr = cell._tc.get_or_add_tcPr(); sh = OxmlElement("w:shd")
     sh.set(qn("w:val"), "clear"); sh.set(qn("w:color"), "auto"); sh.set(qn("w:fill"), hexcol); tcPr.append(sh)
 
+
+# lebar kolom tabel (inci, total ±6,5 = lebar teks halaman Letter)
+LEBAR = {"T1": [1.4, 2.4, 2.7], "T2": [1.7, 0.7, 4.1], "T3": [1.35, 1.0, 1.15, 1.35, 0.5, 0.3, 0.85],
+         "T4": [2.3, 1.4, 1.4, 1.4], "T5": [0.35, 1.15, 1.05, 1.05, 1.05, 1.05, 0.8], "T6": [1.3] * 5,
+         "T7": [0.85, 0.85, 1.3, 1.25, 1.3, 0.95], "T8": [1.0, 2.75, 1.6, 0.5, 0.65],
+         "T9": [1.2, 1.3, 1.8, 2.2], "T10": [0.4, 1.4, 1.5, 1.85, 1.35]}
 
 # ---------------- judul, penulis, abstrak
 para(C.JUDUL, align=AL.CENTER, size=16, bold=True, after=10)
@@ -111,8 +118,18 @@ for b in C.SECTIONS:
                 c = t.rows[i + 1].cells[j]; c.text = ""
                 runs(c.paragraphs[0], R(v), 9)
                 c.paragraphs[0].alignment = AL.LEFT if (j < 3 and not v.replace(",", "").replace(".", "").isdigit()) else AL.CENTER
-        for row in t.rows:
+        lebar = LEBAR.get(b[1])
+        if lebar:  # lebar kolom (inci): atur tblGrid dan tiap sel agar Word dan Google Docs sama
+            t.autofit = False
+            for gc, w in zip(t._tbl.tblGrid.findall(qn("w:gridCol")), lebar):
+                gc.set(qn("w:w"), str(int(w * 1440)))
+            for row in t.rows:
+                for c, w in zip(row.cells, lebar):
+                    c.width = Inches(w)
+        for ri, row in enumerate(t.rows):
             trPr = row._tr.get_or_add_trPr(); cs = OxmlElement("w:cantSplit"); trPr.append(cs)
+            if ri == 0:
+                th = OxmlElement("w:tblHeader"); trPr.append(th)
             for c in row.cells:
                 c.paragraphs[0].paragraph_format.space_after = Pt(0)
         if b[5]: para(b[5], size=9, italic=True, after=8, before=2)
@@ -130,12 +147,16 @@ for b in C.SECTIONS:
 
 # ---------------- daftar pustaka
 para("Daftar Pustaka", size=14, bold=True, before=10, after=4, keep=True)
-for r in REFS:
+from cite import cited_keys
+_dipakai = set()
+for _t in [t for _, t in C.ABSTRAK] + [x for b in C.SECTIONS for x in b[1:] if isinstance(x, str)] +         [c for b in C.SECTIONS if b[0] == "tab" for row in b[4] for c in row]:
+    _dipakai |= set(cited_keys(_t))
+for r in sorted([r for r in REFS if r["key"] in _dipakai], key=lambda r: r["apa"].lower()):
     p = para(r["apa"], size=10, after=4)
     p.paragraph_format.left_indent = Inches(0.5); p.paragraph_format.first_line_indent = Inches(-0.5)
 
-out = os.path.join(OUT, "paper.docx")
+out = os.path.join(OUT, "Kelompok I_Progress 3_Machine Translation (revisi).docx")
 doc.save(out); print("DOCX:", out)
 if "--pdf" in sys.argv:
     from docx2pdf import convert
-    convert(out, os.path.join(OUT, "paper.pdf")); print("PDF ok")
+    convert(out, out[:-5] + ".pdf"); print("PDF ok")
