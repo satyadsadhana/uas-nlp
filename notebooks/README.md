@@ -62,5 +62,8 @@ CLI Kaggle tidak punya perintah *cancel*. Kalau kernel lama tertahan di status Q
 | `qlora_sahabatai_8b_hasil.ipynb` | anggota pemegang Sahabat-AI |
 | `qlora_cendol_7b_hasil.ipynb` | anggota pemegang Cendol |
 | `qlora_mt5_xl_hasil.ipynb` | anggota pemegang mT5 |
+| `qlora_qwen35_4b_hasil.ipynb` | koordinator (kernel `iwayansatya/uas-nlp-qlora-qwen35-4b`), diunduh dari halaman versi di Kaggle |
 
-Qwen dijalankan langsung lewat kernel koordinator. Log-nya ada di `hasil/qwen35_4b/kaggle_run.log`.
+Log Qwen juga ada di `hasil/qwen35_4b/kaggle_run.log`.
+
+`hasil_run/uji2/` berisi notebook uji ulang 200 abstrak tes (`uji2_<model>_hasil.ipynb`) yang sudah dijalankan di Kaggle, lengkap dengan output. Sumbernya ada di `kaggle/<model>_uji2/`, log dan prediksinya di `hasil/<model>/uji200/`.

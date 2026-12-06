@@ -47,7 +47,7 @@ Eval loss Cendol turun mulus 0,248 → 0,213 → 0,204 → 0,202 (step 56/112/16
 
 | Model | Berkas |
 |---|---|
-| Qwen3.5-4B | `hasil/qwen35_4b/` (skor, prediksi, adapter, log kernel `kaggle_run.log`); kernel Kaggle `iwayansatya/uas-nlp-qlora-qwen35-4b` |
+| Qwen3.5-4B | `hasil/qwen35_4b/` (skor, prediksi, adapter, log kernel `kaggle_run.log`); kernel Kaggle `iwayansatya/uas-nlp-qlora-qwen35-4b`; notebook `notebooks/hasil_run/qlora_qwen35_4b_hasil.ipynb` |
 | mT5-XL | `hasil/mt5_xl/` (diunduh dari Drive teman); notebook `notebooks/hasil_run/qlora_mt5_xl_hasil.ipynb` |
 | Cendol-7B | `hasil/cendol_7b/` (lengkap: adapter, prediksi val dan tes, skor, log, loss.png); notebook `notebooks/hasil_run/qlora_cendol_7b_hasil.ipynb` |
 | Gemma 4 E4B | `hasil/gemma4_e4b/` (lengkap); notebook `notebooks/hasil_run/qlora_gemma4_e4b_hasil.ipynb` |
