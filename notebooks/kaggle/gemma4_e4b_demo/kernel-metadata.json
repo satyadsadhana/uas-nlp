@@ -1,0 +1,16 @@
+{
+  "id": "iwayansatya/uas-nlp-demo-gemma4-e4b",
+  "title": "Uas Nlp Demo Gemma4 E4B",
+  "code_file": "demo_gemma4_e4b.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "iwayansatya/uas-nlp-demo-gemma4"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

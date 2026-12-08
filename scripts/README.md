@@ -54,6 +54,22 @@ yang berlangganan Scopus.
 | `evaluasi_uji200.py` | BLEU, chrF, ROUGE-1/2/L sebelum/sesudah tuning pada 200 abstrak tes (`hasil/<model>/uji200/`), plus bootstrap berpasangan BLEU, chrF, dan ROUGE-L | `hasil/rekap_uji200.csv`, `hasil/bootstrap_uji200.csv` |
 | `hitung_rouge.py` | ROUGE-1/2/L (F1 rata-rata per abstrak, tanpa stemmer) sebelum/sesudah tuning pada val dan tes, plus bootstrap ROUGE-L | `hasil/rouge_skor.csv`, `hasil/rouge_bootstrap.csv` |
 
+## 6_demo/ – web demo (Gemma 4 E4B)
+
+| Skrip | Fungsi |
+|---|---|
+| `ui.py` | Tampilan web (Gradio), dipakai pratinjau lokal dan notebook Kaggle. Tabel skornya disalin dari `hasil/RINGKASAN_UJI200.md`. |
+| `pratinjau.py` | Menjalankan web di laptop tanpa GPU dengan terjemahan tersimpan (`hasil/gemma4_e4b/uji200/`). Hanya contoh data tes. Pakai `.venv-demo/`. |
+| `buat_notebook_demo.py` | Generator `notebooks/kaggle/gemma4_e4b_demo/`. Butuh dataset Kaggle privat `iwayansatya/uas-nlp-demo-gemma4` (folder unggahannya `data/kaggle_demo/`, diabaikan git). |
+
+Menyiapkan lingkungan pratinjau:
+
+```bash
+python -m venv .venv-demo
+.venv-demo/Scripts/python -m pip install gradio==6.33.0 pandas sacrebleu
+.venv-demo/Scripts/python scripts/6_demo/pratinjau.py     # buka http://127.0.0.1:7860
+```
+
 ## Verifikasi setelah perapian folder (2026-12-05)
 
 Skrip-skrip berikut dijalankan ulang setelah dipindah, dan keluarannya identik byte per byte dengan sebelum perapian:

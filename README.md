@@ -42,7 +42,7 @@ Rincian: [`hasil/README.md`](hasil/README.md) dan paper di [`paper/output/`](pap
 │   ├── sinta/             panen OAI-PMH jurnal SINTA, verifikasi, test.csv
 │   └── dataset_final/     train / val / test yang dipakai notebook (= dataset Kaggle)
 ├── scripts/               pipeline, dikelompokkan per tahap          → scripts/README.md
-│   ├── 1_scopus/  2_terjemahan/  3_data_tes/  4_training/  5_evaluasi/
+│   ├── 1_scopus/  2_terjemahan/  3_data_tes/  4_training/  5_evaluasi/  6_demo/
 ├── notebooks/             notebook QLoRA                              → notebooks/README.md
 │   ├── kaggle/<model>/    notebook final + kernel-metadata.json (hasil generator)
 │   └── hasil_run/         notebook yang sudah dijalankan anggota, lengkap dengan output
@@ -77,12 +77,46 @@ cd paper/script && python figures.py && python build.py   # tambah --pdf untuk P
 Training sendiri tidak dijalankan lokal. Notebook di `notebooks/kaggle/` di-push ke Kaggle (GPU T4) dengan
 `kaggle kernels push -p notebooks/kaggle/<model>`. Panduannya ada di [`notebooks/README.md`](notebooks/README.md).
 
+## Web demo
+
+Web untuk mencoba penerjemah **Gemma 4 E4B + adapter QLoRA**: tempel abstrak berbahasa Inggris atau pilih contoh dari
+data tes, lalu lihat terjemahan sebelum dan sesudah tuning berdampingan dengan kata yang berbeda disorot. Ada juga tab
+skor lima model pada 200 abstrak tes. Tampilannya paling lengkap di Chrome atau Edge.
+
+### Di Kaggle (model asli)
+
+Model butuh GPU, jadi dijalankan di Kaggle dan webnya dibuka lewat link `gradio.live`.
+
+1. Impor [`demo_gemma4_e4b.ipynb`](notebooks/kaggle/gemma4_e4b_demo/demo_gemma4_e4b.ipynb) ke Kaggle.
+2. Pasang **GPU T4 x2**, **Internet On**, dan dataset privat `iwayansatya/uas-nlp-demo-gemma4`.
+3. Klik **Save Version → Save & Run All** (atau *Run All* di editor).
+4. Cari baris `BUKA LINK INI:` di log, lalu buka link itu.
+5. Selesai, **Cancel run**. Selama belum dibatalkan, kuota GPU terus terpakai.
+
+Run bisa antre dulu sebelum mulai, jadi jalankan jauh sebelum presentasi. Link-nya bisa dibuka siapa saja yang
+memilikinya, jadi jangan disebar.
+
+### Di laptop (pratinjau tanpa GPU)
+
+Menampilkan web yang sama dengan terjemahan yang sudah tersimpan di `hasil/gemma4_e4b/uji200/`. Hanya contoh data tes
+yang bisa diterjemahkan, cocok untuk cadangan kalau Kaggle atau internet bermasalah.
+
+```bash
+python -m venv .venv-demo
+.venv-demo/Scripts/python -m pip install gradio==6.33.0 pandas sacrebleu    # Linux/macOS: .venv-demo/bin/python
+.venv-demo/Scripts/python scripts/6_demo/pratinjau.py                       # buka http://127.0.0.1:7860
+```
+
+Tampilan diubah di `scripts/6_demo/ui.py`, lalu notebook dibuat ulang dengan
+`python scripts/6_demo/buat_notebook_demo.py`.
+
 ## Data yang tidak ada di repositori
 
 | Tidak di-commit | Alasan | Cara mendapatkan |
 |---|---|---|
 | Teks abstrak Scopus (`data/scopus/`, batch terjemahan, `train.csv`, `val.csv`, `prediksi_val.csv`) | Hak cipta Elsevier, tidak boleh disebarkan ulang | Dataset Kaggle privat `iwayansatya/uas-nlp-abstrak-en-id-final` (minta akses ke anggota) |
 | Bobot adapter LoRA (`hasil/*/adapter/`) | 120–290 MB per model | Output kernel Kaggle tiap anggota |
+| Folder unggahan dataset demo (`data/kaggle_demo/`) | Berisi adapter Gemma | Dataset Kaggle privat `iwayansatya/uas-nlp-demo-gemma4` |
 | Rekaman konsultasi dosen (`docs/konsultasi_dosen/`) | Privasi | Arsip lokal kelompok |
 | Arsip `*.zip` | Duplikat folder yang sudah diekstrak | – |
 

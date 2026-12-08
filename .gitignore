@@ -44,3 +44,9 @@ kaggle.json
 
 # folder unggahan Kaggle untuk uji tambahan (berisi adapter, dibuat ulang oleh buat_notebook_uji_tambahan.py)
 data/kaggle_uji_tambahan/
+
+# folder unggahan Kaggle untuk demo web (adapter Gemma + 200 abstrak tes)
+data/kaggle_demo/
+
+# virtualenv untuk pratinjau web demo
+.venv-demo/
