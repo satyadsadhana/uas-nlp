@@ -1,0 +1,11 @@
+kategori,Gemma,Sahabat-AI,Qwen,Cendol,mT5
+Salah makna,1,2,6,11,17
+Informasi terlewat,1,2,1,6,2
+Informasi bertambah,0,1,0,1,3
+Istilah tidak diterjemahkan,5,2,3,6,15
+Bentuk kata/imbuhan tidak lazim,0,0,0,3,5
+Susunan frasa mengikuti Inggris,0,1,1,1,4
+Serapan tidak baku,0,0,0,0,2
+Angka/ejaan/tanda baca,1,0,1,2,2
+Total kesalahan,8,8,12,30,50
+Kalimat tanpa kesalahan,42,44,38,29,19

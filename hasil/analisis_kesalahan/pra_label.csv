@@ -1,0 +1,251 @@
+no_kalimat,model,pra_label,keparahan,alasan
+1,Gemma,,,Tidak ditemukan kesalahan.
+1,Sahabat-AI,,,Tidak ditemukan kesalahan.
+1,Qwen,,,Tidak ditemukan kesalahan.
+1,Cendol,,,Tidak ditemukan kesalahan.
+1,mT5,,,Tidak ditemukan kesalahan.
+2,Gemma,,,Tidak ditemukan kesalahan.
+2,Sahabat-AI,,,Tidak ditemukan kesalahan.
+2,Qwen,,,Tidak ditemukan kesalahan.
+2,Cendol,,,Tidak ditemukan kesalahan.
+2,mT5,,,Tidak ditemukan kesalahan.
+3,Gemma,,,Tidak ditemukan kesalahan.
+3,Sahabat-AI,Informasi bertambah;Informasi terlewat,minor,"menambah ""sangat""; ""further"" (lebih lanjut) hilang"
+3,Qwen,,,Tidak ditemukan kesalahan.
+3,Cendol,,,Tidak ditemukan kesalahan.
+3,mT5,,,Tidak ditemukan kesalahan.
+4,Gemma,,,Tidak ditemukan kesalahan.
+4,Sahabat-AI,,,Tidak ditemukan kesalahan.
+4,Qwen,,,Tidak ditemukan kesalahan.
+4,Cendol,,,Tidak ditemukan kesalahan.
+4,mT5,,,Tidak ditemukan kesalahan.
+5,Gemma,,,Tidak ditemukan kesalahan.
+5,Sahabat-AI,,,Tidak ditemukan kesalahan.
+5,Qwen,,,Tidak ditemukan kesalahan.
+5,Cendol,,,Tidak ditemukan kesalahan.
+5,mT5,Istilah tidak diterjemahkan,minor,"""spectrum sensing"" diterjemahkan setengah menjadi hibrida ""sensing spektrum""; acuan mempertahankan ""spectrum sensing"" utuh"
+6,Gemma,,,Tidak ditemukan kesalahan.
+6,Sahabat-AI,,,Tidak ditemukan kesalahan.
+6,Qwen,,,Tidak ditemukan kesalahan.
+6,Cendol,Informasi terlewat,minor,"""audit"" pada ""audit analysis"" hilang"
+6,mT5,Istilah tidak diterjemahkan,minor,"frasa ""audit analysis of energy use intensity"" disalin utuh ke keluaran bahasa Indonesia"
+7,Gemma,,,Tidak ditemukan kesalahan.
+7,Sahabat-AI,,,Tidak ditemukan kesalahan.
+7,Qwen,,,Tidak ditemukan kesalahan.
+7,Cendol,,,Tidak ditemukan kesalahan.
+7,mT5,Bentuk kata/imbuhan tidak lazim;Istilah tidak diterjemahkan,minor,"""Parameters"" menjadi ""Parametrik"" (bentuk kata sifat, bukan kata benda); ""barrier"" dibiarkan padahal acuan menerjemahkan ""penghalang"""
+8,Gemma,,,Tidak ditemukan kesalahan.
+8,Sahabat-AI,,,Tidak ditemukan kesalahan.
+8,Qwen,,,Tidak ditemukan kesalahan.
+8,Cendol,,,Tidak ditemukan kesalahan.
+8,mT5,,,Tidak ditemukan kesalahan.
+9,Gemma,,,Tidak ditemukan kesalahan.
+9,Sahabat-AI,,,Tidak ditemukan kesalahan.
+9,Qwen,,,Tidak ditemukan kesalahan.
+9,Cendol,,,Tidak ditemukan kesalahan.
+9,mT5,Salah makna,minor,"""learning"" menjadi ""pendidikan"" (seharusnya pembelajaran)"
+10,Gemma,,,Tidak ditemukan kesalahan.
+10,Sahabat-AI,,,Tidak ditemukan kesalahan.
+10,Qwen,,,Tidak ditemukan kesalahan.
+10,Cendol,,,Tidak ditemukan kesalahan.
+10,mT5,,,Tidak ditemukan kesalahan.
+11,Gemma,,,Tidak ditemukan kesalahan.
+11,Sahabat-AI,,,Tidak ditemukan kesalahan.
+11,Qwen,,,Tidak ditemukan kesalahan.
+11,Cendol,Salah makna,minor,"""spot"" menjadi ""bintik""; istilah penyakit daun ""bercak"""
+11,mT5,Istilah tidak diterjemahkan,minor,"""leaf spot dan rust"" dibiarkan Inggris padahal acuan menerjemahkan (bercak daun, karat)"
+12,Gemma,,,Tidak ditemukan kesalahan.
+12,Sahabat-AI,Informasi terlewat,minor,"""query modeling"" menjadi ""kueri"" saja; unsur ""modeling"" (pemodelan) hilang"
+12,Qwen,Salah makna,mayor,"""part of speech"" diterjemahkan ""kata kerja"" (itu verb); POS berarti kelas kata"
+12,Cendol,,,Tidak ditemukan kesalahan.
+12,mT5,Salah makna,minor,"""query"" menjadi ""permintaan"" dan hubungan NER-kueri berubah menjadi ""pemodelan permintaan NER"""
+13,Gemma,,,Tidak ditemukan kesalahan.
+13,Sahabat-AI,,,Tidak ditemukan kesalahan.
+13,Qwen,,,Tidak ditemukan kesalahan.
+13,Cendol,,,Tidak ditemukan kesalahan.
+13,mT5,Salah makna,mayor,"""load"" menjadi ""tegangan""; yang berubah adalah beban, bukan tegangan"
+14,Gemma,,,Tidak ditemukan kesalahan.
+14,Sahabat-AI,,,Tidak ditemukan kesalahan.
+14,Qwen,,,Tidak ditemukan kesalahan.
+14,Cendol,Bentuk kata/imbuhan tidak lazim;Informasi terlewat;Informasi terlewat,minor,"""saatnya"" (klitik -nya) tidak lazim untuk ""saat ini""; ""production"" pada ""energy production"" hilang; ""electrical"" (listrik) pada ""electrical energy"" hilang"
+14,mT5,Salah makna,mayor,"""solar power plant"" menjadi ""fasilitas daya solar""; dalam bahasa Indonesia ""solar"" berarti bahan bakar diesel (teman palsu), bukan tenaga surya"
+15,Gemma,,,Tidak ditemukan kesalahan.
+15,Sahabat-AI,,,Tidak ditemukan kesalahan.
+15,Qwen,,,Tidak ditemukan kesalahan.
+15,Cendol,Salah makna;Susunan frasa mengikuti Inggris,minor,"""instances"" menjadi ""instans"" (istilah pemrograman, bukan ""kasus/contoh""); ""pertempuran terus melawan"" meniru urutan ""ongoing battle"""
+15,mT5,,,Tidak ditemukan kesalahan.
+16,Gemma,,,Tidak ditemukan kesalahan.
+16,Sahabat-AI,,,Tidak ditemukan kesalahan.
+16,Qwen,,,Tidak ditemukan kesalahan.
+16,Cendol,,,Tidak ditemukan kesalahan.
+16,mT5,,,Tidak ditemukan kesalahan.
+17,Gemma,,,Tidak ditemukan kesalahan.
+17,Sahabat-AI,,,Tidak ditemukan kesalahan.
+17,Qwen,,,Tidak ditemukan kesalahan.
+17,Cendol,Informasi terlewat;Salah makna,mayor,"klaim ""KNN-density mengungguli yang lain secara signifikan"" dan akurasi 99,34% hilang; KNN-density menjadi ""k-nearest neighbors""; kalimat tidak gramatikal"
+17,mT5,,,Tidak ditemukan kesalahan.
+18,Gemma,,,Tidak ditemukan kesalahan.
+18,Sahabat-AI,,,Tidak ditemukan kesalahan.
+18,Qwen,Salah makna,minor,"""scenes"" menjadi ""skenario"" (scene = adegan/pemandangan)"
+18,Cendol,,,Tidak ditemukan kesalahan.
+18,mT5,Salah makna,minor,"""scenes"" menjadi ""skenario"" (scene = adegan/pemandangan)"
+19,Gemma,,,Tidak ditemukan kesalahan.
+19,Sahabat-AI,,,Tidak ditemukan kesalahan.
+19,Qwen,,,Tidak ditemukan kesalahan.
+19,Cendol,Salah makna;Salah makna,mayor,"""case folding"" menjadi ""folding kasus"" (case = huruf, bukan kasus); ""stopword removal"" menjadi ""penghapusan kata kunci"" (kata kunci adalah kebalikannya)"
+19,mT5,Salah makna;Bentuk kata/imbuhan tidak lazim,minor,"istilah baku ""case folding"" dibalik menjadi ""folding case""; ""praprosesan"" tidak lazim (bentuk lazim: prapemrosesan)"
+20,Gemma,,,Tidak ditemukan kesalahan.
+20,Sahabat-AI,,,Tidak ditemukan kesalahan.
+20,Qwen,,,Tidak ditemukan kesalahan.
+20,Cendol,,,Tidak ditemukan kesalahan.
+20,mT5,,,Tidak ditemukan kesalahan.
+21,Gemma,,,Tidak ditemukan kesalahan.
+21,Sahabat-AI,,,Tidak ditemukan kesalahan.
+21,Qwen,,,Tidak ditemukan kesalahan.
+21,Cendol,Salah makna,mayor,"nama aplikasi menjadi ""identitas populasi digital (population identity, IKD)""; nama resmi Indonesia tidak dipertahankan dan singkatan IKD tidak lagi cocok"
+21,mT5,Informasi bertambah,minor,"""identitas populasi digital"" ditambahkan di depan nama resmi ""Identitas Kependudukan Digital"" sehingga rangkap"
+22,Gemma,,,Tidak ditemukan kesalahan.
+22,Sahabat-AI,,,Tidak ditemukan kesalahan.
+22,Qwen,,,Tidak ditemukan kesalahan.
+22,Cendol,Angka/ejaan/tanda baca,minor,"""Mikrokontroller"" salah eja (baku: mikrokontroler)"
+22,mT5,,,Tidak ditemukan kesalahan.
+23,Gemma,,,Tidak ditemukan kesalahan.
+23,Sahabat-AI,,,Tidak ditemukan kesalahan.
+23,Qwen,,,Tidak ditemukan kesalahan.
+23,Cendol,Salah makna,minor,"""log data"" menjadi ""data catatan"" (istilah ""data log"")"
+23,mT5,Informasi terlewat,mayor,"""weak"" hilang; inti tujuan (memantau kinerja tutor yang lemah) menjadi ""kinerja tutor"""
+24,Gemma,,,Tidak ditemukan kesalahan.
+24,Sahabat-AI,,,Tidak ditemukan kesalahan.
+24,Qwen,,,Tidak ditemukan kesalahan.
+24,Cendol,Angka/ejaan/tanda baca,minor,"spasi hilang pada ""danRuntime"""
+24,mT5,,,Tidak ditemukan kesalahan.
+25,Gemma,,,Tidak ditemukan kesalahan.
+25,Sahabat-AI,,,Tidak ditemukan kesalahan.
+25,Qwen,Salah makna,minor,"""measurement"" dan ""evaluation"" menjadi ""evaluasi"" dan ""penilaian"""
+25,Cendol,Informasi bertambah,minor,"menambah ""memakai aplikasi"" yang tidak ada di sumber"
+25,mT5,,,Tidak ditemukan kesalahan.
+26,Gemma,Istilah tidak diterjemahkan,minor,"""Geographic Information System (GIS)"" dibiarkan, padahal ""sistem informasi geografis"" diterjemahkan di awal kalimat sehingga tidak konsisten"
+26,Sahabat-AI,Istilah tidak diterjemahkan,minor,"""Geographic Information System (GIS)"" dibiarkan Inggris; tidak konsisten dengan ""sistem informasi geografis"" di awal kalimat"
+26,Qwen,Salah makna,minor,"""sub-district"" menjadi ""kelurahan"" (seharusnya kecamatan)"
+26,Cendol,Istilah tidak diterjemahkan,minor,"""Geographic Information System (GIS)"" dibiarkan Inggris"
+26,mT5,Salah makna;Istilah tidak diterjemahkan;Istilah tidak diterjemahkan;Serapan tidak baku;Susunan frasa mengikuti Inggris,mayor,"""mapping"" menjadi ""pemantauan""; ""social welfare"" dan ""Geographic Information System"" tidak diterjemahkan; ""subdistrik"" serapan tidak baku (kecamatan); ""untuk membuatnya lebih mudah bagi publik menemukan"" meniru struktur Inggris"
+27,Gemma,,,Tidak ditemukan kesalahan.
+27,Sahabat-AI,,,Tidak ditemukan kesalahan.
+27,Qwen,,,Tidak ditemukan kesalahan.
+27,Cendol,Salah makna,mayor,"nama yang diapit tanda kutip ""Long Range"" diterjemahkan menjadi ""Jauh Rangkaian"" (range = jangkauan)"
+27,mT5,Informasi bertambah,minor,"menambah ""Dalam bahasa Inggris"" yang tidak ada di sumber"
+28,Gemma,,,Tidak ditemukan kesalahan.
+28,Sahabat-AI,,,Tidak ditemukan kesalahan.
+28,Qwen,,,Tidak ditemukan kesalahan.
+28,Cendol,Informasi terlewat,minor,"""Lecturer"" tidak muncul dalam terjemahan bahasa Indonesia, hanya dalam glosa Inggris di dalam kurung"
+28,mT5,Informasi bertambah;Salah makna,minor,"menambah kata ""Buku""; ""Lecturer"" menjadi ""lektor"" (jenjang jabatan akademik, bukan dosen secara umum)"
+29,Gemma,,,Tidak ditemukan kesalahan.
+29,Sahabat-AI,,,Tidak ditemukan kesalahan.
+29,Qwen,,,Tidak ditemukan kesalahan.
+29,Cendol,,,Tidak ditemukan kesalahan.
+29,mT5,,,Tidak ditemukan kesalahan.
+30,Gemma,Istilah tidak diterjemahkan,minor,"judul ""Sun Tzu's Art of War"" dibiarkan Inggris; padanan lazim ""Seni Perang Sun Tzu"""
+30,Sahabat-AI,,,Tidak ditemukan kesalahan.
+30,Qwen,Istilah tidak diterjemahkan,minor,"judul ""Sun Tzu's Art of War"" dibiarkan Inggris; padanan lazim ""Seni Perang Sun Tzu"""
+30,Cendol,Salah makna,minor,"""preparation"" menjadi ""persiapan"" padahal yang dimaksud penyusunan"
+30,mT5,Istilah tidak diterjemahkan;Salah makna,minor,"judul ""Sun Tzu's Art of War"" dibiarkan Inggris; ""preparation"" menjadi ""persiapan"" padahal yang dimaksud penyusunan"
+31,Gemma,Angka/ejaan/tanda baca,minor,"""antar sensor"" ditulis terpisah; bentuk bakunya ""antarsensor"""
+31,Sahabat-AI,,,Tidak ditemukan kesalahan.
+31,Qwen,Angka/ejaan/tanda baca,minor,"""antar-sensor"" memakai tanda hubung; bentuk bakunya ""antarsensor"""
+31,Cendol,,,Tidak ditemukan kesalahan.
+31,mT5,Informasi terlewat;Salah makna,minor,"""Internet of Things"" hilang (hanya ""IoT""); ""collection"" menjadi ""himpunan"" (istilah matematika)"
+32,Gemma,,,Tidak ditemukan kesalahan.
+32,Sahabat-AI,,,Tidak ditemukan kesalahan.
+32,Qwen,,,Tidak ditemukan kesalahan.
+32,Cendol,,,Tidak ditemukan kesalahan.
+32,mT5,Susunan frasa mengikuti Inggris,minor,"""untuk membuatnya lebih mudah bagi peneliti mengembangkan"" meniru struktur ""to make it easier for researchers to develop"""
+33,Gemma,,,Tidak ditemukan kesalahan.
+33,Sahabat-AI,,,Tidak ditemukan kesalahan.
+33,Qwen,,,Tidak ditemukan kesalahan.
+33,Cendol,,,Tidak ditemukan kesalahan.
+33,mT5,Salah makna,minor,"""by up to 72.99%"" menjadi ""sebesar 72,99%""; makna batas atas (hingga) hilang"
+34,Gemma,Salah makna,minor,"""crowding"" menjadi ""kepadatan"" (density); dalam konteks perilaku NPC yang tepat ""kerumunan"""
+34,Sahabat-AI,,,Tidak ditemukan kesalahan.
+34,Qwen,Istilah tidak diterjemahkan,minor,"""swarming"" dibiarkan Inggris padahal padanan ""berkerumun"" tersedia"
+34,Cendol,Bentuk kata/imbuhan tidak lazim;Bentuk kata/imbuhan tidak lazim,minor,"""kebergunaan"" (ke-an pada bentuk berimbuhan ""berguna""); ""perilaku kerumunan"" memakai kata benda, seharusnya ""perilaku berkerumun"""
+34,mT5,Istilah tidak diterjemahkan;Istilah tidak diterjemahkan;Susunan frasa mengikuti Inggris;Salah makna,minor,"""NPC crowding"" dan ""swarming"" dibiarkan Inggris; urutan ""NPC crowding"" meniru Inggris (seharusnya kerumunan NPC); ""travel time"" menjadi ""waktu perjalanan"" (istilahnya waktu tempuh)"
+35,Gemma,Istilah tidak diterjemahkan,minor,"""geopositioning"" dibiarkan Inggris padahal acuan menerjemahkan ""geo-posisi"""
+35,Sahabat-AI,,,Tidak ditemukan kesalahan.
+35,Qwen,Salah makna,minor,"""geo-positioning"" menjadi ""pembuatan posisi geografis""; positioning tidak berarti pembuatan"
+35,Cendol,Istilah tidak diterjemahkan,minor,"""geo-positioning"" dibiarkan Inggris padahal acuan menerjemahkan ""geo-posisi"""
+35,mT5,Salah makna;Serapan tidak baku;Istilah tidak diterjemahkan,mayor,"""longitude"" menjadi ""lontoh"" (kata yang tidak ada; seharusnya bujur); ""latitud"" serapan tidak baku (lintang); ""geo-positioning"" dibiarkan"
+36,Gemma,,,Tidak ditemukan kesalahan.
+36,Sahabat-AI,,,Tidak ditemukan kesalahan.
+36,Qwen,,,Tidak ditemukan kesalahan.
+36,Cendol,,,Tidak ditemukan kesalahan.
+36,mT5,,,Tidak ditemukan kesalahan.
+37,Gemma,,,Tidak ditemukan kesalahan.
+37,Sahabat-AI,,,Tidak ditemukan kesalahan.
+37,Qwen,,,Tidak ditemukan kesalahan.
+37,Cendol,,,Tidak ditemukan kesalahan.
+37,mT5,Istilah tidak diterjemahkan,minor,"""sentiment"" dibiarkan Inggris (muncul dua kali: analisis sentiment, sentiment negatif)"
+38,Gemma,,,Tidak ditemukan kesalahan.
+38,Sahabat-AI,,,Tidak ditemukan kesalahan.
+38,Qwen,,,Tidak ditemukan kesalahan.
+38,Cendol,,,Tidak ditemukan kesalahan.
+38,mT5,,,Tidak ditemukan kesalahan.
+39,Gemma,Istilah tidak diterjemahkan,minor,"""pseudo 3D"" dibiarkan; acuan menerjemahkan ""3D semu"""
+39,Sahabat-AI,Istilah tidak diterjemahkan;Salah makna,minor,"""pseudo 3D"" dibiarkan; ""MSMEs"" menjadi ""UKM"" (UMKM, unsur mikro hilang)"
+39,Qwen,Istilah tidak diterjemahkan,minor,"""pseudo 3D"" dibiarkan; acuan menerjemahkan ""3D semu"""
+39,Cendol,Istilah tidak diterjemahkan;Istilah tidak diterjemahkan,minor,"""pseudo 3D"" dan ""MSME"" dibiarkan Inggris (padanan 3D semu dan UMKM)"
+39,mT5,Istilah tidak diterjemahkan;Istilah tidak diterjemahkan;Bentuk kata/imbuhan tidak lazim,minor,"""pseudo 3D"" dan ""MSME"" dibiarkan Inggris; ""nilai tambahan"" (istilah lazim ""nilai tambah"")"
+40,Gemma,,,Tidak ditemukan kesalahan.
+40,Sahabat-AI,,,Tidak ditemukan kesalahan.
+40,Qwen,,,Tidak ditemukan kesalahan.
+40,Cendol,,,Tidak ditemukan kesalahan.
+40,mT5,Salah makna,mayor,"""soybean"" menjadi ""gandum"" (kedelai); objek penelitian berubah"
+41,Gemma,,,Tidak ditemukan kesalahan.
+41,Sahabat-AI,,,Tidak ditemukan kesalahan.
+41,Qwen,,,Tidak ditemukan kesalahan.
+41,Cendol,,,Tidak ditemukan kesalahan.
+41,mT5,Salah makna,minor,"""mobile developer"" menjadi ""pengembang ponsel"" (pembuat ponsel), seharusnya pengembang aplikasi seluler"
+42,Gemma,,,Tidak ditemukan kesalahan.
+42,Sahabat-AI,Salah makna,mayor,"""melon"" menjadi ""semangka"" (muncul dua kali); objek penelitian berubah"
+42,Qwen,,,Tidak ditemukan kesalahan.
+42,Cendol,,,Tidak ditemukan kesalahan.
+42,mT5,,,Tidak ditemukan kesalahan.
+43,Gemma,Istilah tidak diterjemahkan,minor,"""Statistics Indonesia"" dibiarkan Inggris; nama lembaga dalam bahasa Indonesia ""Badan Pusat Statistik"""
+43,Sahabat-AI,,,Tidak ditemukan kesalahan.
+43,Qwen,Salah makna,minor,"""Statistics Indonesia"" menjadi ""Statistik Indonesia""; nama lembaganya Badan Pusat Statistik"
+43,Cendol,Salah makna,minor,"""Statistics Indonesia"" menjadi ""Statistik Indonesia""; nama lembaganya Badan Pusat Statistik"
+43,mT5,Istilah tidak diterjemahkan;Salah makna,minor,"""Statistics Indonesia"" dibiarkan Inggris; ""group"" menjadi ""menggabungkan"" (merge), seharusnya mengelompokkan"
+44,Gemma,,,Tidak ditemukan kesalahan.
+44,Sahabat-AI,,,Tidak ditemukan kesalahan.
+44,Qwen,,,Tidak ditemukan kesalahan.
+44,Cendol,,,Tidak ditemukan kesalahan.
+44,mT5,,,Tidak ditemukan kesalahan.
+45,Gemma,,,Tidak ditemukan kesalahan.
+45,Sahabat-AI,,,Tidak ditemukan kesalahan.
+45,Qwen,,,Tidak ditemukan kesalahan.
+45,Cendol,,,Tidak ditemukan kesalahan.
+45,mT5,Angka/ejaan/tanda baca,minor,"""4,000"" memakai koma pemisah ribuan; aturan Indonesia ""4.000"""
+46,Gemma,Informasi terlewat,minor,"""to be developed"" (akan dikembangkan) hilang"
+46,Sahabat-AI,,,Tidak ditemukan kesalahan.
+46,Qwen,Informasi terlewat,minor,"""to be developed"" (akan dikembangkan) hilang"
+46,Cendol,,,Tidak ditemukan kesalahan.
+46,mT5,,,Tidak ditemukan kesalahan.
+47,Gemma,,,Tidak ditemukan kesalahan.
+47,Sahabat-AI,,,Tidak ditemukan kesalahan.
+47,Qwen,,,Tidak ditemukan kesalahan.
+47,Cendol,Salah makna;Istilah tidak diterjemahkan;Istilah tidak diterjemahkan,mayor,"""contactless"" menjadi ""biometrik kontak"" (maknanya berlawanan; glosa Inggris dalam kurung bertentangan); ""coexistence"" dan ""agencies"" dibiarkan Inggris"
+47,mT5,Bentuk kata/imbuhan tidak lazim;Salah makna,minor,"""mencatat kehadiran"" (verba) merusak paralelisme dengan ""sistem kendali"" dan ""hak akses"" (nomina: pencatatan); ""agencies"" menjadi ""agensi"" (instansi)"
+48,Gemma,,,Tidak ditemukan kesalahan.
+48,Sahabat-AI,,,Tidak ditemukan kesalahan.
+48,Qwen,,,Tidak ditemukan kesalahan.
+48,Cendol,Informasi terlewat,minor,"""Financial"" hilang; ""aplikasi seluler"" tanpa keuangan"
+48,mT5,Istilah tidak diterjemahkan,minor,"""Account Takeover"" diterjemahkan setengah menjadi hibrida ""Takeover Akun"""
+49,Gemma,,,Tidak ditemukan kesalahan.
+49,Sahabat-AI,Susunan frasa mengikuti Inggris,minor,"""30 studi kunci dipilih yang mengungkap"": klausa ""yang"" terpisah dari kata benda yang diterangkannya, meniru struktur Inggris"
+49,Qwen,Susunan frasa mengikuti Inggris,minor,"""30 studi kunci dipilih yang mengungkapkan"": klausa ""yang"" terpisah dari kata benda yang diterangkannya, meniru struktur Inggris"
+49,Cendol,,,Tidak ditemukan kesalahan.
+49,mT5,Bentuk kata/imbuhan tidak lazim;Susunan frasa mengikuti Inggris,minor,"""mapping"" menjadi ""peta"" (kata dasar), seharusnya ""pemetaan"" (pe-an); klausa ""yang"" terpisah dari kata benda yang diterangkannya"
+50,Gemma,,,Tidak ditemukan kesalahan.
+50,Sahabat-AI,,,Tidak ditemukan kesalahan.
+50,Qwen,,,Tidak ditemukan kesalahan.
+50,Cendol,,,Tidak ditemukan kesalahan.
+50,mT5,Angka/ejaan/tanda baca,mayor,"""almost a third"" menjadi ""hampir separuh""; angka pecahan berubah"
