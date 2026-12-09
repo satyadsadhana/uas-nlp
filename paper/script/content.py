@@ -90,8 +90,7 @@ ABSTRAK = [
      "*Fine-tuning* dengan data guru terutama menyesuaikan gaya terjemahan dengan gaya guru. Gemma 4 E4B menjadi "
      "pilihan paling efisien karena memperoleh skor tertinggi dengan waktu total 3,4 jam."),
 ]
-KATA_KUNCI = ["machine translation", "QLoRA", "distilasi pengetahuan", "open-source LLM", "abstrak ilmiah",
-              "bahasa Indonesia"]
+KATA_KUNCI = ["machine translation", "QLoRA", "distilasi pengetahuan", "open-source LLM", "abstrak ilmiah"]
 
 SECTIONS = [
     # ================================================================== 1
@@ -111,7 +110,7 @@ SECTIONS = [
           "ketidaksesuaian domain masih muncul pada LLM {pang2025}."),
     ("p", "Penelitian terdahulu memakai beberapa pendekatan. Pendekatan pertama adalah *prompting* tanpa pelatihan ulang, "
           "baik *zero-shot* maupun *few-shot*, seperti pada PaLM {vilar2023} dan GLM-130B {zhang2023prompt}. Pendekatan "
-          "kedua adalah *fine-tuning* LLM terbuka dengan sedikit data paralel berkualitas, misalnya ALMA dan Tower yang "
+          "kedua adalah *fine-tuning* *open-source LLM* dengan sedikit data paralel berkualitas, misalnya ALMA dan Tower yang "
           "berbasis LLaMA-2 {alves2024tower; xu2024alma}. Pendekatan ketiga adalah distilasi pengetahuan, yaitu model "
           "kecil dilatih meniru keluaran model besar {kim2016; xu2024kd}. Agar pelatihan muat di satu GPU, banyak "
           "penelitian memakai metode hemat parameter seperti LoRA dan QLoRA {dettmers2023qlora; hu2022lora}. Untuk "
@@ -146,9 +145,9 @@ SECTIONS = [
           "{n:zhu2024} menguji beberapa LLM pada banyak arah terjemahan dan melaporkan hasil empiris serta analisis "
           "kemampuan multibahasanya. Adapun laporan WMT24 menyimpulkan bahwa era LLM telah tiba, tetapi terjemahan mesin "
           "belum terselesaikan {kocmi2024findings}."),
-    ("p", "Sejumlah penelitian meningkatkan LLM terbuka melalui *fine-tuning*. ALMA menunjukkan bahwa penyesuaian dua "
+    ("p", "Sejumlah penelitian meningkatkan *open-source LLM* melalui *fine-tuning*. ALMA menunjukkan bahwa penyesuaian dua "
           "tahap dengan data paralel yang sedikit tetapi berkualitas tinggi sudah cukup untuk meningkatkan kemampuan "
-          "terjemahan LLM terbuka {xu2024alma}. Tower memperluas pendekatan ini menjadi LLM terbuka untuk tugas-tugas "
+          "terjemahan *open-source LLM* {xu2024alma}. Tower memperluas pendekatan ini menjadi *open-source LLM* untuk tugas-tugas "
           "terkait terjemahan {alves2024tower}. {n:xu2024cpo} menunjukkan bahwa pelatihan terawasi dibatasi oleh mutu acuan dan mengusulkan optimasi "
           "preferensi sebagai pelengkap. Temuan terakhir ini relevan dengan penelitian ini karena acuan yang menjadi "
           "target pelatihan adalah terjemahan guru, bukan terjemahan manusia."),
@@ -177,8 +176,8 @@ SECTIONS = [
     ("h2", "Terjemahan dan model bahasa untuk bahasa Indonesia"),
     ("p", "IndoNLG menyediakan tolok ukur (*benchmark*) pembangkitan teks bahasa Indonesia, termasuk terjemahan "
           "{cahyawijaya2021}. NusaX menyediakan data paralel sentimen untuk bahasa Indonesia, bahasa Inggris, dan sepuluh "
-          "bahasa daerah {winata2023}. Dari sisi model, Cendol adalah keluarga LLM "
-          "instruksi terbuka untuk bahasa Indonesia dan bahasa daerah {cahyawijaya2024}, sedangkan SEA-LION adalah "
+          "bahasa daerah {winata2023}. Dari sisi model, Cendol adalah keluarga "
+          "*open-source LLM* yang dilatih dengan instruksi untuk bahasa Indonesia dan bahasa daerah {cahyawijaya2024}, sedangkan SEA-LION adalah "
           "keluarga LLM untuk bahasa-bahasa Asia Tenggara {ng2025sealion}. Sumber daya tersebut bersifat umum dan belum "
           "ada yang menyasar abstrak ilmiah informatika."),
     ("h2", "Terjemahan teks ilmiah dan domain khusus"),
@@ -197,14 +196,14 @@ SECTIONS = [
           "*bootstrap resampling*, yang dalam penelitian ini diterapkan secara berpasangan."),
     ("tab", "T1", "Ringkasan penelitian terkait dan posisi penelitian ini.",
      ["Penelitian", "Fokus", "Perbedaan dengan penelitian ini"],
-     [["{xu2024alma}", "*Fine-tuning* dua tahap LLM terbuka untuk terjemahan", "Bukan pasangan Inggris–Indonesia dan bukan abstrak ilmiah"],
-      ["{alves2024tower}", "LLM terbuka untuk tugas terkait terjemahan", "Cakupan bahasa tidak mencakup bahasa Indonesia (sepengetahuan penulis); bukan domain ilmiah"],
+     [["{xu2024alma}", "*Fine-tuning* dua tahap *open-source LLM* untuk terjemahan", "Bukan pasangan Inggris–Indonesia dan bukan abstrak ilmiah"],
+      ["{alves2024tower}", "*Open-source LLM* untuk tugas terkait terjemahan", "Cakupan bahasa tidak mencakup bahasa Indonesia (sepengetahuan penulis); bukan domain ilmiah"],
       ["{vilar2023}", "Strategi *prompting* LLM untuk terjemahan", "Tanpa pelatihan ulang; tidak menguji model kecil yang dapat dijalankan sendiri"],
       ["{cahyawijaya2024}", "LLM instruksi untuk bahasa Indonesia dan bahasa daerah", "Evaluasi bersifat umum; tidak menguji abstrak informatika"],
       ["{cahyawijaya2021}", "Tolok ukur pembangkitan teks bahasa Indonesia, termasuk terjemahan", "Bukan teks ilmiah; tidak membandingkan LLM modern"],
       ["{kim2016}", "Distilasi tingkat urutan untuk terjemahan neural", "Model terjemahan kecil, bukan LLM; bukan bahasa Indonesia"],
       ["{zheng2024}", "*Fine-tuning* LLM untuk terjemahan domain khusus", "Bukan pasangan Inggris–Indonesia"],
-      ["{kleidermacher2025}", "Penilaian terjemahan LLM pada makalah ilmiah", "Berfokus pada penilaian; tidak membandingkan model terbuka hasil distilasi"],
+      ["{kleidermacher2025}", "Penilaian terjemahan LLM pada makalah ilmiah", "Berfokus pada penilaian; tidak membandingkan *open-source LLM* hasil distilasi"],
       ["Penelitian ini", "Distilasi dan QLoRA, lima *open-source LLM*, abstrak informatika Inggris–Indonesia", "Acuan tes tulisan penulis, tiga metrik, dan uji signifikansi antarmodel"]],
      None),
 
@@ -216,9 +215,7 @@ SECTIONS = [
     ("p", "Penelitian ini memakai dua material teks berikut. Kelima model yang dilatih dijelaskan pada subbab Metodologi."),
     ("h3", "Abstrak artikel jurnal bidang Computer Science (Scopus, 2022–2025)"),
     ("p", "Material pertama adalah abstrak berbahasa Inggris dari artikel jurnal bidang *Computer Science* yang terindeks "
-          "Scopus dan terbit pada 2022–2025. Populasinya berjumlah 583.939 artikel setelah jurnal yang juga ditandai "
-          "bidang nonteknologi (misalnya medis, sosial, atau kimia) dikeluarkan, sedangkan jurnal yang juga ditandai "
-          "*Engineering*, *Mathematics*, atau *Decision Sciences* dipertahankan. Bidang ini dipilih karena istilahnya "
+          "Scopus dan terbit pada 2022–2025. Bidang ini dipilih karena istilahnya "
           "berkembang cepat, sehingga glosarium dan model terjemahan umum mudah tertinggal, dan karena hampir seluruh "
           "publikasinya berbahasa Inggris. Rentang 2022–2025 dipilih agar istilah yang dipelajari model mencerminkan "
           "literatur terkini. Scopus dipilih karena merupakan indeks bereputasi dengan metadata yang seragam. Abstrak ini "
@@ -243,7 +240,10 @@ SECTIONS = [
           "dan penelitian selesai."),
     ("fig", "G1", "G1_alur_penelitian_revisi.png", "Alur penelitian, dari pengumpulan data hingga uji signifikansi antarmodel."),
     ("h3", "Pengumpulan data"),
-    ("p", "Abstrak Scopus diambil melalui Scopus API. Dari populasi 583.939 artikel diambil sampel acak seragam per tahun "
+    ("p", "Abstrak Scopus diambil melalui Scopus API. Populasi artikel *Computer Science* 2022–2025 berjumlah 583.939 "
+          "artikel setelah jurnal yang juga ditandai bidang nonteknologi (misalnya medis, sosial, atau kimia) "
+          "dikeluarkan, sedangkan jurnal yang juga ditandai *Engineering*, *Mathematics*, atau *Decision Sciences* "
+          "dipertahankan. Dari populasi tersebut diambil sampel acak seragam per tahun "
           "sebanyak 650 abstrak (total 2.600) dengan batas 20 abstrak per jurnal agar tidak didominasi satu penerbit, lalu "
           "abstrak di luar rentang 80–400 kata disaring. Dari sampel itu, 2.000 abstrak (500 per tahun) diterjemahkan dan "
           "menjadi korpus, sedangkan sisanya disimpan sebagai cadangan pengganti. Abstrak SINTA 2 dipanen melalui "
@@ -284,7 +284,8 @@ SECTIONS = [
     ("h3", "Seleksi data tes"),
     ("p", "Dari 780 pasangan dwibahasa SINTA 2, sebanyak 712 lolos pemeriksaan otomatis, yaitu kedua sisi tersedia, "
           "panjang 80–400 kata, rasio panjang wajar, angka sumber muncul pada acuan, dan tidak tumpang tindih dengan data "
-          "latih. Kandidat kemudian diperiksa satu per satu untuk memastikan bahwa sisi Inggris dan Indonesia setara isinya. "
+          "latih. Kandidat kemudian diperiksa satu per satu oleh Claude untuk memastikan bahwa sisi Inggris dan Indonesia setara "
+          "isinya, lalu hasil pemeriksaan tersebut divalidasi oleh ahli bahasa Inggris. "
           "Pemeriksaan dilakukan dalam dua putaran. Putaran pertama memeriksa 125 kandidat dan menghasilkan 100 abstrak "
           "tes. Putaran kedua menambah 100 abstrak dari sisa kandidat agar interval uji signifikansi lebih sempit, dengan "
           "kuota diarahkan ke JNTETI dan RESTI supaya sebaran jurnal lebih seimbang. Pada putaran kedua, 8 abstrak yang "
@@ -579,7 +580,7 @@ SECTIONS = [
      ["No", "Keterbatasan", "Dampak pada hasil", "Perbaikan yang diusulkan", "Rujukan"],
      [["1", "Data tes 200 abstrak dari 3 jurnal; RESTI hanya 19 abstrak dan kosong pada 2025", "Selisih di bawah sekitar 0,5 BLEU belum dapat dibedakan dengan yakin; hasil belum tentu berlaku untuk gaya penulisan jurnal lain", "Perbesar data tes dari lebih banyak jurnal dengan kuota seimbang per tahun, dan laporkan besar selisih bersama interval", "{kocmi2022wmt; kocmi2024maze}"],
       ["2", "Arah asli abstrak SINTA umumnya Indonesia → Inggris, berlawanan dengan arah yang diuji", "Sisi Inggris bisa berupa *translationese* sehingga lebih mudah atau lebih sulit diterjemahkan balik", "Tambahkan data tes dari abstrak Inggris asli yang diterjemahkan penerjemah profesional (*source-original*), dan catat arah asli tiap pasangan", "{kocmi2022wmt; ni2022}"],
-      ["3", "Kesetaraan pasangan tes diperiksa oleh Claude, bukan manusia", "Pasangan yang tidak setara bisa lolos dan menurunkan skor semua model", "Periksa ulang minimal 20 abstrak acak oleh validator manusia, lalu laporkan tingkat kesepakatannya", "{freitag2021}"],
+      ["3", "Kesepakatan antarpenilai pada validasi kesetaraan data tes tidak diukur", "Konsistensi penilaian kesetaraan pasangan tes belum dapat dipastikan", "Libatkan minimal dua validator pada sampel acak data tes, lalu laporkan tingkat kesepakatannya", "{freitag2021}"],
       ["4", "Versi model Claude untuk batch 01–07 dan 13–20 tidak tercatat", "Mutu dan gaya guru bisa tidak seragam antarbatch", "Catat versi model dan tanggal untuk setiap batch, atau pakai satu versi untuk seluruh data", "–"],
       ["5", "Setiap model hanya dilatih satu kali (satu *seed*)", "Variasi antarpelatihan tidak diketahui; selisih kecil bisa berasal dari keacakan", "Ulangi pelatihan dengan 3 *seed* dan laporkan rata-rata serta simpangan baku", "{bui2025}"],
       ["6", "Hanya metrik berbasis string (BLEU, chrF, ROUGE) dengan satu acuan", "Terjemahan benar dengan gaya berbeda dihukum (SINTA_0522)", "Tambahkan COMET-22/xCOMET dan penilaian manusia berbasis kategori kesalahan pada sampel kecil", "{freitag2021; guerreiro2024xcomet; rei2022comet}"],
