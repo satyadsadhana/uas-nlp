@@ -104,12 +104,11 @@ SECTIONS = [
           "ini. Pembaca biasanya menilai relevansi sebuah artikel dari abstraknya sebelum memutuskan membaca naskah "
           "lengkap, sehingga terjemahan abstrak yang akurat sudah membantu proses penelusuran literatur."),
     ("p", "Dalam beberapa tahun terakhir, *large language model* (LLM) mengubah cara terjemahan mesin dikerjakan. Model "
-          "GPT terbukti bersaing dengan sistem terjemahan komersial untuk pasangan bahasa bersumber daya tinggi "
-          "{hendy2023; jiao2023}, meskipun kinerjanya menurun pada bahasa bersumber daya rendah {robinson2023}. Evaluasi "
-          "pada banyak arah terjemahan menunjukkan kemampuan multibahasa LLM yang luas {zhu2024}, sehingga sejumlah "
-          "peneliti menilai bahwa masa depan terjemahan mesin terletak pada LLM {lyu2024}. Meskipun demikian, laporan "
-          "WMT24 menyimpulkan bahwa terjemahan mesin belum terselesaikan {kocmi2024findings}, dan tantangan klasik "
-          "seperti ketidaksesuaian domain masih muncul pada LLM {pang2025}."),
+          "GPT terbukti bersaing dengan sistem terjemahan komersial untuk pasangan bahasa bersumber daya tinggi, "
+          "meskipun kinerjanya menurun pada bahasa bersumber daya rendah {hendy2023}. Evaluasi pada banyak arah "
+          "terjemahan menunjukkan kemampuan multibahasa LLM yang luas {zhu2024}. Meskipun demikian, laporan WMT24 "
+          "menyimpulkan bahwa terjemahan mesin belum terselesaikan {kocmi2024findings}, dan tantangan klasik seperti "
+          "ketidaksesuaian domain masih muncul pada LLM {pang2025}."),
     ("p", "Penelitian terdahulu memakai beberapa pendekatan. Pendekatan pertama adalah *prompting* tanpa pelatihan ulang, "
           "baik *zero-shot* maupun *few-shot*, seperti pada PaLM {vilar2023} dan GLM-130B {zhang2023prompt}. Pendekatan "
           "kedua adalah *fine-tuning* LLM terbuka dengan sedikit data paralel berkualitas, misalnya ALMA dan Tower yang "
@@ -150,8 +149,7 @@ SECTIONS = [
     ("p", "Sejumlah penelitian meningkatkan LLM terbuka melalui *fine-tuning*. ALMA menunjukkan bahwa penyesuaian dua "
           "tahap dengan data paralel yang sedikit tetapi berkualitas tinggi sudah cukup untuk meningkatkan kemampuan "
           "terjemahan LLM terbuka {xu2024alma}. Tower memperluas pendekatan ini menjadi LLM terbuka untuk tugas-tugas "
-          "terkait terjemahan {alves2024tower}, sedangkan {n:wu2024doc} mengadaptasi LLM untuk terjemahan tingkat "
-          "dokumen. {n:xu2024cpo} menunjukkan bahwa pelatihan terawasi dibatasi oleh mutu acuan dan mengusulkan optimasi "
+          "terkait terjemahan {alves2024tower}. {n:xu2024cpo} menunjukkan bahwa pelatihan terawasi dibatasi oleh mutu acuan dan mengusulkan optimasi "
           "preferensi sebagai pelengkap. Temuan terakhir ini relevan dengan penelitian ini karena acuan yang menjadi "
           "target pelatihan adalah terjemahan guru, bukan terjemahan manusia."),
     ("h2", "Teknik prompting untuk terjemahan"),
@@ -163,27 +161,23 @@ SECTIONS = [
           "Untuk istilah, padanan kamus atau glosarium di dalam prompt membantu LLM menerjemahkan kata langka dan menjaga "
           "konsistensi istilah domain {bogoychev2023; ghazvininejad2023; moslem2023term}, termasuk melalui adaptasi "
           "domain berbasis konteks prompt {moslem2023adaptive}."),
-    ("h2", "Distilasi pengetahuan dan data sintetis"),
+    ("h2", "Distilasi pengetahuan dan penyesuaian instruksi"),
     ("p", "{n:kim2016} memperkenalkan distilasi tingkat urutan (*sequence-level distillation*) untuk terjemahan neural, "
-          "yakni model murid dilatih pada keluaran model guru sehingga dapat berukuran jauh lebih kecil. Pada LLM, "
-          "{n:hsieh2023} melatih model kecil dengan penjelasan penalaran (*rationale*) dari model besar, dan "
-          "Self-Instruct memanfaatkan keluaran model itu sendiri sebagai data instruksi {wang2023selfinstruct}. LIMA "
-          "menunjukkan bahwa ribuan contoh terpilih sudah cukup untuk membuat model berperilaku sebagai asisten karena "
-          "pengetahuan utamanya diperoleh saat pralatihan {zhou2023lima}. Tinjauan {n:xu2024kd} merangkum algoritma, "
-          "keterampilan yang didistilasi, dan penerapan vertikal distilasi LLM."),
+          "yakni model murid dilatih pada keluaran model guru sehingga dapat berukuran jauh lebih kecil. Pada LLM, tinjauan "
+          "{n:xu2024kd} merangkum algoritma, keterampilan yang didistilasi, dan penerapan vertikal distilasi LLM. "
+          "Terkait jumlah data, LIMA menunjukkan bahwa ribuan contoh terpilih sudah cukup untuk membuat model berperilaku "
+          "sebagai asisten karena pengetahuan utamanya diperoleh saat pralatihan {zhou2023lima}."),
     ("h2", "Fine-tuning hemat parameter"),
-    ("p", "{n:aghajanyan2021} menunjukkan bahwa model pralatih memiliki dimensi intrinsik yang rendah sehingga pembaruan "
-          "pada subruang kecil sudah memadai. LoRA memanfaatkan temuan ini dengan menambahkan matriks berperingkat rendah "
-          "dan membekukan bobot asli {hu2022lora}. QLoRA menggabungkan LoRA dengan kuantisasi 4-bit NormalFloat, "
-          "kuantisasi ganda, dan *paged optimizer* sehingga model besar dapat dilatih pada satu GPU {dettmers2023qlora}. "
-          "{n:han2024peft} memetakan keluarga metode ini dalam sebuah tinjauan. {n:biderman2024} mendapati bahwa LoRA "
+    ("p", "LoRA menyesuaikan model dengan menambahkan matriks berperingkat rendah dan membekukan bobot asli, sehingga "
+          "parameter yang diperbarui hanya sebagian kecil dari keseluruhan model {hu2022lora}. QLoRA menggabungkan LoRA dengan kuantisasi 4-bit "
+          "NormalFloat, kuantisasi ganda, dan *paged optimizer* sehingga model besar dapat dilatih pada satu GPU "
+          "{dettmers2023qlora}. {n:biderman2024} mendapati bahwa LoRA "
           "mempelajari lebih sedikit daripada *fine-tuning* penuh pada domain target, tetapi juga melupakan lebih sedikit "
           "pengetahuan asal. Temuan ini penting untuk menafsirkan hasil penelitian ini."),
     ("h2", "Terjemahan dan model bahasa untuk bahasa Indonesia"),
     ("p", "IndoNLG menyediakan tolok ukur (*benchmark*) pembangkitan teks bahasa Indonesia, termasuk terjemahan "
           "{cahyawijaya2021}. NusaX menyediakan data paralel sentimen untuk bahasa Indonesia, bahasa Inggris, dan sepuluh "
-          "bahasa daerah {winata2023}. NusaCrowd dan SEACrowd menghimpun sumber daya bahasa Indonesia dan bahasa Asia "
-          "Tenggara dalam satu akses {cahyawijaya2023crowd; lovenia2024}. Dari sisi model, Cendol adalah keluarga LLM "
+          "bahasa daerah {winata2023}. Dari sisi model, Cendol adalah keluarga LLM "
           "instruksi terbuka untuk bahasa Indonesia dan bahasa daerah {cahyawijaya2024}, sedangkan SEA-LION adalah "
           "keluarga LLM untuk bahasa-bahasa Asia Tenggara {ng2025sealion}. Sumber daya tersebut bersifat umum dan belum "
           "ada yang menyasar abstrak ilmiah informatika."),
