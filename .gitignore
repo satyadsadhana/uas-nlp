@@ -9,6 +9,7 @@ data/terjemahan/paket_teman/*
 !data/terjemahan/paket_teman/PROMPT.md
 data/terjemahan/dataset_final_paralel.csv
 data/terjemahan/contoh_label_jurnal.md
+data/terjemahan/validasi/
 data/dataset_final/train.csv
 data/dataset_final/val.csv
 hasil/*/prediksi_val.csv
